@@ -1,0 +1,47 @@
+# Le monde aujourd'hui
+
+Page d'actualité mondiale sur une carte, dans le style d'[Our Météo](https://skycrow2-cloud.github.io/our-meteo/).
+
+## Fonctions
+
+- Carte du monde cliquable (déplacement à la souris, zoom à la molette ou par pincement), échelle et flèche nord.
+- Points d'actualité avec icône par thème : guerre, épidémie, politique, décès, people, économie, tech, climat, météo, société, culture.
+- Filtres par région et par thème, recherche par mot-clé, sujets suivis (☆ Suivre).
+- Bandeau FLASH défilant, 12 horloges mondiales, repères de marchés, agenda.
+- Drapeaux des pays concernés pour chaque info.
+- Presse locale proposée automatiquement pour le pays choisi (⚙ › Vue par défaut).
+- Thèmes clair, gris et sombre.
+
+## Données
+
+- `index.html` contient un instantané de départ (fin novembre – début décembre 2026).
+- Si un fichier `news.json` est présent à côté de la page, il remplace cet instantané. Format : voir ci-dessous.
+- Dans la version publiée sur Claude, les infos sont mises à jour chaque matin par une tâche programmée.
+
+```json
+{
+  "updated": "2026-12-06T06:55:00+01:00",
+  "items": [
+    {"region": "Europe", "theme": "Société", "date": "6 déc.",
+     "title": "…", "summary": "…", "source": "https://…",
+     "lat": 50.63, "lon": 5.57, "city": "Liège", "flags": ["be"],
+     "lead": false, "flash": false, "local": true}
+  ],
+  "markets": [{"label": "Brent (6 déc.)", "value": "≈ 90 $", "note": "…"}]
+}
+```
+
+`region` : Europe, Ukraine–Russie, Moyen-Orient, Amériques, Asie, Afrique, Monde.
+`theme` : Conflits, Santé, Politique, Décès, People, Économie, Tech, Climat, Météo, Société, Culture.
+
+## Publication
+
+Activer GitHub Pages (branche `main`, dossier racine), puis ouvrir `https://skycrow2-cloud.github.io/le-monde-aujourdhui/`.
+
+## Crédits
+
+- Fonds de carte : Natural Earth via [world-atlas](https://github.com/topojson/world-atlas) (domaine public).
+- Drapeaux : [flag-icons](https://github.com/lipis/flag-icons) (licence MIT).
+- Sources des informations : liens « source » de chaque article.
+
+© 2026 A. Legat. Tous droits réservés.
