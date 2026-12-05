@@ -107,8 +107,7 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
           <h3>Options</h3>
           <label class="lbl">Teinte</label>
           <div class="seg" id="themesw" role="group" aria-label="Teinte"><button type="button" data-t="light">Clair</button><button type="button" data-t="grey">Gris</button><button type="button" data-t="dark">Sombre</button></div>
-          <label class="lbl">Style de carte</label>
-          <div class="seg" id="mapsw" role="group" aria-label="Style de carte"><button type="button" data-m="pastel">Pastel</button><button type="button" data-m="dots">Points</button><button type="button" data-m="min">Épuré</button></div>
+          <div id="mapsw" hidden></div>
           <label class="lbl" for="defsel">Vue par défaut à l'ouverture</label>
           <select id="defsel"></select>
           <p class="mut" style="margin:6px 0 0">Facultatif. La carte s'ouvre zoomée sur ce pays ou cette région, avec ses dépêches.</p>
@@ -579,7 +578,7 @@ $('tt').onclick=e=>{const b=e.target.closest('button');if(!b)return;const n=N[+b
   if(n[6]){st.p=n[6];st.r=n[0];zoom(st.r)}else{st.p=null;st.r=n[0];zoom(st.r)}render();$('map').scrollIntoView({behavior:'smooth',block:'center'})};
 ticker();
 /* Style de carte */
-let MS='pastel';try{const m=JSON.parse(localStorage.getItem('monde-map')||'"pastel"');if(['pastel','dots','min'].includes(m))MS=m}catch(_){}
+let MS='pastel';try{localStorage.removeItem('monde-map')}catch(_){}
 let DOTS=null;
 async function setMap(m){MS=m;try{localStorage.setItem('monde-map',JSON.stringify(m))}catch(_){}
   document.querySelectorAll('#mapsw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
