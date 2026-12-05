@@ -44,6 +44,13 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 <symbol id="i-Société" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1M16 3.2a4 4 0 0 1 0 7.6M22 21v-1a5 5 0 0 0-3.5-4.8"/></symbol>
 <symbol id="i-full" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></symbol>
 <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18M12 3c3 3 3 15 0 18"/></symbol>
+<symbol id="m-bourse" viewBox="0 0 24 24"><path d="M3 3v18h18M7 14v3M7 9v2M12 8v8M12 5v1M17 11v4M17 6v2"/><rect x="5.5" y="11" width="3" height="3" rx=".5"/><rect x="10.5" y="6" width="3" height="5" rx=".5"/><rect x="15.5" y="8" width="3" height="3" rx=".5"/></symbol>
+<symbol id="m-oil" viewBox="0 0 24 24"><path d="M12 3s-6 7-6 11a6 6 0 0 0 12 0c0-4-6-11-6-11z"/><path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5"/></symbol>
+<symbol id="m-btc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 7.5h3.5a2 2 0 0 1 0 4H9.5zM9.5 11.5h4a2.2 2.2 0 0 1 0 4.4h-4zM9.5 7.5v8.4M11 6v1.5M11 15.9v1.6M13 6v1.5M13 15.9v1.6"/></symbol>
+<symbol id="m-fx" viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3"/></symbol>
+<symbol id="m-vix" viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"/></symbol>
+<symbol id="m-growth" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></symbol>
+<symbol id="m-bank" viewBox="0 0 24 24"><path d="M3 21h18M5 18h14M6 18v-7M10 18v-7M14 18v-7M18 18v-7M3 9l9-6 9 6z"/></symbol>
 <symbol id="i-Culture" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
 </defs></svg>
 
@@ -215,6 +222,8 @@ button,input{font:inherit;font-size:15px}
 <style>
 aside>section{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin-bottom:14px}
 aside h3{font-size:18px;margin-bottom:6px;color:var(--acc)}
+.mkh{display:flex;align-items:center;gap:8px}.mkh svg.ic{width:22px;height:22px}
+.mk td:first-child{padding-left:34px;position:relative}.mk .mi{position:absolute;left:0;top:7px;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:6px;border:1px solid var(--border);color:var(--acc)}.mk .mi svg.ic{width:15px;height:15px}
 .mk{width:100%;border-collapse:collapse;font-size:15px}
 .mk td{padding:7px 0;border-bottom:1px solid var(--border);vertical-align:top}
 .mk td:nth-child(2){text-align:right;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums;padding-left:10px}
@@ -226,14 +235,14 @@ aside h3{font-size:18px;margin-bottom:6px;color:var(--acc)}
 </style>
   <aside>
     <section>
-      <h3>Marchés, repères</h3>
+      <h3 class="mkh"><svg class="ic" viewBox="0 0 24 24"><use href="#m-bourse"/></svg>Marchés, repères</h3>
       <table class="mk"><tbody>
-        <tr><td>Brent (1er déc.)<div class="mut">≈ −20 % sur novembre</div></td><td>≈ 91,8 $</td></tr>
-        <tr><td>Bitcoin (1er déc.)<div class="mut">Plus bas de deux ans le 3 déc.</div></td><td>≈ 60 500 $</td></tr>
-        <tr><td>USD/JPY (30 nov.)</td><td>≈ 159,7</td></tr>
-        <tr><td>VIX (27 nov.)</td><td>26,8</td></tr>
-        <tr><td>Croissance mondiale 2026 (OCDE)</td><td>3,2 %</td></tr>
-        <tr><td>Fed<div class="mut">Hausse de taux redoutée</div></td><td>8–9 déc.</td></tr>
+        <tr><td><span class="mi"><svg class="ic"><use href="#m-oil"/></svg></span>Brent (1er déc.)<div class="mut">≈ −20 % sur novembre</div></td><td>≈ 91,8 $</td></tr>
+        <tr><td><span class="mi"><svg class="ic"><use href="#m-btc"/></svg></span>Bitcoin (1er déc.)<div class="mut">Plus bas de deux ans le 3 déc.</div></td><td>≈ 60 500 $</td></tr>
+        <tr><td><span class="mi"><svg class="ic"><use href="#m-fx"/></svg></span>USD/JPY (30 nov.)</td><td>≈ 159,7</td></tr>
+        <tr><td><span class="mi"><svg class="ic"><use href="#m-vix"/></svg></span>VIX (27 nov.)</td><td>26,8</td></tr>
+        <tr><td><span class="mi"><svg class="ic"><use href="#m-growth"/></svg></span>Croissance mondiale 2026 (OCDE)</td><td>3,2 %</td></tr>
+        <tr><td><span class="mi"><svg class="ic"><use href="#m-bank"/></svg></span>Fed<div class="mut">Hausse de taux redoutée</div></td><td>8–9 déc.</td></tr>
       </tbody></table>
       <p class="mut">Valeurs relevées fin novembre–début décembre, pas de cotation en direct.</p>
     </section>
@@ -464,7 +473,7 @@ function applyLive(){if(!LIVE||!W)return;const items=LIVE.items.slice(0,150).map
   if(LIVE.updated){const d=new Date(LIVE.updated);if(!isNaN(d))$('upd').textContent='Mis à jour le '+d.toLocaleDateString('fr-BE',{weekday:'long',day:'numeric',month:'long'})+' à '+d.toLocaleTimeString('fr-BE',{hour:'2-digit',minute:'2-digit'})}
   if(Array.isArray(LIVE.markets))renderMarkets(LIVE.markets);
   buildPins();ticker();render()}
-function renderMarkets(m){const tb=document.querySelector('.mk tbody');if(!tb)return;tb.innerHTML=m.slice(0,10).map(x=>`<tr><td>${escH(x.label||'')}${x.note?`<div class="mut">${escH(x.note)}</div>`:''}</td><td>${escH(x.value||'')}</td></tr>`).join('')}
+function renderMarkets(m){const tb=document.querySelector('.mk tbody');if(!tb)return;const mk=l=>{l=norm(l||'');return /brent|wti|petrol|oil/.test(l)?'oil':/bitcoin|btc|ether|crypto/.test(l)?'btc':/\/|eur|usd|jpy|chf|gbp|change/.test(l)?'fx':/vix|volat/.test(l)?'vix':/fed|bce|ecb|banque|taux/.test(l)?'bank':'growth'};tb.innerHTML=m.slice(0,10).map(x=>`<tr><td><span class="mi"><svg class="ic"><use href="#m-${mk(x.label)}"/></svg></span>${escH(x.label||'')}${x.note?`<div class="mut">${escH(x.note)}</div>`:''}</td><td>${escH(x.value||'')}</td></tr>`).join('')}
 let DB=null;
 const fileNews=async()=>{try{const r=await fetch('news.json',{cache:'no-store'});if(!r.ok)return;const d=await r.json();if(d&&Array.isArray(d.items)&&d.items.length){LIVE=d;applyLive()}}catch(e){}};
 (async()=>{try{if(!window.claude||!claude.use){fileNews();return}DB=await claude.use('db');if(!DB){fileNews();return}
