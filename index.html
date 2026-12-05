@@ -107,6 +107,8 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
           <h3>Options</h3>
           <label class="lbl">Teinte</label>
           <div class="seg" id="themesw" role="group" aria-label="Teinte"><button type="button" data-t="light">Clair</button><button type="button" data-t="grey">Gris</button><button type="button" data-t="dark">Sombre</button></div>
+          <label class="lbl">Style de carte</label>
+          <div class="seg" id="mapsw" role="group" aria-label="Style de carte"><button type="button" data-m="pastel">Pastel</button><button type="button" data-m="dots">Points</button><button type="button" data-m="min">Épuré</button></div>
           <label class="lbl" for="defsel">Vue par défaut à l'ouverture</label>
           <select id="defsel"></select>
           <p class="mut" style="margin:6px 0 0">Facultatif. La carte s'ouvre zoomée sur ce pays ou cette région, avec ses dépêches.</p>
@@ -126,6 +128,10 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .map svg .land path.c.lift{opacity:1;transform:translateY(calc(var(--u,1)*-1.2px)) scale(1.015);filter:brightness(1.05) drop-shadow(0 calc(var(--u,1)*1.5px) calc(var(--u,1)*2.5px) rgba(30,55,80,.35));stroke:#fff;stroke-width:1.4}
 .map #svg{background:radial-gradient(130% 110% at 50% 35%,#eaf4fa 0%,#d3e7f1 55%,#bdd9e7 100%)}
 .map svg .land path.c{stroke:rgba(255,255,255,.85);stroke-width:.7}
+.map #svg .dotl{display:none;pointer-events:none}.map #svg.st-dots .dotl{display:inline}.map #svg .dotl path{fill:none;stroke-width:3.3;stroke-linecap:round;transition:stroke .2s}
+.map #svg.st-dots{background:radial-gradient(130% 110% at 50% 35%,#f7fafc 0%,#e9f1f6 60%,#dbe8ef 100%)}
+.map #svg.st-dots .land path.c{fill-opacity:0!important;stroke:none!important}.map #svg.st-dots .land path.c.lift{fill:#fff!important;fill-opacity:.45!important;stroke:#fff!important}
+.map #svg.st-min{background:#eef2f5}.map #svg.st-min .land path.c{stroke:#c3ccd5;stroke-width:.6}.map #svg.st-min .grat{stroke:#dbe2e8;stroke-opacity:1}.map #svg.st-min .rim{stroke:#c3ccd5}
 .map svg .grat{fill:none;stroke:#fff;stroke-opacity:.55;stroke-width:.6;vector-effect:non-scaling-stroke;pointer-events:none}
 .map svg .rim{fill:none;stroke:#a9cbdc;stroke-width:1;vector-effect:non-scaling-stroke;pointer-events:none}
 @media (prefers-reduced-motion:reduce){.map svg path.c.lift{transform:none}}
@@ -445,8 +451,10 @@ const mix=(a,b,k)=>`color-mix(in srgb, ${a} ${k*100}%, ${b})`;
 const tint=(hex,a)=>{const n=parseInt(hex.slice(1),16);const m=c=>Math.round(c*a+255*(1-a));return`rgb(${m(n>>16)},${m(n>>8&255)},${m(n&255)})`};
 function paint(){if(!W)return;requestAnimationFrame(()=>{spread();labels()});
   $('legend').innerHTML=R.slice(1,7).map(r=>`<span><i style="background:${col(r)}"></i>${r}</span>`).join('')+'<span style="flex-basis:100%;height:0"></span>'+T.slice(1).map(t=>`<span style="display:inline-flex;align-items:center;gap:4px">${bd(t)}${LBL[t]||t}</span>`).join('');
-  svg.querySelectorAll('path.c').forEach(p=>{const r=p.dataset.r,known=R.includes(r);const c=known?col(r):'';const land=col('land');
-    p.style.fill=st.r==='Tout'?(known?mix(c,land,.55):land):(r===st.r?(st.c&&p.dataset.n!==st.c?mix(c,land,.45):c):land);p.classList.toggle('dim',st.r!=='Tout'&&r!==st.r)});
+  svg.querySelectorAll('.dotl path').forEach(d=>{const r=d.dataset.r;d.style.stroke=st.r==='Tout'||r===st.r?col(r):'#cdd6de'});
+  const MIN=MS==='min';
+  svg.querySelectorAll('path.c').forEach(p=>{const r=p.dataset.r,known=R.includes(r);const c=known?col(r):'';const land=MIN?'#ffffff':col('land');
+    p.style.fill=st.r==='Tout'?(known&&!MIN?mix(c,land,.55):land):(r===st.r?(st.c&&p.dataset.n!==st.c?mix(c,land,.45):c):land);p.classList.toggle('dim',st.r!=='Tout'&&r!==st.r)});
   svg.querySelectorAll('.pin').forEach(g=>{g.classList.toggle('on',g.dataset.k===st.p);g.style.display=(st.r==='Tout'||N.some(n=>n[6]===g.dataset.k&&n[0]===st.r))?'':'none';g.classList.toggle('off',!!(st.k||st.q)&&!N.some(n=>n[6]===g.dataset.k&&match(n)))})}
 function box(x0,y0,x1,y1,pad){let w=x1-x0,h=y1-y0;if(w<140){x0-=(140-w)/2;w=140}if(h<80){y0-=(80-h)/2;h=80}x0-=pad;y0-=pad;w+=2*pad;h+=2*pad;const k=1000/520;if(w/h<k){const nw=h*k;x0-=(nw-w)/2;w=nw}else{const nh=w/k;y0-=(nh-h)/2;h=nh}return`${x0} ${y0} ${w} ${h}`}
 function zoomC(n){const p=[...svg.querySelectorAll('path.c')].find(p=>p.dataset.n===n);if(!p)return;const b=p.getBBox();
@@ -528,6 +536,7 @@ fetch('world.json').then(r=>r.json()).then(w=>{W=w;w.countries.forEach(c=>{if(c.
   for(let la=-80;la<=80;la+=20){let d='';for(let lo=-180;lo<=180;lo+=5){const [x,y]=proj(la,lo);d+=(lo===-180?'M':'L')+x+' '+y}G.push(d)}
   let rim='';for(let la=-90;la<=90;la+=3){const [x,y]=proj(la,180);rim+=(la===-90?'M':'L')+x+' '+y}for(let la=90;la>=-90;la-=3){const [x,y]=proj(la,-180);rim+='L'+x+' '+y}
   svg.innerHTML=`<path class="grat" d="${G.join('')}"/><path class="rim" d="${rim}Z"/><g class="land">`+w.countries.map((c,i)=>`<path class="c" data-r="${c.r==='Océanie'?'Monde':c.r}" data-n="${c.n.replace(/"/g,'')}" d="${c.d}"/>`).join('')+'</g>';
+  svg.querySelector('.land').insertAdjacentHTML('beforebegin','<g class="dotl"></g>');
   buildPins();
   /* pan & zoom */
   const toSvg=(cx,cy)=>{const b=svg.getBoundingClientRect();return[cur[0]+(cx-b.left)/b.width*cur[2],cur[1]+(cy-b.top)/b.height*cur[3]]};
@@ -558,7 +567,7 @@ fetch('world.json').then(r=>r.json()).then(w=>{W=w;w.countries.forEach(c=>{if(c.
   const lift=p=>{if(lifted===p)return;if(lifted)lifted.classList.remove('lift');lifted=p;if(p){p.parentNode.appendChild(p);p.classList.add('lift')}};
   svg.addEventListener('pointerover',e=>{const p=e.target.closest('path.c');lift(p||null)});
   svg.addEventListener('mouseleave',()=>{tip.style.opacity=0;lift(null)});
-  buildDef(w);applyDef();paint();applyLive()}).catch(()=>{svg.innerHTML='<text x="500" y="260" fill="#8b93a1" text-anchor="middle" font-size="18">Carte indisponible</text>'});
+  buildDef(w);applyDef();setMap(MS);applyLive()}).catch(()=>{svg.innerHTML='<text x="500" y="260" fill="#8b93a1" text-anchor="middle" font-size="18">Carte indisponible</text>'});
 render();
 
 /* Bandeau flash */
@@ -569,6 +578,16 @@ function ticker(){let items=N.map((n,i)=>n.flash?i:-1).filter(i=>i>=0);if(!items
 $('tt').onclick=e=>{const b=e.target.closest('button');if(!b)return;const n=N[+b.dataset.i];st.k=null;st.c=null;st.q='';$('q').value='';
   if(n[6]){st.p=n[6];st.r=n[0];zoom(st.r)}else{st.p=null;st.r=n[0];zoom(st.r)}render();$('map').scrollIntoView({behavior:'smooth',block:'center'})};
 ticker();
+/* Style de carte */
+let MS='pastel';try{const m=JSON.parse(localStorage.getItem('monde-map')||'"pastel"');if(['pastel','dots','min'].includes(m))MS=m}catch(_){}
+let DOTS=null;
+async function setMap(m){MS=m;try{localStorage.setItem('monde-map',JSON.stringify(m))}catch(_){}
+  document.querySelectorAll('#mapsw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
+  svg.classList.toggle('st-dots',m==='dots');svg.classList.toggle('st-min',m==='min');
+  if(m==='dots'&&!DOTS){try{DOTS=await (await fetch('dots.json')).json()}catch(e){DOTS={}}}
+  const g=svg.querySelector('.dotl');if(g&&DOTS&&!g.childNodes.length)g.innerHTML=Object.entries(DOTS).map(([r,d])=>`<path data-r="${escH(r)}" d="${d}"/>`).join('');
+  paint()}
+$('mapsw').onclick=e=>{const b=e.target.closest('button');if(b)setMap(b.dataset.m)};
 /* Thèmes : clair, gris, sombre (comme Our Météo) */
 function setTheme(t){if(t==='dark')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',t);
   try{localStorage.setItem('monde-theme',JSON.stringify(t))}catch(e){}
