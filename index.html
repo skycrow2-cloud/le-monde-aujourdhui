@@ -66,12 +66,12 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .seg{display:inline-flex;border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--field)}.seg button{min-height:38px;padding:0 11px;font:inherit;font-size:13px;border:0;background:transparent;color:var(--mut);cursor:pointer}.seg button+button{border-left:1px solid var(--border)}.seg button[aria-pressed=true]{background:var(--acc-soft);color:var(--acc);font-weight:700}
 .mast{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:'b c h';gap:8px 16px;align-items:center;margin-bottom:12px}
 .mast .brand{grid-area:b;min-width:0}.mast .hctl{grid-area:h}.mast .clocks{grid-area:c}
-@media(max-width:1100px){.mast{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:'b h' 'c c'}}
+@media(max-width:1240px){.mast{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:'b h' 'c c'}}
 .brand{margin-right:0!important}
 .mast h1{font-size:clamp(18px,1.8vw,22px);color:var(--acc);letter-spacing:-.01em}
 .mast .d{color:var(--mut);font-size:12px}
 .clocks{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px 2px;padding:6px 8px;background:var(--panel);border:1px solid var(--border);border-radius:12px}
-@media(max-width:1100px){.mast h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mast .d{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.brand>div{min-width:0}
+@media(max-width:1240px){.mast h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mast .d{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.brand>div{min-width:0}
  .om,.gear{min-height:34px;width:34px;padding:0;justify-content:center}.om .omt{display:none!important}.om svg{width:22px;height:22px}.gear svg{width:18px;height:18px}}
 @media(max-width:1500px) and (min-width:901px){.omt{display:none}.om{padding:0 9px}}
 @media(max-width:640px){.clocks{grid-template-columns:repeat(6,minmax(0,1fr))}}
@@ -163,6 +163,7 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
       <div class="zb"><button type="button" id="reset" aria-label="Monde entier" title="Monde entier"><svg class="ic" viewBox="0 0 24 24"><use href="#i-full"/></svg></button><button type="button" id="zin" aria-label="Zoomer">+</button><button type="button" id="zout" aria-label="Dézoomer">−</button></div>
       <div class="panel" id="panel" aria-live="polite" hidden></div>
     </div>
+      <button type="button" class="legbtn" id="legbtn" aria-expanded="false">Légende ▾</button>
       <div class="legend" id="legend"></div>
     </div>
   </div>
@@ -282,6 +283,38 @@ aside h3{font-size:18px;margin-bottom:6px;color:var(--acc)}
   Synthèse de dépêches publiées du 26 novembre au 4 décembre 2026 (Euronews, CBS News, Iran International, OMS Afrique, Al Jazeera, presse financière). Pour le fil d'aujourd'hui, voir « Fils en direct ».
 </div></footer>
 
+<style>
+/* === Tablette & GSM === */
+.legbtn{display:none}
+@media(max-width:640px){
+ .wrap{padding-inline:10px}
+ .clocks{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:0;padding:4px 2px;scrollbar-width:none}
+ .ck{flex:0 0 calc(100%/6);scroll-snap-align:start}.ck svg{width:30px;height:30px}.ck b{font-size:10.5px}.ck span{font-size:10px}
+ .map #svg{height:min(60vh,560px)}
+ .zb button{width:34px;height:34px}.north{width:36px;height:36px}.north svg{width:26px;height:26px}.scl{font-size:11px;padding:3px 9px}
+ .legbtn{display:block;width:100%;min-height:38px;border:0;border-top:1px solid var(--border);background:var(--panel);color:var(--mut);font:600 13px var(--font);cursor:pointer}
+ .map .legend{display:none}.map.legopen .legend{display:flex}
+ .bar .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;width:100%;padding-bottom:2px}.bar .chips button{flex:none}
+ .bar .chips+.chips{padding-left:0;border-left:0}
+ .tt button{padding:0 12px}.tick .lab{padding:0 10px}
+ .grid{grid-template-columns:1fr}
+ .lead h4{font-size:17px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ .top{padding-top:4px}.mast{margin-bottom:6px;gap:4px 12px}.mast .d{display:none}.brand svg{width:28px}.mast h1{font-size:17px}
+ .om,.gear{min-height:30px;width:30px}
+ .clocks{display:flex!important;overflow-x:auto;gap:0;padding:2px 4px;scrollbar-width:none}.ck{flex:0 0 calc(100%/12);min-width:58px}.ck svg{width:24px;height:24px}.ck b{font-size:10px}.ck span{font-size:9.5px}
+ .tt button{min-height:30px}.tick{font-size:12.5px}
+ .map #svg{height:calc(100vh - 24px)}
+ .legbtn{display:block;width:100%;min-height:34px;border:0;border-top:1px solid var(--border);background:var(--panel);color:var(--mut);font:600 13px var(--font);cursor:pointer}
+ .map .legend{display:none}.map.legopen .legend{display:flex}
+ .bar .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.bar .chips button{flex:none}
+ .panel{max-height:calc(100% - 24px)}
+}
+@media(min-width:641px) and (max-width:1100px){
+ .map #svg{height:clamp(320px,62vw,720px)}
+}
+</style>
 <script>
 {
 const S={eu3:'https://fr.euronews.com/2026/12/03',eu4:'https://fr.euronews.com/2026/12/04',eu2:'https://fr.euronews.com/2026/12/02',eu26:'https://fr.euronews.com/2026/11/26',cbs:'https://cbsnews.com/live-updates/iran-war-us-nuclear-oil-strait-of-hormuz?id=1',ii:'https://iranintl.com/en/202612018546',who:'https://www.afro.who.int/pt/node/23259'};
@@ -402,6 +435,7 @@ $('subs').onclick=e=>{const x=e.target.closest('[data-x]');if(x){const k=SUBS[+x
   const b=e.target.closest('.sb');if(!b)return;const k=SUBS[+b.dataset.i];st.k=st.k===k?null:k;st.p=null;st.c=null;render()};
 $('subf').addEventListener('submit',e=>{e.preventDefault();const v=$('q').value.trim();if(!v)return;
   if(!SUBS.some(x=>norm(x)===norm(v))){SUBS.push(v);saveSubs()}st.k=SUBS.find(x=>norm(x)===norm(v));st.q='';$('q').value='';st.p=null;st.c=null;render()});
+$('legbtn').onclick=()=>{const m=$('map');m.classList.toggle('legopen');$('legbtn').setAttribute('aria-expanded',m.classList.contains('legopen'));$('legbtn').textContent=m.classList.contains('legopen')?'Légende ▴':'Légende ▾'};
 $('reset').onclick=()=>{st.r='Tout';st.p=null;st.c=null;st.k=null;zoom('Tout');render()};
 
 /* Carte */
@@ -416,7 +450,7 @@ function paint(){if(!W)return;requestAnimationFrame(()=>{spread();labels()});
 function box(x0,y0,x1,y1,pad){let w=x1-x0,h=y1-y0;if(w<140){x0-=(140-w)/2;w=140}if(h<80){y0-=(80-h)/2;h=80}x0-=pad;y0-=pad;w+=2*pad;h+=2*pad;const k=1000/520;if(w/h<k){const nw=h*k;x0-=(nw-w)/2;w=nw}else{const nh=w/k;y0-=(nh-h)/2;h=nh}return`${x0} ${y0} ${w} ${h}`}
 function zoomC(n){const p=[...svg.querySelectorAll('path.c')].find(p=>p.dataset.n===n);if(!p)return;const b=p.getBBox();
   if(b.width>500){animVB('0 0 1000 520');return}animVB(box(b.x,b.y,b.x+b.width,b.y+b.height,25))}
-function zoom(r){if(!W)return;let vb='0 0 1000 520';
+function zoom(r){if(!W)return;let vb='0 0 1000 520';if(r==='Tout'&&AR()<1.25){const w=Math.min(1000,520*AR()*1.15);vb=`${545-w/2} 20 ${w} ${w/AR()}`}
   if(r!=='Tout'&&r!=='Monde'){let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;svg.querySelectorAll(`path.c[data-r="${r}"]`).forEach(p=>{const b=p.getBBox();if(b.width>300)return;x0=Math.min(x0,b.x);y0=Math.min(y0,b.y);x1=Math.max(x1,b.x+b.width);y1=Math.max(y1,b.y+b.height)});
     if(r==='Ukraine–Russie'){x0=520;x1=760;y0=90;y1=200}
     if(x1>x0){const pad=20;let w=x1-x0+2*pad,h=y1-y0+2*pad;const k=1000/520;if(w/h<k){const nw=h*k;x0-=(nw-w)/2;w=nw}else{const nh=w/k;y0-=(nh-h)/2;h=nh}vb=`${x0-pad} ${y0-pad} ${w} ${h}`}}
