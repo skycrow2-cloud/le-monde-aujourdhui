@@ -2,6 +2,8 @@
 
 Page d'actualité mondiale sur une carte, dans le style d'[Our Météo](https://skycrow2-cloud.github.io/our-meteo/).
 
+![Aperçu de la page](apercu.png)
+
 ## Fonctions
 
 - Carte du monde cliquable (déplacement à la souris, zoom à la molette ou par pincement), échelle et flèche nord.
