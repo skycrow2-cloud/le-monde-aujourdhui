@@ -115,7 +115,11 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .map svg path.c{stroke:#fff;stroke-width:.5;cursor:pointer;transition:opacity .2s,fill .2s;vector-effect:non-scaling-stroke}
 .map svg path.c.dim{opacity:.35}
 .map svg path.c{transform-box:fill-box;transform-origin:50% 60%;transition:opacity .2s,fill .2s,transform .25s ease,filter .25s ease}
-.map svg path.c.lift{opacity:1;transform:translateY(calc(var(--u,1)*-3px)) scale(1.06);filter:brightness(1.15) drop-shadow(0 calc(var(--u,1)*1px) 0 rgba(60,30,5,.95)) drop-shadow(0 calc(var(--u,1)*2px) 0 rgba(60,30,5,.85)) drop-shadow(0 calc(var(--u,1)*3px) 0 rgba(40,20,5,.75)) drop-shadow(0 calc(var(--u,1)*9px) calc(var(--u,1)*6px) rgba(0,0,0,.6));stroke:#fff3dc;stroke-width:1}
+.map svg .land path.c.lift{opacity:1;transform:translateY(calc(var(--u,1)*-1.2px)) scale(1.015);filter:brightness(1.05) drop-shadow(0 calc(var(--u,1)*1.5px) calc(var(--u,1)*2.5px) rgba(30,55,80,.35));stroke:#fff;stroke-width:1.4}
+.map #svg{background:radial-gradient(130% 110% at 50% 35%,#eaf4fa 0%,#d3e7f1 55%,#bdd9e7 100%)}
+.map svg .land path.c{stroke:rgba(255,255,255,.85);stroke-width:.7}
+.map svg .grat{fill:none;stroke:#fff;stroke-opacity:.55;stroke-width:.6;vector-effect:non-scaling-stroke;pointer-events:none}
+.map svg .rim{fill:none;stroke:#a9cbdc;stroke-width:1;vector-effect:non-scaling-stroke;pointer-events:none}
 @media (prefers-reduced-motion:reduce){.map svg path.c.lift{transform:none}}
 .pin{cursor:pointer;outline:none}.pin .ring{fill:none;stroke:var(--pc,var(--pin));animation:pulse 2.2s ease-out infinite;transform-box:fill-box;transform-origin:center}
 @keyframes pulse{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(2.6)}}
@@ -475,7 +479,10 @@ function pushPrefs(){if(!DB)return;try{DB.doc('prefs/main').set({subjects:SUBS,d
 function pinTip(k){const its=N.filter(n=>n[6]===k);const sh=its.slice(0,5);
   return `<span class="th">${escH(its[0][7])} · ${its.length} info${its.length>1?'s':''}</span>`+sh.map(n=>`<span class="tl">${bd(n[1])}<span>${n[3]}${its.length===1?`<span class="tm">${n[2]} · ${n[4]}</span>`:''}</span></span>`).join('')+(its.length>5?`<span class="tm">+ ${its.length-5} autre(s)</span>`:'')+`<span class="tm">Cliquer pour le détail</span>`}
 fetch('world.json').then(r=>r.json()).then(w=>{W=w;w.countries.forEach(c=>{if(c.a)CC[c.n]=c.a});
-  svg.innerHTML=w.countries.map((c,i)=>`<path class="c" data-r="${c.r==='Océanie'?'Monde':c.r}" data-n="${c.n.replace(/"/g,'')}" d="${c.d}"/>`).join('');
+  const G=[];for(let lo=-180;lo<=180;lo+=20){let d='';for(let la=-85;la<=85;la+=5){const [x,y]=proj(la,lo);d+=(la===-85?'M':'L')+x+' '+y}G.push(d)}
+  for(let la=-80;la<=80;la+=20){let d='';for(let lo=-180;lo<=180;lo+=5){const [x,y]=proj(la,lo);d+=(lo===-180?'M':'L')+x+' '+y}G.push(d)}
+  let rim='';for(let la=-90;la<=90;la+=3){const [x,y]=proj(la,180);rim+=(la===-90?'M':'L')+x+' '+y}for(let la=90;la>=-90;la-=3){const [x,y]=proj(la,-180);rim+='L'+x+' '+y}
+  svg.innerHTML=`<path class="grat" d="${G.join('')}"/><path class="rim" d="${rim}Z"/><g class="land">`+w.countries.map((c,i)=>`<path class="c" data-r="${c.r==='Océanie'?'Monde':c.r}" data-n="${c.n.replace(/"/g,'')}" d="${c.d}"/>`).join('')+'</g>';
   buildPins();
   /* pan & zoom */
   const toSvg=(cx,cy)=>{const b=svg.getBoundingClientRect();return[cur[0]+(cx-b.left)/b.width*cur[2],cur[1]+(cy-b.top)/b.height*cur[3]]};
@@ -503,7 +510,7 @@ fetch('world.json').then(r=>r.json()).then(w=>{W=w;w.countries.forEach(c=>{if(c.
     if(g){const k=g.dataset.k,c=N.filter(n=>n[6]===k).length;showTip(e,'',pinTip(k))}
     else if(p){const r=p.dataset.r;showTip(e,p.dataset.n+(R.includes(r)&&r!=='Monde'?' · '+r:''))}else tip.style.opacity=0});
   let lifted=null;const firstPin=()=>svg.querySelector('.pin');
-  const lift=p=>{if(lifted===p)return;if(lifted)lifted.classList.remove('lift');lifted=p;if(p){svg.insertBefore(p,firstPin());p.classList.add('lift')}};
+  const lift=p=>{if(lifted===p)return;if(lifted)lifted.classList.remove('lift');lifted=p;if(p){p.parentNode.appendChild(p);p.classList.add('lift')}};
   svg.addEventListener('pointerover',e=>{const p=e.target.closest('path.c');lift(p||null)});
   svg.addEventListener('mouseleave',()=>{tip.style.opacity=0;lift(null)});
   buildDef(w);applyDef();paint();applyLive()}).catch(()=>{svg.innerHTML='<text x="500" y="260" fill="#8b93a1" text-anchor="middle" font-size="18">Carte indisponible</text>'});
