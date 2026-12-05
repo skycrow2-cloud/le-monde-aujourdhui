@@ -24,7 +24,7 @@ h1,h2,h3{font-family:var(--font);margin:0;line-height:1.1;text-wrap:balance;font
 a{color:var(--acc2)}.wrap{max-width:1880px;margin:0 auto;padding-inline:max(3vw,10px)}
 .mut{color:var(--mut);font-size:13px}
 button:focus-visible,input:focus-visible,a:focus-visible,path:focus-visible,g.pin:focus-visible{outline:none}x{outline:2px solid var(--acc);outline-offset:2px}
-span.bd{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;color:var(--ink);border:1px solid var(--border);flex:none;vertical-align:middle}span.bd svg.ic{width:14px!important;height:14px!important;vertical-align:0}
+span.bd{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;color:var(--acc);border:1px solid var(--border);flex:none;vertical-align:middle}span.bd svg.ic{width:14px!important;height:14px!important;vertical-align:0}
 svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px}
 :root:root{--sea:#cfe6f2;--land:#ece6db;--Monde:#d6dfe8}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -137,7 +137,7 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .pin{cursor:pointer;outline:none}.pin .ring{fill:none;stroke:var(--pc,var(--pin));animation:pulse 2.2s ease-out infinite;transform-box:fill-box;transform-origin:center}
 @keyframes pulse{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(2.6)}}
 .pin .dot{fill:var(--pc,var(--pin));stroke:#0e1217;stroke-width:1.4;vector-effect:non-scaling-stroke}
-.pin use{fill:none;stroke:#0e1217;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.pin.on .dot{fill:#fff}.pin .dot{stroke-width:1.8}
+.pin use{fill:none;stroke:#e07a00;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.pin.on .dot{fill:#fff}.pin .dot{stroke-width:1.8}
 .mtools{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap}
 .map svg{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}.map svg.drag{cursor:grabbing}
 .ov{position:absolute;pointer-events:none;background:var(--glass);backdrop-filter:blur(8px) saturate(1.2);-webkit-backdrop-filter:blur(8px) saturate(1.2);border:1px solid var(--glass-border);color:var(--ink);opacity:.85}
@@ -209,12 +209,13 @@ button,input{font:inherit;font-size:15px}
 .it:hover{border-color:var(--glass-border);box-shadow:var(--shadow)}
 .it h4{margin:0;font:700 16px/1.3 var(--font)}.it p{margin:0;font-size:15px}
 .tt-pill{display:inline-flex;align-items:center;gap:5px;padding:1px 9px 1px 6px;border-radius:6px;color:var(--ink);border:1px solid var(--border);font-weight:600;font-size:12px}
-.tick span.bd{color:#1f2329;border-color:#d9d4ca}
+.tick span.bd{color:#e07a00;border-color:#d9d4ca}
 .flg{display:inline-flex;gap:4px;align-items:center;align-self:flex-start;color:var(--mut)}.flg img{display:block;width:22px;height:16px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18)}
 .tt .flg{align-self:center;gap:3px}.tt .flg img{width:16px;height:12px;border-radius:1.5px}.tt .flg svg.ic{width:14px;height:14px}
 .lp{margin:10px 0 4px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;font-size:14px;line-height:1.7}.lp b{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut);font-weight:600}.lp img{width:18px;height:13px;border-radius:2px}
 .nores{grid-column:1/-1;max-width:640px;padding:16px 18px;background:var(--panel);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow)}.nores h2{font-size:22px;color:var(--acc);margin-bottom:4px}.nores .sub{color:var(--mut);font-size:14px;margin:6px 0}.nores .sub a,.nores .lp a{color:var(--acc2)}
 .lp0{margin:0;border:0;padding:0}
+.tag.tg svg.ic,.tt-pill svg.ic{color:var(--acc)}
 .tag.tg{background:transparent;border:1px solid var(--border);color:var(--ink)}
 .tag{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;font-size:12px;font-weight:700;padding:2px 9px;border-radius:6px;color:#0e1217}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:13px;color:var(--mut);margin-top:auto;padding-top:6px}
