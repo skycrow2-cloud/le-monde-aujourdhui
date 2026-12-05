@@ -214,6 +214,7 @@ button,input{font:inherit;font-size:15px}
 .tt .flg{align-self:center;gap:3px}.tt .flg img{width:16px;height:12px;border-radius:1.5px}.tt .flg svg.ic{width:14px;height:14px}
 .lp{margin:10px 0 4px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;font-size:14px;line-height:1.7}.lp b{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut);font-weight:600}.lp img{width:18px;height:13px;border-radius:2px}
 .nores{grid-column:1/-1;max-width:640px;padding:16px 18px;background:var(--panel);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow)}.nores h2{font-size:22px;color:var(--acc);margin-bottom:4px}.nores .sub{color:var(--mut);font-size:14px;margin:6px 0}.nores .sub a,.nores .lp a{color:var(--acc2)}
+.lp0{margin:0;border:0;padding:0}
 .tag.tg{background:transparent;border:1px solid var(--border);color:var(--ink)}
 .tag{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;font-size:12px;font-weight:700;padding:2px 9px;border-radius:6px;color:#0e1217}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:13px;color:var(--mut);margin-top:auto;padding-top:6px}
@@ -254,6 +255,7 @@ aside h3{font-size:18px;margin-bottom:6px;color:var(--acc)}
       </tbody></table>
       <p class="mut">Valeurs relevées fin novembre–début décembre, pas de cotation en direct.</p>
     </section>
+    <section id="lpsec"><h3>Presse locale</h3><div id="lpbox"></div></section>
     <section>
       <h3>À venir</h3>
       <ul class="ag">
@@ -399,7 +401,7 @@ function localPress(country,k){const a=CC[country];const q=k?encodeURIComponent(
   const L=(PRESS[a]||[]).map(([n,home,srch])=>`<a href="${k?srch+q:home}">${n}</a>`);
   L.push(`<a href="https://news.google.com/search?q=${encodeURIComponent((k?k+' ':'')+country)}&hl=fr&gl=BE&ceid=BE:fr">Google Actualités (${escH(country)})</a>`);
   return `<div class="lp"><b>Presse locale${a?` <img src="flags/${a}.png" alt="" onerror="this.remove()">`:''} ${escH(country)}${k?` · « ${escH(k)} »`:''}</b><div>${L.join(' · ')}</div></div>`}
-const defCountry=()=>DEF.startsWith('c:')?DEF.slice(2):null;
+const defCountry=()=>{try{return DEF.startsWith('c:')?DEF.slice(2):null}catch(e){return null}};
 const ext=k=>{const q=encodeURIComponent(k);return [['Google Actualités',`https://news.google.com/search?q=${q}&hl=fr&gl=BE&ceid=BE:fr`],['Reuters',`https://www.reuters.com/site-search/?query=${q}`],['AP',`https://apnews.com/search?q=${q}`],['BBC',`https://www.bbc.co.uk/search?q=${q}`],['Le Monde',`https://www.lemonde.fr/recherche/?search_keywords=${q}`]].map(([n,u])=>`<a href="${u}">${n}</a>`).join(' · ')};
 const ic=t=>`<svg class="ic"><use href="#i-${t}"/></svg>`;
 const PRI=['Conflits','Santé','Décès','Météo','Politique','People','Climat','Économie','Tech','Société','Culture'];
@@ -414,12 +416,13 @@ const match=n=>(st.r==='Tout'||n[0]===st.r)&&(st.t==='Tous thèmes'||n[1]===st.t
 const escH=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 function subs(){$('subj').hidden=!SUBS.length;const v=$('q').value.trim();$('follow').disabled=!v||SUBS.some(x=>norm(x)===norm(v));$('subs').innerHTML=SUBS.map((k,i)=>{const c=N.filter(n=>hasK(n,k)).length;return `<button type="button" class="sb" data-i="${i}" aria-pressed="${st.k===k}">${escH(k)} <span class="mut">${c}</span><i data-x="${i}" aria-label="Retirer">×</i></button>`}).join('')}
 const saveSubs=()=>{try{localStorage.setItem('monde-subs',JSON.stringify(SUBS))}catch(_){};if(typeof pushPrefs==='function')pushPrefs()};
+function lpAside(){const c=defCountry()||'Belgique';const b=$('lpbox');if(b&&CC[c]!==undefined||b)b.innerHTML=localPress(c,st.q||st.k||'').replace('<div class="lp">','<div class="lp lp0">').replace('<b>Presse locale','<b>')}
 function render(){
   chips($('regions'),R,'r');chips($('themes'),T,'t');subs();
   const f=N.filter(match);
   $('count').hidden=!f.length;$('count').textContent=f.length+' dépêche'+(f.length>1?'s':'')+' sur '+N.length+(st.r!=='Tout'?' · '+st.r:'');
   $('news').innerHTML=f.length?f.map(n=>`<article class="it${n[8]&&st.r==='Tout'&&!st.q&&st.t==='Tous thèmes'?' lead':''}">${flags(n)}<h4>${n[3]}</h4><p>${n[4]}</p><div class="meta">${pill(n[1])}<span>${n[2]}</span>${n[7]?`<span>${n[7]}</span>`:''}<a href="${n[5]}">source</a><a href="${photo(n)}" title="Chercher des photos de cet évènement">photos ↗</a></div></article>`).join(''):`<div class="nores"><h2>${st.k?'Sujet : '+escH(st.k):st.q?'Recherche : '+escH(st.q):'Aucun résultat'}</h2><p class="sub">Rien ${(st.q||st.k)?'sur ce sujet ':''}dans cet instantané${st.r!=='Tout'?' ('+st.r+')':''}.</p>${(st.c||defCountry())?localPress(st.c||defCountry(),st.q||st.k):''}${(st.q||st.k)?`<p class="sub">En direct : ${ext(st.q||st.k)}</p>`:''}</div>`;
-  panel();paint();
+  panel();paint();lpAside();
 }
 function panel(){
   let l,h,sub;
