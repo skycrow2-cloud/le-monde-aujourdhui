@@ -206,6 +206,7 @@ button,input{font:inherit;font-size:15px}
 .flg{display:inline-flex;gap:4px;align-items:center;align-self:flex-start;color:var(--mut)}.flg img{display:block;width:22px;height:16px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18)}
 .tt .flg{align-self:center;gap:3px}.tt .flg img{width:16px;height:12px;border-radius:1.5px}.tt .flg svg.ic{width:14px;height:14px}
 .lp{margin:10px 0 4px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;font-size:14px;line-height:1.7}.lp b{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut);font-weight:600}.lp img{width:18px;height:13px;border-radius:2px}
+.nores{grid-column:1/-1;max-width:640px;padding:16px 18px;background:var(--panel);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow)}.nores h2{font-size:22px;color:var(--acc);margin-bottom:4px}.nores .sub{color:var(--mut);font-size:14px;margin:6px 0}.nores .sub a,.nores .lp a{color:var(--acc2)}
 .tag.tg{background:transparent;border:1px solid var(--border);color:var(--ink)}
 .tag{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;font-size:12px;font-weight:700;padding:2px 9px;border-radius:6px;color:#0e1217}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:13px;color:var(--mut);margin-top:auto;padding-top:6px}
@@ -377,13 +378,13 @@ const saveSubs=()=>{try{localStorage.setItem('monde-subs',JSON.stringify(SUBS))}
 function render(){
   chips($('regions'),R,'r');chips($('themes'),T,'t');subs();
   const f=N.filter(match);
-  $('count').textContent=f.length+' dépêche'+(f.length>1?'s':'')+' sur '+N.length+(st.r!=='Tout'?' · '+st.r:'');
-  $('news').innerHTML=f.length?f.map(n=>`<article class="it${n[8]&&st.r==='Tout'&&!st.q&&st.t==='Tous thèmes'?' lead':''}">${flags(n)}<h4>${n[3]}</h4><p>${n[4]}</p><div class="meta">${pill(n[1])}<span>${n[2]}</span>${n[7]?`<span>${n[7]}</span>`:''}<a href="${n[5]}">source</a><a href="${photo(n)}" title="Chercher des photos de cet évènement">photos ↗</a></div></article>`).join(''):`<div class="empty"><p style="margin:0 0 6px">Rien dans cet instantané${(st.q||st.k)?` sur « ${escH(st.q||st.k)} »`:''}. La page ne contient qu'une sélection de l'actualité internationale.</p>${(st.c||defCountry())?localPress(st.c||defCountry(),st.q||st.k):''}${(st.q||st.k)?`<p style="margin:6px 0 0">Ailleurs : ${ext(st.q||st.k)}</p>`:''}</div>`;
+  $('count').hidden=!f.length;$('count').textContent=f.length+' dépêche'+(f.length>1?'s':'')+' sur '+N.length+(st.r!=='Tout'?' · '+st.r:'');
+  $('news').innerHTML=f.length?f.map(n=>`<article class="it${n[8]&&st.r==='Tout'&&!st.q&&st.t==='Tous thèmes'?' lead':''}">${flags(n)}<h4>${n[3]}</h4><p>${n[4]}</p><div class="meta">${pill(n[1])}<span>${n[2]}</span>${n[7]?`<span>${n[7]}</span>`:''}<a href="${n[5]}">source</a><a href="${photo(n)}" title="Chercher des photos de cet évènement">photos ↗</a></div></article>`).join(''):`<div class="nores"><h2>${st.k?'Sujet : '+escH(st.k):st.q?'Recherche : '+escH(st.q):'Aucun résultat'}</h2><p class="sub">Rien ${(st.q||st.k)?'sur ce sujet ':''}dans cet instantané${st.r!=='Tout'?' ('+st.r+')':''}.</p>${(st.c||defCountry())?localPress(st.c||defCountry(),st.q||st.k):''}${(st.q||st.k)?`<p class="sub">En direct : ${ext(st.q||st.k)}</p>`:''}</div>`;
   panel();paint();
 }
 function panel(){
   let l,h,sub;
-  if(st.k&&!st.p&&!st.c){l=N.filter(match);h='Sujet : '+escH(st.k);sub=l.length?l.length+' dépêche'+(l.length>1?'s':'')+(st.r!=='Tout'?' · '+st.r:''):'Rien sur ce sujet dans cet instantané.';
+  if(st.k&&!st.p&&!st.c){l=N.filter(match);if(!l.length){$('panel').hidden=true;return}h='Sujet : '+escH(st.k);sub=l.length?l.length+' dépêche'+(l.length>1?'s':'')+(st.r!=='Tout'?' · '+st.r:''):'Rien sur ce sujet dans cet instantané.';
     $('panel').hidden=false;$('panel').innerHTML=`<button type="button" class="x" id="pclose" aria-label="Fermer">×</button><h2>${h}</h2><div class="sub">${sub}</div>`+l.map(n=>`<div class="pi"><span class="tag tg">${ic(n[1])}${LBL[n[1]]||n[1]} · ${n[2]}</span><h4>${n[3]}</h4><p>${n[4]}</p><p class="sub" style="margin:4px 0 0"><a href="${n[5]}">source</a> · <a href="${photo(n)}">photos ↗</a></p></div>`).join('')+`<p class="sub" style="margin-top:12px">En direct : ${ext(st.k)}</p>`+((st.c||defCountry())?localPress(st.c||defCountry(),st.k):'');return}
   if(st.p){l=N.filter(n=>n[6]===st.p);h=l[0][7];sub=l.length+' dépêche'+(l.length>1?'s':'')+' · '+l[0][0]}
   else if(st.c){const loc=N.filter(n=>n[6]&&PC[n[6]]===st.c);h=st.c;
