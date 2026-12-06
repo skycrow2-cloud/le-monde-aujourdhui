@@ -201,7 +201,7 @@ button,input{font:inherit;font-size:15px}
 .chips .sb i{font-style:normal;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:6px;color:var(--mut)}.chips .sb i:hover{color:var(--acc);background:var(--acc-soft)}
 .addf{display:flex;gap:6px;flex:1 1 320px}.addf input{flex:1}
 .addf button{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 14px;border:1px solid var(--border);border-radius:8px;background:var(--field);color:var(--acc);font:600 15px var(--font);cursor:pointer}.addf button:disabled{opacity:.45;cursor:default}.addf button:hover{border-color:var(--acc)}
-.pin.off{opacity:.6}.pin.off .ring{display:none}
+.nopin{color:#f4978e;font-weight:600}:root[data-theme=light] .nopin{color:#e0685c}.pin.off{opacity:.6}.pin.off .ring{display:none}
 </style>
 <nav class="bar"><div class="wrap">
   <div class="chips" id="regions"></div>
@@ -441,7 +441,7 @@ function panel(){
   if(st.p){l=N.filter(n=>n[6]===st.p);h=l[0][7];sub=l.length+' dépêche'+(l.length>1?'s':'')+' · '+l[0][0]}
   else if(st.c){const loc=N.filter(n=>n[6]&&PC[n[6]]===st.c);h=st.c;
     if(loc.length){l=loc;sub=loc.length+' dépêche'+(loc.length>1?'s':'')+' localisée'+(loc.length>1?'s':'')+' · '+st.r}
-    else{l=N.filter(n=>n[0]===st.r);sub='Aucune dépêche localisée dans ce pays. Voici celles de la région '+st.r+' :'}}
+    else{l=N.filter(n=>n[0]===st.r);sub='<span class="nopin">Aucune dépêche localisée dans ce pays. Voici celles de la région '+st.r+' :</span>'}}
   else if(st.r!=='Tout'){l=N.filter(n=>n[0]===st.r);h=st.r;sub=l.length+' dépêches · cliquez une balise pour le détail d\'un lieu'}
   else{$('panel').hidden=true;return}
   $('panel').hidden=false;$('panel').innerHTML=`<button type="button" class="x" id="pclose" aria-label="Fermer">×</button><h2>${h}</h2><div class="sub">${sub}</div>`+(st.c?localPress(st.c,st.q||st.k):'')+l.map(n=>`<div class="pi"><span class="tag tg">${ic(n[1])}${LBL[n[1]]||n[1]} · ${n[2]}</span><h4>${n[3]}</h4><p>${n[4]}</p><p class="sub" style="margin:4px 0 0"><a href="${n[5]}">source</a> · <a href="${photo(n)}">photos ↗</a></p></div>`).join('');
