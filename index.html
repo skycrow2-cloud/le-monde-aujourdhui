@@ -27,7 +27,7 @@ a{color:var(--acc2)}.wrap{max-width:1880px;margin:0 auto;padding-inline:max(3vw,
 button:focus-visible,input:focus-visible,a:focus-visible,path:focus-visible,g.pin:focus-visible{outline:none}x{outline:2px solid var(--acc);outline-offset:2px}
 span.bd{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;color:var(--acc);border:1px solid var(--border);flex:none;vertical-align:middle}span.bd svg.ic{width:14px!important;height:14px!important;vertical-align:0}
 svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px}
-:root:root{--sea:#cfe6f2;--land:#ece6db;--Monde:#d6dfe8}
+:root:root{--sea:#bcdcec;--land:#ece6db;--Monde:#dfe3e6}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -126,8 +126,9 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .map svg path.c.dim{opacity:.35}
 .map svg path.c{transform-box:fill-box;transform-origin:50% 60%;transition:opacity .2s,fill .2s,transform .25s ease,filter .25s ease}
 .map svg .land path.c.lift{opacity:1;transform:translateY(calc(var(--u,1)*-1.2px)) scale(1.015);filter:brightness(1.05) drop-shadow(0 calc(var(--u,1)*1.5px) calc(var(--u,1)*2.5px) rgba(30,55,80,.35));stroke:#fff;stroke-width:1.4}
-.map #svg{background:radial-gradient(130% 110% at 50% 35%,#eaf4fa 0%,#d3e7f1 55%,#bdd9e7 100%)}
-.map svg .land path.c{stroke:rgba(255,255,255,.85);stroke-width:.7}
+.map #svg{background:radial-gradient(130% 110% at 50% 35%,#dcedf7 0%,#bcdcec 55%,#9fcae0 100%)}
+.map #svg:not(.st-dots):not(.st-min) .land{filter:drop-shadow(0 0 .7px rgba(40,110,140,.85)) drop-shadow(0 1px 1.5px rgba(40,90,120,.25))}
+.map svg .land path.c{stroke:rgba(165,105,45,.55);stroke-width:.8}
 .map #svg .dotl{display:none;pointer-events:none}.map #svg.st-dots .dotl{display:inline}.map #svg .dotl path{fill:none;stroke-width:3.3;stroke-linecap:round;transition:stroke .2s}
 .map #svg.st-dots{background:radial-gradient(130% 110% at 50% 35%,#f7fafc 0%,#e9f1f6 60%,#dbe8ef 100%)}
 .map #svg.st-dots .land path.c{fill-opacity:0!important;stroke:none!important}.map #svg.st-dots .land path.c.lift{fill:#fff!important;fill-opacity:.45!important;stroke:#fff!important}
@@ -458,7 +459,7 @@ function paint(){if(!W)return;requestAnimationFrame(()=>{spread();labels()});
   svg.querySelectorAll('.dotl path').forEach(d=>{const r=d.dataset.r;d.style.stroke=st.r==='Tout'||r===st.r?col(r):'#cdd6de'});
   const MIN=MS==='min';
   svg.querySelectorAll('path.c').forEach(p=>{const r=p.dataset.r,known=R.includes(r);const c=known?col(r):'';const land=MIN?'#ffffff':col('land');
-    p.style.fill=st.r==='Tout'?(known&&!MIN?mix(c,land,.55):land):(r===st.r?(st.c&&p.dataset.n!==st.c?mix(c,land,.45):c):land);p.classList.toggle('dim',st.r!=='Tout'&&r!==st.r)});
+    p.style.fill=st.r==='Tout'?(known&&!MIN?mix(c,land,.88):land):(r===st.r?(st.c&&p.dataset.n!==st.c?mix(c,land,.45):c):land);p.classList.toggle('dim',st.r!=='Tout'&&r!==st.r)});
   svg.querySelectorAll('.pin').forEach(g=>{g.classList.toggle('on',g.dataset.k===st.p);g.style.display=(st.r==='Tout'||N.some(n=>n[6]===g.dataset.k&&n[0]===st.r))?'':'none';g.classList.toggle('off',!!(st.k||st.q)&&!N.some(n=>n[6]===g.dataset.k&&match(n)))})}
 function box(x0,y0,x1,y1,pad){let w=x1-x0,h=y1-y0;if(w<140){x0-=(140-w)/2;w=140}if(h<80){y0-=(80-h)/2;h=80}x0-=pad;y0-=pad;w+=2*pad;h+=2*pad;const k=1000/520;if(w/h<k){const nw=h*k;x0-=(nw-w)/2;w=nw}else{const nh=w/k;y0-=(nh-h)/2;h=nh}return`${x0} ${y0} ${w} ${h}`}
 function zoomC(n){const p=[...svg.querySelectorAll('path.c')].find(p=>p.dataset.n===n);if(!p)return;const b=p.getBBox();
