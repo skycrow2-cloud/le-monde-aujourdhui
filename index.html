@@ -141,6 +141,10 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 @media (prefers-reduced-motion:reduce){.map svg path.c.lift{transform:none}}
 .pin{cursor:pointer;outline:none}.pin .ring{fill:none;stroke:var(--pc,var(--pin));animation:pulse 2.2s ease-out infinite;transform-box:fill-box;transform-origin:center}
 @keyframes pulse{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(2.6)}}
+.pin .nw{display:none;fill:none;stroke:#ff8a00;stroke-width:3;vector-effect:non-scaling-stroke}
+.pin.new .nw{display:inline;animation:blink 1s ease-in-out infinite}.pin.new .ring{stroke:#ff8a00}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.1}}
+@media(prefers-reduced-motion:reduce){.pin.new .nw{animation:none}}
 .pin .dot{fill:var(--pc,var(--pin));stroke:#0e1217;stroke-width:1.4;vector-effect:non-scaling-stroke}
 .pin use{fill:none;stroke:#e07a00;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.pin.on .dot{fill:#fff}.pin .dot{stroke-width:1.8}
 .mtools{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap}
@@ -510,16 +514,23 @@ function proj(lat,lon){const {k,tx,ty}=W.proj,l=lon*Math.PI/180,f=lat*Math.PI/18
 function buildPins(){svg.querySelectorAll('.pin').forEach(g=>g.remove());PC={};
   const pins=[...new Set(N.filter(n=>n[6]&&W.places[n[6]]).map(n=>n[6]))];
   svg.insertAdjacentHTML('beforeend',pins.map(k=>{const [x,y]=W.places[k];const name=escH(N.find(n=>n[6]===k)[7]||'');const th=PRI.find(t=>N.some(n=>n[6]===k&&n[1]===t))||'Société';
-    return `<g class="pin" style="--pc:#fff" data-k="${k}" tabindex="0" role="button" aria-label="${name}" transform="translate(${x} ${y})"><g class="sc"><circle class="ring" r="9"/><circle class="dot" r="7.5"/><use href="#i-${th}" x="-5" y="-5" width="10" height="10"/></g></g>`}).join(''));
+    return `<g class="pin" style="--pc:#fff" data-k="${k}" tabindex="0" role="button" aria-label="${name}" transform="translate(${x} ${y})"><g class="sc"><circle class="nw" r="11.5"/><circle class="ring" r="9"/><circle class="dot" r="7.5"/><use href="#i-${th}" x="-5" y="-5" width="10" height="10"/></g></g>`}).join(''));
   svg.querySelectorAll('.pin').forEach(g=>{const [x,y]=W.places[g.dataset.k];const pt=new DOMPoint(x,y);for(const p of svg.querySelectorAll('path.c')){try{if(p.isPointInFill(pt)){PC[g.dataset.k]=p.dataset.n;break}}catch(_){}}});
-  setVB(cur)}
+  markNew();setVB(cur)}
+/* nouveaux événements depuis la dernière visite : repères clignotants */
+const hid=t=>{t=t.toLowerCase().replace(/\s+/g,' ').trim();let h=5381;for(let i=0;i<t.length;i++)h=(h*33^t.charCodeAt(i))>>>0;return h.toString(36)};
+let SEEN0=null;try{const v=JSON.parse(localStorage.getItem('monde-seen')||'null');if(Array.isArray(v))SEEN0=new Set(v)}catch(_){}
+const SEEN=new Set(SEEN0||[]);
+function markNew(){const ids=[];svg.querySelectorAll('.pin').forEach(g=>{const its=N.filter(n=>n[6]===g.dataset.k&&n.id);its.forEach(n=>ids.push(n.id));
+    if(SEEN0&&its.some(n=>!SEEN0.has(n.id)))g.classList.add('new')});
+  if(!ids.length)return;ids.forEach(i=>{SEEN.delete(i);SEEN.add(i)});try{localStorage.setItem('monde-seen',JSON.stringify([...SEEN].slice(-600)))}catch(_){}}
 /* données à jour écrites chaque matin par la tâche programmée (db news/current) */
 let LIVE=null;
 const okUrl=u=>typeof u==='string'&&/^https:\/\//.test(u)?u:'';
 function toTuple(it,i){const e=x=>escH(String(x||'').slice(0,400));const key=(typeof it.lat==='number'&&typeof it.lon==='number')?'g'+i:null;
   const reg=R.includes(it.region)&&it.region!=='Tout'?it.region:'Monde',th=T.includes(it.theme)&&it.theme!=='Tous thèmes'?it.theme:'Société';
   const n=[reg,th,e(it.date),e(it.title),e(it.summary),okUrl(it.source)||'#',key,e(it.city),!!it.lead];
-  n.fl=(Array.isArray(it.flags)?it.flags:[]).map(c=>String(c).toLowerCase()).filter(c=>/^[a-z]{2}$/.test(c)).slice(0,3);n.ll=key?[it.lat,it.lon]:null;n.flash=!!it.flash;n.local=!!it.local;return n}
+  n.fl=(Array.isArray(it.flags)?it.flags:[]).map(c=>String(c).toLowerCase()).filter(c=>/^[a-z]{2}$/.test(c)).slice(0,3);n.ll=key?[it.lat,it.lon]:null;n.flash=!!it.flash;n.local=!!it.local;n.id=hid(String(it.title||'')+'|'+String(it.city||''));return n}
 function applyLive(){if(!LIVE||!W)return;const items=LIVE.items.slice(0,150).map(toTuple);if(!items.length)return;
   items.forEach(n=>{if(n.ll)W.places[n[6]]=proj(n.ll[0],n.ll[1])});N=items;
   if(LIVE.updated){const d=new Date(LIVE.updated);if(!isNaN(d))$('upd').textContent='Mis à jour le '+d.toLocaleDateString('fr-BE',{weekday:'long',day:'numeric',month:'long'})+' à '+d.toLocaleTimeString('fr-BE',{hour:'2-digit',minute:'2-digit'})}
@@ -564,7 +575,7 @@ fetch('world.json').then(r=>r.json()).then(w=>{W=w;w.countries.forEach(c=>{if(c.
   svg.addEventListener('click',e=>{if(moved){e.stopImmediatePropagation();moved=false}},true);
   const zc=f=>{const b=svg.getBoundingClientRect();zoomAt(f,b.left+b.width/2,b.top+b.height/2)};$('zin').onclick=()=>zc(1/1.6);$('zout').onclick=()=>zc(1.6);
   new ResizeObserver(()=>{setVB(clampVB(fit(cur)));labels()}).observe(svg);
-  svg.addEventListener('click',e=>{const g=e.target.closest('.pin');if(g){st.p=g.dataset.k;st.c=null;const n=N.find(n=>n[6]===st.p);if(st.r!==n[0]){st.r=n[0];zoom(st.r)}render();return}
+  svg.addEventListener('click',e=>{const g=e.target.closest('.pin');if(g){g.classList.remove('new');st.p=g.dataset.k;st.c=null;const n=N.find(n=>n[6]===st.p);if(st.r!==n[0]){st.r=n[0];zoom(st.r)}render();return}
     const p=e.target.closest('path.c');if(!p)return;const r=p.dataset.r,n=p.dataset.n;st.p=null;
     if(st.c===n||!R.includes(r)){st.c=null;st.r='Tout';zoom('Tout')}else{st.c=n;st.r=r;zoomC(n)}render()});
   svg.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const g=e.target.closest('.pin');if(g){e.preventDefault();g.dispatchEvent(new MouseEvent('click',{bubbles:true}))}}});
