@@ -539,10 +539,17 @@ function applyLive(){if(!LIVE||!W)return;const items=LIVE.items.slice(0,150).map
 function renderMarkets(m){const tb=document.querySelector('.mk tbody');if(!tb)return;const mk=l=>{l=norm(l||'');return /brent|wti|petrol|oil/.test(l)?'oil':/bitcoin|btc|ether|crypto/.test(l)?'btc':/\/|eur|usd|jpy|chf|gbp|change/.test(l)?'fx':/vix|volat/.test(l)?'vix':/fed|bce|ecb|banque|taux/.test(l)?'bank':'growth'};tb.innerHTML=m.slice(0,10).map(x=>`<tr><td><span class="mi"><svg class="ic"><use href="#m-${mk(x.label)}"/></svg></span>${escH(x.label||'')}${x.note?`<div class="mut">${escH(x.note)}</div>`:''}</td><td>${escH(x.value||'')}</td></tr>`).join('')}
 let DB=null;
 const fileNews=async()=>{try{const r=await fetch('news.json',{cache:'no-store'});if(!r.ok)return;const d=await r.json();if(d&&Array.isArray(d.items)&&d.items.length){LIVE=d;applyLive()}}catch(e){}};
+const val=x=>!x?null:typeof x.data==='function'?x.data():(x.data&&typeof x.data==='object'?x.data:x);
+/* à chaque retour sur la page (onglet, appli rouverte), relire les dernières infos */
+let LAST_LOAD=Date.now();
+async function reloadNews(){LAST_LOAD=Date.now();try{if(DB){const d=val(await DB.doc('news/current').get());if(d&&Array.isArray(d.items)&&d.items.length){if(!LIVE||d.updated!==LIVE.updated){LIVE=d;applyLive()}return}}
+  const r=await fetch('news.json',{cache:'no-store'});if(!r.ok)return;const d=await r.json();if(d&&Array.isArray(d.items)&&d.items.length&&(!LIVE||d.updated!==LIVE.updated)){LIVE=d;applyLive()}}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-LAST_LOAD>120000)reloadNews()});
+window.addEventListener('pageshow',e=>{if(e.persisted)reloadNews()});
 (async()=>{try{if(!window.claude||!claude.use){fileNews();return}DB=await claude.use('db');if(!DB){fileNews();return}
   const t=setTimeout(()=>{},10000);
-  const snap=await DB.doc('news/current').get();clearTimeout(t);const val=x=>!x?null:typeof x.data==='function'?x.data():(x.data&&typeof x.data==='object'?x.data:x);const d=val(snap);
-  if(d&&Array.isArray(d.items)&&d.items.length){LIVE=d;applyLive()}
+  const snap=await DB.doc('news/current').get();clearTimeout(t);const d=val(snap);
+  if(d&&Array.isArray(d.items)&&d.items.length){LIVE=d;applyLive()}else fileNews();
   const ps=await DB.doc('prefs/main').get();const p=val(ps)||{};
   if(Array.isArray(p.subjects))p.subjects.filter(x=>typeof x==='string').forEach(k=>{if(!SUBS.some(x=>norm(x)===norm(k)))SUBS.push(k.slice(0,40))});
   if(!DEF&&typeof p.def==='string'){DEF=p.def;if(W){buildDef(W);applyDef()}}
