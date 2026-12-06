@@ -42,7 +42,7 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 <symbol id="i-Politique" viewBox="0 0 24 24"><path d="M3 21h18M5 18h14M6 18v-7M10 18v-7M14 18v-7M18 18v-7M3 9l9-6 9 6z"/></symbol>
 <symbol id="i-Décès" viewBox="0 0 24 24"><path d="M12 2.5c2.2 2.4 2.2 4.2 0 6-2.2-1.8-2.2-3.6 0-6zM8.5 11h7v10.5h-7zM6 21.5h12"/></symbol>
 <symbol id="i-People" viewBox="0 0 24 24"><path d="m12 2.5 2.9 5.9 6.6 1-4.8 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.8-4.6 6.6-1z"/></symbol>
-<symbol id="i-Économie" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8M15 7h6v6M3 21h18"/></symbol>
+<symbol id="i-Économie" viewBox="0 0 24 24"><path d="M5 11v10M12 6v10M19 2v10" stroke-width="1.6"/><path d="M5 13.5v5M12 8.5v5M19 4.5v5" stroke-width="4.6" stroke-linecap="butt"/></symbol>
 <symbol id="i-Tech" viewBox="0 0 24 24"><path d="M6 6h12v12H6zM9.5 9.5h5v5h-5zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
 <symbol id="i-Climat" viewBox="0 0 24 24"><path d="M14 14.8V4a2 2 0 0 0-4 0v10.8a4 4 0 1 0 4 0zM12 9v7"/></symbol>
 <symbol id="i-Société" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1M16 3.2a4 4 0 0 1 0 7.6M22 21v-1a5 5 0 0 0-3.5-4.8"/></symbol>
@@ -319,7 +319,7 @@ aside h3{font-size:18px;margin-bottom:6px;color:var(--acc)}
  .om,.gear{min-height:30px;width:30px}
  .clocks{display:flex!important;overflow-x:auto;gap:0;padding:2px 4px;scrollbar-width:none}.ck{flex:0 0 calc(100%/12);min-width:58px}.ck svg{width:24px;height:24px}.ck b{font-size:10px}.ck span{font-size:9.5px}
  .tt button{min-height:30px}.tick{font-size:12.5px}
- .map #svg{height:calc(100vh - 24px)}
+ .map svg#svg{height:max(170px,calc(100vh - 150px))}
  .legbtn{display:block;width:100%;min-height:34px;border:0;border-top:1px solid var(--border);background:var(--panel);color:var(--mut);font:600 13px var(--font);cursor:pointer}
  .map .legend{display:none}.map.legopen .legend{display:flex}
  .bar .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.bar .chips button{flex:none}
