@@ -65,7 +65,7 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .omt{display:none!important}
 .om{white-space:nowrap;display:inline-flex;justify-content:center;width:44px;padding:0!important;align-items:center;gap:8px;min-height:42px;padding:0 14px 0 10px;border:1px solid var(--border);border-radius:8px;background:var(--field);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}.om:hover,.gear:hover{border-color:var(--acc)}.om svg{width:26px;height:26px}
 .gear{display:inline-grid;place-items:center;width:44px;min-height:42px;padding:0;border:1px solid var(--border);border-radius:8px;background:var(--field);color:var(--acc);cursor:pointer}.gear svg{width:21px;height:21px;transition:transform .4s}.gear[aria-expanded=true] svg{transform:rotate(60deg)}
-.setpop{position:absolute;right:0;top:calc(100% + 6px);z-index:50;width:min(320px,92vw);padding:14px;background:var(--glass-strong);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border:1px solid var(--glass-border);border-radius:12px;box-shadow:var(--shadow)}
+.setpop{position:absolute;right:0;top:calc(100% + 6px);z-index:50;width:min(320px,92vw);padding:14px;background:var(--glass-strong);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border:1px solid var(--glass-border);border-radius:12px;box-shadow:var(--shadow);max-height:calc(100dvh - 80px);overflow-y:auto;overscroll-behavior:contain}
 .setpop h3{font-size:17px;color:var(--acc);margin-bottom:4px}.setpop .lbl{display:block;font-size:13px;color:var(--mut);margin:12px 0 6px}
 .setpop select{width:100%;min-height:42px;padding:0 10px;font:inherit;font-size:16px;border:1px solid var(--border);border-radius:8px;background:var(--field);color:var(--ink)}
 .seg{display:inline-flex;border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--field)}.seg button{min-height:38px;padding:0 11px;font:inherit;font-size:13px;border:0;background:transparent;color:var(--mut);cursor:pointer}.seg button+button{border-left:1px solid var(--border)}.seg button[aria-pressed=true]{background:var(--acc-soft);color:var(--acc);font-weight:700}
@@ -115,7 +115,7 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
           <label class="lbl" for="defsel">Vue par défaut à l'ouverture</label>
           <select id="defsel"></select>
           <p class="mut" style="margin:6px 0 0">Facultatif. La carte s'ouvre zoomée sur ce pays ou cette région, avec ses dépêches.</p>
-          <button type="button" class="helpbtn" id="helpbtn" aria-haspopup="dialog"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.6"/><path d="M12 17h.01"/></svg>Aide</button>
+          <label class="lbl">Alertes FLASH sur GSM</label><a class="helpbtn alertbtn" href="https://ntfy.sh/lma-flash-53a0a2f01b1af3" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>Activer les alertes</a><p class="mut" style="margin:6px 0 0">1. Installez l'appli gratuite ntfy (<a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener">Android</a>, <a href="https://apps.apple.com/app/ntfy/id1625396347" target="_blank" rel="noopener">iPhone</a>).<br>2. Abonnez-vous au canal <b class="topic">lma-flash-53a0a2f01b1af3</b> (bouton ci-dessus ou « + » dans l'appli).</p><button type="button" class="helpbtn" id="helpbtn" aria-haspopup="dialog"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.6"/><path d="M12 17h.01"/></svg>Aide</button>
         </div>
       </div></div>
   </div>
@@ -233,6 +233,7 @@ button,input{font:inherit;font-size:15px}
     <ul>
       <li><b>Teinte</b>&nbsp;: Clair, Gris ou Sombre.</li>
       <li><b>Vue par défaut</b>&nbsp;: la carte s'ouvre sur ce pays ou cette région.</li>
+      <li><b>Alertes FLASH sur GSM</b>&nbsp;: installez l'appli gratuite ntfy, puis « Activer les alertes » (ou « + » dans l'appli et le canal indiqué). Chaque nouvelle info FLASH s'affiche alors sur l'écran du GSM, quelques minutes après la mise à jour (vers 7 h, puis toutes les 3 h)&nbsp;; touchez-la pour ouvrir la page.</li>
     </ul>
     <p class="mut">Vos choix sont mémorisés.</p>
   </div>
@@ -240,6 +241,7 @@ button,input{font:inherit;font-size:15px}
 <style>
 .helpbtn{display:inline-flex;align-items:center;gap:7px;width:100%;margin-top:14px;min-height:40px;padding:0 12px;font:inherit;font-size:14px;font-weight:600;border:1px solid var(--border);border-radius:8px;background:var(--field);color:var(--acc);cursor:pointer}
 .helpbtn:hover{border-color:var(--acc)}
+.alertbtn{margin-top:0;text-decoration:none;box-sizing:border-box}.setpop .topic{font-weight:600;color:var(--ink);word-break:break-all;user-select:all}.setpop .mut a{color:var(--acc2)}
 .hlp{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:12px;background:rgba(8,11,15,.55)}
 .hlpbox{display:flex;flex-direction:column;width:min(560px,100%);max-height:calc(100vh - 24px);max-height:min(86vh,calc(100dvh - 24px));background:var(--panel);border:1px solid var(--glass-border);border-radius:12px;box-shadow:var(--shadow);color:var(--ink);outline:none}
 :root[data-theme=light] .hlpbox{background:rgba(250,249,246,.97)}
