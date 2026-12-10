@@ -142,12 +142,19 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .map svg .grat{fill:none;stroke:#fff;stroke-opacity:.55;stroke-width:.6;vector-effect:non-scaling-stroke;pointer-events:none}
 .map svg .rim{fill:none;stroke:#a9cbdc;stroke-width:1;vector-effect:non-scaling-stroke;pointer-events:none}
 @media (prefers-reduced-motion:reduce){.map svg path.c.lift{transform:none}}
-.pin{cursor:pointer;outline:none}.pin .ring{fill:none;stroke:var(--pc,var(--pin));animation:pulse 2.2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.pin{cursor:pointer;outline:none}.pin .ring{display:none}
+.rings{position:absolute;left:0;top:0;right:0;pointer-events:none;overflow:hidden;contain:strict;z-index:0}
+.rgw{position:absolute;left:0;top:0;width:0;height:0}
+.rgw i{position:absolute;left:calc(var(--rp,9.45px)*-1);top:calc(var(--rp,9.45px)*-1);width:calc(var(--rp,9.45px)*2);height:calc(var(--rp,9.45px)*2);box-sizing:border-box;border-radius:50%;border:calc(var(--rp,9.45px)/9) solid #fff;animation:pulse2 2.2s ease-out infinite;will-change:transform,opacity}
+.rgw.new i{border-color:#ff8a00}.rgw.off i{display:none}
+.rgw b{display:none;position:absolute;left:calc(var(--rp,9.45px)*-1.278 - 1.5px);top:calc(var(--rp,9.45px)*-1.278 - 1.5px);width:calc(var(--rp,9.45px)*2.556 + 3px);height:calc(var(--rp,9.45px)*2.556 + 3px);box-sizing:border-box;border-radius:50%;border:3px solid #ff8a00;animation:blink 1s ease-in-out infinite;will-change:opacity}
+.rgw.new b{display:block}.rgw.off b{opacity:.6}
+@keyframes pulse2{0%{opacity:.85;transform:scale(.83)}100%{opacity:0;transform:scale(2.6)}}
 @keyframes pulse{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(2.6)}}
 .pin .nw{display:none;fill:none;stroke:#ff8a00;stroke-width:3;vector-effect:non-scaling-stroke}
-.pin.new .nw{display:inline;animation:blink 1s ease-in-out infinite}.pin.new .ring{stroke:#ff8a00}
+.pin.new .nw{display:none}.pin.new .ring{stroke:#ff8a00}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.1}}
-@media(prefers-reduced-motion:reduce){.pin.new .nw{animation:none}}
+@media(prefers-reduced-motion:reduce){.rgw b{animation:none}}
 .pin .dot{fill:var(--pc,var(--pin));stroke:#0e1217;stroke-width:1.4;vector-effect:non-scaling-stroke}
 .pin use{fill:none;stroke:#e07a00;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.pin.on .dot{fill:#fff}.pin .dot{stroke-width:1.8}
 .mtools{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap}
@@ -545,7 +552,14 @@ function spread(){const gs=[...svg.querySelectorAll('.pin')].filter(g=>g.style.d
   const P=gs.map(g=>{const [x,y]=W.places[g.dataset.k];return{g,x:(x-cur[0])/u,y:(y-cur[1])/u,dx:0,dy:0}});
   for(let it=0;it<24;it++)for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j];let vx=(b.x+b.dx)-(a.x+a.dx),vy=(b.y+b.dy)-(a.y+a.dy),d=Math.hypot(vx,vy);
     if(d<R){if(d<.01){vx=Math.cos(i+j);vy=Math.sin(i+j);d=1}const m=(R-d)/2/d;a.dx-=vx*m;a.dy-=vy*m;b.dx+=vx*m;b.dy+=vy*m}}
-  P.forEach(p=>p.g.querySelector('.sc').setAttribute('transform',`translate(${p.dx*u} ${p.dy*u}) scale(${s})`))}
+  P.forEach(p=>p.g.querySelector('.sc').setAttribute('transform',`translate(${p.dx*u} ${p.dy*u}) scale(${s})`));syncRings(P,s/u)}
+/* halos animés en HTML (calque GPU) : évite de redessiner toute la carte à chaque image */
+const RG=new Map();
+function syncRings(P,k){let L=$('rings');if(!L){L=document.createElement('div');L.id='rings';L.className='rings';L.setAttribute('aria-hidden','true');svg.after(L)}
+  L.style.height=svg.clientHeight+'px';L.style.setProperty('--rp',(9*k).toFixed(2)+'px');const keep=new Set();
+  P.forEach(p=>{const key=p.g.dataset.k;keep.add(key);let e=RG.get(key);if(!e){e=document.createElement('div');e.className='rgw';e.innerHTML='<b></b><i></i>';L.appendChild(e);RG.set(key,e)}
+    e.style.transform=`translate3d(${(p.x+p.dx).toFixed(1)}px,${(p.y+p.dy).toFixed(1)}px,0)`;e.classList.toggle('new',p.g.classList.contains('new'));e.classList.toggle('off',p.g.classList.contains('off'))});
+  RG.forEach((e,key)=>{if(!keep.has(key)){e.remove();RG.delete(key)}})}
 /* échelle : projection Natural Earth (k, translate) */
 function latAt(yv){if(!W||!W.proj)return 0;const {k,ty}=W.proj,Y=(ty-yv)/k;let f=Y;for(let i=0;i<8;i++){const f2=f*f,fy=f*(1.007226+f2*(0.015085+f2*f2*(-0.044475+0.028874*f2-0.005916*f2*f2)))-Y,
   dy=1.007226+f2*(3*0.015085+f2*f2*(7*-0.044475+9*0.028874*f2-11*0.005916*f2*f2));f-=fy/dy}return Math.max(-1.5,Math.min(1.5,f))}
