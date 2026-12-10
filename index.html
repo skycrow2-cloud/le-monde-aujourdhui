@@ -90,10 +90,12 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .tick .lab{flex:none;display:flex;align-items:center;gap:6px;padding:0 14px;background:#fff;color:#e07a00;border-right:1px solid #e4dfd6;font-weight:800;letter-spacing:.02em}
 .tick .lab i{width:8px;height:8px;border-radius:50%;background:#e5484d;animation:blink 1.4s infinite}
 @keyframes blink{50%{opacity:.2}}
-.tv{overflow:hidden;flex:1;mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
-.tt{display:flex;width:max-content;animation:roll var(--dur,80s) linear infinite}
-.tick:hover .tt,.tick:focus-within .tt{animation-play-state:paused}
-@keyframes roll{to{transform:translateX(-50%)}}
+.tv{overflow:hidden;flex:1;position:relative;contain:layout paint;isolation:isolate}
+.tv::before,.tv::after{content:"";position:absolute;top:0;bottom:0;width:24px;z-index:1;pointer-events:none}
+.tv::before{left:0;background:linear-gradient(90deg,#fff,rgba(255,255,255,0))}.tv::after{right:0;background:linear-gradient(270deg,#fff,rgba(255,255,255,0))}
+.tt{display:flex;width:max-content;animation:roll var(--dur,80s) linear infinite;will-change:transform;transform:translate3d(0,0,0);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+@media (hover:hover){.tick:hover .tt{animation-play-state:paused}}.tick:focus-within .tt:has(:focus-visible){animation-play-state:paused}
+@keyframes roll{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
 .tt button{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:0 18px;border:0;background:transparent;color:#1f2329;font:inherit;cursor:pointer;white-space:nowrap}
 .tt button:hover b{color:#d97a00}.tt button+button{border-left:1px solid #e4dfd6}
 .tt em{font-style:normal;font-size:12px;color:#5b626d}.tt .rd{width:8px;height:8px;border-radius:50%}
@@ -652,7 +654,7 @@ render();
 const FL=['Iran : dix mois','Mort d\'Andy','Pitt et Jolie','Kyiv frappée','Sarov','RDC : l\'épidémie','Gaza : pluies','Edmundo González','Dossiers Epstein','Espagne : Feijóo','Lagarde élue','Mort de Warren Buffett','Bitcoin au plus bas','Intercepter les missiles'];
 function ticker(){let items=N.map((n,i)=>n.flash?i:-1).filter(i=>i>=0);if(!items.length)items=FL.map(f=>N.findIndex(n=>n[3].startsWith(f))).filter(i=>i>=0);
   const one=items.map(i=>{const n=N[i];return `<button type="button" data-i="${i}">${flags(n)}${bd(n[1])}<em>${n[2]}${n[7]?' · '+n[7]:''}</em><b>${n[3]}</b></button>`}).join('');
-  $('tt').innerHTML=one+one.replace(/<button /g,'<button tabindex="-1" aria-hidden="true" ');$('tt').style.setProperty('--dur',items.length*9+'s')}
+  const h=one+one.replace(/<button /g,'<button tabindex="-1" aria-hidden="true" ');if($('tt').dataset.h!==h){$('tt').innerHTML=h;$('tt').dataset.h=h;$('tt').style.setProperty('--dur',items.length*9+'s')}}
 $('tt').onclick=e=>{const b=e.target.closest('button');if(!b)return;const n=N[+b.dataset.i];st.k=null;st.c=null;st.q='';$('q').value='';
   if(n[6]){st.p=n[6];st.r=n[0];zoom(st.r)}else{st.p=null;st.r=n[0];zoom(st.r)}render();$('map').scrollIntoView({behavior:'smooth',block:'center'})};
 ticker();
@@ -700,7 +702,7 @@ function tick(){const d=new Date();C.forEach(([n,z],i)=>{const el=$('ck'+i),[h,m
     svgEl.querySelectorAll('.h,.m').forEach(l=>l.setAttribute('stroke',night?'#e6eaee':'#1b1d20'))}
   const set=(c,a)=>{const l=el.querySelector(c);l.style.transformOrigin='50px 50px';l.style.transform=`rotate(${a}deg)`;l.style.transition='none'};
   set('.h',(h%12)*30+mm/2);set('.m',mm*6);set('.s',s*6);
-  {const wd=part(d,z,{weekday:'short'}),bw=part(d,'Europe/Brussels',{weekday:'short'});el.querySelector('span').textContent=part(d,z,{hour:'2-digit',minute:'2-digit'})+(wd!==bw?' · '+wd:'')}});}
+  {const wd=part(d,z,{weekday:'short'}),bw=part(d,'Europe/Brussels',{weekday:'short'});const sp=el.querySelector('span'),tx=part(d,z,{hour:'2-digit',minute:'2-digit'})+(wd!==bw?' · '+wd:'');if(sp.textContent!==tx)sp.textContent=tx}});}
 tick();setInterval(tick,1000);
 }
 </script>
