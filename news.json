@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "city": "Jérusalem",
+   "date": "10 déc.",
+   "flags": [
+    "il"
+   ],
+   "flash": true,
+   "lat": 31.78,
+   "lead": true,
+   "local": false,
+   "lon": 35.21,
+   "region": "Moyen-Orient",
+   "source": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html",
+   "summary": "La Knesset a accordé sa confiance au gouvernement de Gadi Eisenkot par 58 voix contre 50 ; l'ex-chef d'état-major met fin à l'ère Netanyahu.",
+   "theme": "Politique",
+   "title": "Israël : Eisenkot devient Premier ministre, Netanyahu évincé"
+  },
+  {
+   "date": "10 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": false,
+   "lead": false,
+   "local": true,
+   "region": "Europe",
+   "theme": "Tech",
+   "title": "Orange : la marque hey! piratée, 30 000 clients touchés",
+   "summary": "Un incident de cybersécurité a permis de copier les données d'identification d'environ 30 000 clients de la marque numérique d'Orange Belgique, prévenus individuellement.",
+   "source": "https://www.lavenir.net/actu/2026/12/10/le-recap-manifestation-a-bruxelles-jusqua-14000-participants-une-femme-tuee-au-passage-a-niveau-la-marque-digitale-dorange-piratee-CQIYTB2OYZCWXNLWK6GQAMNULU/"
+  },
+  {
    "city": "New York",
    "date": "10 déc.",
    "flags": [
@@ -414,23 +445,6 @@
    "summary": "Des vents jusqu'à 100 km/h ont abattu des arbres et privé de courant de nombreux foyers.",
    "theme": "Météo",
    "title": "Paraguay : au moins onze morts dans une tempête nocturne"
-  },
-  {
-   "city": "Jérusalem",
-   "date": "10 déc.",
-   "flags": [
-    "il"
-   ],
-   "flash": true,
-   "lat": 31.78,
-   "lead": true,
-   "local": false,
-   "lon": 35.21,
-   "region": "Moyen-Orient",
-   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/10/israel-eisenkot-en-passe-de-detroner-netanyahu-ROVSLSGODNBVJA2UN6RHMXIJ6E/",
-   "summary": "Le vote de confiance débute à 15h30 GMT ; l'ex-général n'a besoin que d'une majorité relative et dirigerait un gouvernement minoritaire « d'urgence », passation prévue vendredi.",
-   "theme": "Politique",
-   "title": "Israël : la Knesset vote ce jeudi, Eisenkot devrait détrôner Netanyahu"
   },
   {
    "city": "Oslo",
@@ -1167,18 +1181,6 @@
    "summary": "De nouveaux bombardements ont touché des civils dans la région.",
    "theme": "Conflits",
    "title": "Est de la RDC : des civils blessés dans des frappes"
-  },
-  {
-   "date": "9 déc.",
-   "flags": [],
-   "flash": false,
-   "lead": false,
-   "local": false,
-   "region": "Monde",
-   "source": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf",
-   "summary": "L'ONG prévient que cette baisse masque des risques croissants pour la presse.",
-   "theme": "Société",
-   "title": "RSF : le nombre de journalistes tués au plus bas depuis 20 ans"
   }
  ],
  "markets": [
@@ -1208,5 +1210,5 @@
    "value": "Fed 4-4,25 %"
   }
  ],
- "updated": "2026-12-10T18:55:00+01:00"
+ "updated": "2026-12-10T21:53:00+01:00"
 }
