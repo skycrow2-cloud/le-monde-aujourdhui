@@ -9,6 +9,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Le monde">
 <meta name="theme-color" content="#0e1217">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
 <script>try{var t=JSON.parse(localStorage.getItem("monde-theme")||"null");if(t&&t!=="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <style>
 /* VOICE: habillage repris d'Our Météo : sobre, technique, lisible.
@@ -720,5 +722,6 @@ function tick(){const d=new Date();C.forEach(([n,z],i)=>{const el=$('ck'+i),[h,m
 tick();setInterval(tick,1000);
 }
 </script>
+<script>if("serviceWorker"in navigator&&/github\.io$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(function(){})</script>
 </body>
 </html>
