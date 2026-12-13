@@ -501,7 +501,7 @@ function panel(){
   let l,h,sub;
   if(st.k&&!st.p&&!st.c){l=N.filter(match);if(!l.length){$('panel').hidden=true;return}h='Sujet : '+escH(st.k);sub=l.length?l.length+' dépêche'+(l.length>1?'s':'')+(st.r!=='Tout'?' · '+st.r:''):'Rien sur ce sujet dans cet instantané.';
     $('panel').hidden=false;$('panel').innerHTML=`<button type="button" class="x" id="pclose" aria-label="Fermer">×</button><h2>${h}</h2><div class="sub">${sub}</div>`+l.map(n=>`<div class="pi"><span class="tag tg">${ic(n[1])}${LBL[n[1]]||n[1]} · ${n[2]}</span><h4>${n[3]}</h4><p>${n[4]}</p><p class="sub" style="margin:4px 0 0"><a href="${n[5]}">source</a> · <a href="${photo(n)}">photos ↗</a></p></div>`).join('')+`<p class="sub" style="margin-top:12px">En direct : ${ext(st.k)}</p>`+localPress(st.c||defCountry()||'Belgique',st.k);return}
-  if(st.p){l=N.filter(n=>n[6]===st.p);h=l[0][7];sub=l.length+' dépêche'+(l.length>1?'s':'')+' · '+l[0][0]}
+  if(st.p){l=atPin(st.p);h=l[0][7];sub=l.length+' dépêche'+(l.length>1?'s':'')+' · '+l[0][0]}
   else if(st.c){const loc=N.filter(n=>n[6]&&PC[n[6]]===st.c);h=st.c;
     if(loc.length){l=loc;sub=loc.length+' dépêche'+(loc.length>1?'s':'')+' localisée'+(loc.length>1?'s':'')+' · '+st.r}
     else{l=N.filter(n=>n[0]===st.r);sub='<span class="nopin">Aucune dépêche localisée dans ce pays. Voici celles de la région '+st.r+' :</span>'}}
@@ -530,7 +530,7 @@ function paint(){if(!W)return;requestAnimationFrame(()=>{spread();labels()});
   const MIN=MS==='min';
   svg.querySelectorAll('path.c').forEach(p=>{const r=p.dataset.r,known=R.includes(r);const c=known?col(r):'';const land=MIN?'#ffffff':col('land');
     p.style.fill=st.r==='Tout'?(known&&!MIN?mix(c,land,.88):land):(r===st.r?(st.c&&p.dataset.n!==st.c?mix(c,land,.45):c):land);p.classList.toggle('dim',st.r!=='Tout'&&r!==st.r)});
-  svg.querySelectorAll('.pin').forEach(g=>{g.classList.toggle('on',g.dataset.k===st.p);g.style.display=(st.r==='Tout'||N.some(n=>n[6]===g.dataset.k&&n[0]===st.r))?'':'none';g.classList.toggle('off',!!(st.k||st.q)&&!N.some(n=>n[6]===g.dataset.k&&match(n)))})}
+  svg.querySelectorAll('.pin').forEach(g=>{g.classList.toggle('on',g.dataset.k===st.p);const its=N.filter(n=>n[6]===g.dataset.k&&(st.r==='Tout'||n[0]===st.r));const T0=st.t==='Tous thèmes';g.style.display=its.length&&(T0||its.some(n=>n[1]===st.t))?'':'none';const u=g.querySelector('use');if(u)u.setAttribute('href','#i-'+(T0?g.dataset.th:st.t));g.classList.toggle('off',!!(st.k||st.q)&&!N.some(n=>n[6]===g.dataset.k&&match(n)))})}
 function box(x0,y0,x1,y1,pad){let w=x1-x0,h=y1-y0;if(w<140){x0-=(140-w)/2;w=140}if(h<80){y0-=(80-h)/2;h=80}x0-=pad;y0-=pad;w+=2*pad;h+=2*pad;const k=1000/520;if(w/h<k){const nw=h*k;x0-=(nw-w)/2;w=nw}else{const nh=w/k;y0-=(nh-h)/2;h=nh}return`${x0} ${y0} ${w} ${h}`}
 function zoomC(n){const p=[...svg.querySelectorAll('path.c')].find(p=>p.dataset.n===n);if(!p)return;const b=p.getBBox();
   if(b.width>500){animVB('0 0 1000 520');return}animVB(box(b.x,b.y,b.x+b.width,b.y+b.height,25))}
@@ -584,7 +584,7 @@ function proj(lat,lon){const {k,tx,ty}=W.proj,l=lon*Math.PI/180,f=lat*Math.PI/18
 function buildPins(){svg.querySelectorAll('.pin').forEach(g=>g.remove());PC={};
   const pins=[...new Set(N.filter(n=>n[6]&&W.places[n[6]]).map(n=>n[6]))];
   svg.insertAdjacentHTML('beforeend',pins.map(k=>{const [x,y]=W.places[k];const name=escH(N.find(n=>n[6]===k)[7]||'');const th=PRI.find(t=>N.some(n=>n[6]===k&&n[1]===t))||'Société';
-    return `<g class="pin" style="--pc:#fff" data-k="${k}" tabindex="0" role="button" aria-label="${name}" transform="translate(${x} ${y})"><g class="sc"><circle class="nw" r="11.5"/><circle class="ring" r="9"/><circle class="dot" r="7.5"/><use href="#i-${th}" x="-5" y="-5" width="10" height="10"/></g></g>`}).join(''));
+    return `<g class="pin" style="--pc:#fff" data-k="${k}" data-th="${th}" tabindex="0" role="button" aria-label="${name}" transform="translate(${x} ${y})"><g class="sc"><circle class="nw" r="11.5"/><circle class="ring" r="9"/><circle class="dot" r="7.5"/><use href="#i-${th}" x="-5" y="-5" width="10" height="10"/></g></g>`}).join(''));
   svg.querySelectorAll('.pin').forEach(g=>{const [x,y]=W.places[g.dataset.k];const pt=new DOMPoint(x,y);for(const p of svg.querySelectorAll('path.c')){try{if(p.isPointInFill(pt)){PC[g.dataset.k]=p.dataset.n;break}}catch(_){}}});
   markNew();setVB(cur)}
 /* nouveaux événements depuis la dernière visite : repères clignotants */
@@ -625,7 +625,8 @@ window.addEventListener('pageshow',e=>{if(e.persisted)reloadNews()});
   if(!DEF&&typeof p.def==='string'){DEF=p.def;if(W){buildDef(W);applyDef()}}
   saveSubs();render()}catch(e){}})();
 function pushPrefs(){if(!DB)return;try{DB.doc('prefs/main').set({subjects:SUBS,def:DEF||'',city:'Liège',updated:new Date().toISOString()})}catch(e){}}
-function pinTip(k){const its=N.filter(n=>n[6]===k);const sh=its.slice(0,5);
+function atPin(k){const a=N.filter(n=>n[6]===k),t=a.filter(n=>st.t==='Tous thèmes'||n[1]===st.t);return t.length?t:a}
+function pinTip(k){const its=atPin(k);const sh=its.slice(0,5);
   return `<span class="th">${escH(its[0][7])} · ${its.length} info${its.length>1?'s':''}</span>`+sh.map(n=>`<span class="tl">${bd(n[1])}<span>${n[3]}${its.length===1?`<span class="tm">${n[2]} · ${n[4]}</span>`:''}</span></span>`).join('')+(its.length>5?`<span class="tm">+ ${its.length-5} autre(s)</span>`:'')+`<span class="tm">Cliquer pour le détail</span>`}
 fetch('world.json').then(r=>r.json()).then(w=>{W=w;w.countries.forEach(c=>{if(c.a)CC[c.n]=c.a});
   const G=[];for(let lo=-180;lo<=180;lo+=20){let d='';for(let la=-85;la<=85;la+=5){const [x,y]=proj(la,lo);d+=(la===-85?'M':'L')+x+' '+y}G.push(d)}
