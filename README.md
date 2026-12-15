@@ -47,3 +47,7 @@ Activer GitHub Pages (branche `main`, dossier racine), puis ouvrir `https://skyc
 - Sources des informations : liens « source » de chaque article.
 
 © 2026 A. Legat. Tous droits réservés.
+
+## Drapeaux locaux
+
+`flags/loc/` : drapeaux des communes, provinces et régions belges (d'après [niemela/flags](https://github.com/niemela/flags), images issues de Wikimedia Commons) et de quelques États ou régions étrangers (d'après [fonttools/region-flags](https://github.com/fonttools/region-flags)). Ils s'affichent dans les infos (pas dans le flash), d'après la ville de l'info, ou via un champ facultatif `lflags`.
