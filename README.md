@@ -50,4 +50,4 @@ Activer GitHub Pages (branche `main`, dossier racine), puis ouvrir `https://skyc
 
 ## Drapeaux de province
 
-Dans les infos (pas dans le flash), un drapeau de province ou d'équivalent (État, Land, région, oblast…) suit les drapeaux de pays. Il est trouvé d'après la position (lat, lon) de l'info, grâce aux contours de `flags/prov.json` (d'après Natural Earth, domaine public) ; les drapeaux sont dans la planche `flags/prov.png` (d'après [niemela/flags](https://github.com/niemela/flags), images issues de Wikimedia Commons).
+Dans les infos (pas dans le flash), le drapeau de la commune quand elle est reconnue (`flags/com.png`, `flags/com.json` : communes belges et grandes villes du monde), sinon un drapeau de province ou d'équivalent (État, Land, région, oblast…) suit les drapeaux de pays. Il est trouvé d'après la position (lat, lon) de l'info, grâce aux contours de `flags/prov.json` (d'après Natural Earth, domaine public) ; les drapeaux sont dans la planche `flags/prov.png` (d'après [niemela/flags](https://github.com/niemela/flags), images issues de Wikimedia Commons).

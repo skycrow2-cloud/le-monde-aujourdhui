@@ -284,6 +284,7 @@ button,input{font:inherit;font-size:15px}
 .tick span.bd{color:#e07a00;border-color:#d9d4ca}
 .flg{display:inline-flex;gap:4px;align-items:center;align-self:flex-start;color:var(--mut)}.flg img{display:block;width:22px;height:16px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18)}
 .flg .lfi{display:block;width:22px;height:16px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18);background:url(flags/prov.png) no-repeat;background-size:704px 640px}
+.flg .lfi.lfc{background-image:url(flags/com.png);background-size:704px 496px}
 .flg .lf{display:inline-flex;gap:4px;align-items:center;margin-left:3px;padding-left:7px;border-left:1px solid var(--border)}
 .tt .flg{align-self:center;gap:3px}.tt .flg img{width:16px;height:12px;border-radius:1.5px}.tt .flg svg.ic{width:14px;height:14px}
 .lp{margin:10px 0 4px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;font-size:14px;line-height:1.7}.lp b{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut);font-weight:600}.lp img{width:18px;height:13px;border-radius:2px}
@@ -459,7 +460,7 @@ let N=[
 ];
 const FC=["ir us", "bh ir", "ir", "ps", "ps", "kw it", "ua", "ua", "pl ua", "ru", "fr gb", "ua", "eu ua", "es", "fr ch", "eu", "rs", "ge", "fr gb", "fr", "fr", "eu", "ba", "ve", "us", "us", "br ar", "mx us", "sv", "us", "kp cn", "cn", "hk", "fr", "cd", "ke", "eg", "", "us", "", "un", "", "us", "", "es", "gb", "us", "ug", "fr", "fr", "us", "us", "us"];N.forEach((n,i)=>n.fl=(FC[i]||'').split(' ').filter(Boolean));
 const flags=n=>n.fl.length?`<span class="flg" title="${n[0]}">${n.fl.map(c=>`<img src="flags/${c}.png" alt="${c.toUpperCase()}" width="22" height="16">`).join('')}</span>`:`<span class="flg" title="${n[0]}"><svg class="ic" viewBox="0 0 24 24"><use href="#i-globe"/></svg></span>`;
-/* drapeau de la province (ou équivalent : État, Land, région…) : uniquement dans les infos, pas dans le flash */
+/* drapeau de la commune si elle est reconnue, sinon de la province (ou équivalent : État, Land, région…) : uniquement dans les infos, pas dans le flash */
 let PROV=null;
 fetch('flags/prov.json').then(r=>r.json()).then(d=>{PROV=d.c.map((c,i)=>{const polys=d.p[i].map(f=>{const pts=[];let x=0,y=0;for(let k=0;k<f.length;k+=2){x+=f[k];y+=f[k+1];pts.push([x,y])}
   let a=0,b=[1e9,1e9,-1e9,-1e9];pts.forEach((p,j)=>{const q=pts[(j+1)%pts.length];a+=p[0]*q[1]-q[0]*p[1];b=[Math.min(b[0],p[0]),Math.min(b[1],p[1]),Math.max(b[2],p[0]),Math.max(b[3],p[1])]});return{pts,b,a:Math.abs(a)/2}});
@@ -470,7 +471,12 @@ function provOf(n){if(!PROV||!n.ll)return null;const x=n.ll[1]*100,y=n.ll[0]*100
     if(x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3]&&pip(x,y,g.pts)){if(g.a<ba){ba=g.a;best=P}}
     else if(!best&&x>=b[0]-30&&x<=b[2]+30&&y>=b[1]-30&&y<=b[3]+30){for(const p of g.pts){const dd=Math.hypot(p[0]-x,p[1]-y);if(dd<nd){nd=dd;near=P}}}}}
   return best||near}
-const locFlags=n=>{if(n.pv===undefined&&PROV)n.pv=provOf(n);const P=n.pv;if(!P||P.i<0)return '';
+let COM=null;fetch('flags/com.json').then(r=>r.json()).then(d=>{COM=d;if(typeof render==='function')render()}).catch(()=>{});
+const unesc=x=>String(x||'').replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&#39;|&apos;/g,"'").replace(/’/g,"'");
+function comOf(n){if(!COM)return null;const m=/^([^:]{2,40}) :/.exec(unesc(n[3]));const nm=[n[7],m&&m[1]].filter(Boolean).map(x=>norm(unesc(x)).trim());
+  for(const x of nm)for(const c of n.fl){const k=COM.m[c+'|'+x];if(k!==undefined)return{i:k,n:COM.n[k]}}return null}
+const locFlags=n=>{if(n.cm===undefined&&COM)n.cm=comOf(n);if(n.cm)return `<span class="lf"><i class="lfi lfc" role="img" aria-label="${escH(n.cm.n)}" title="${escH(n.cm.n)}" style="background-position:${-(n.cm.i%32)*22}px ${-Math.floor(n.cm.i/32)*16}px"></i></span>`;
+  if(n.pv===undefined&&PROV)n.pv=provOf(n);const P=n.pv;if(!P||P.i<0)return '';
   return `<span class="lf"><i class="lfi" role="img" aria-label="${escH(P.n)}" title="${escH(P.n)}" style="background-position:${-(P.i%32)*22}px ${-Math.floor(P.i/32)*16}px"></i></span>`};
 const flagsLoc=n=>flags(n).replace(/<\/span>$/,locFlags(n)+'</span>');
 const R=['Tout','Europe','Ukraine–Russie','Moyen-Orient','Amériques','Asie','Afrique','Monde'];
