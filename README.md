@@ -48,6 +48,6 @@ Activer GitHub Pages (branche `main`, dossier racine), puis ouvrir `https://skyc
 
 © 2026 A. Legat. Tous droits réservés.
 
-## Drapeaux locaux
+## Drapeaux de province
 
-`flags/loc.png` (planche unique) : drapeaux des communes, provinces et régions belges (d'après [niemela/flags](https://github.com/niemela/flags), images issues de Wikimedia Commons) et de quelques États ou régions étrangers (d'après [fonttools/region-flags](https://github.com/fonttools/region-flags)). Ils s'affichent dans les infos (pas dans le flash), d'après la ville de l'info, ou via un champ facultatif `lflags`.
+Dans les infos (pas dans le flash), un drapeau de province ou d'équivalent (État, Land, région, oblast…) suit les drapeaux de pays. Il est trouvé d'après la position (lat, lon) de l'info, grâce aux contours de `flags/prov.json` (d'après Natural Earth, domaine public) ; les drapeaux sont dans la planche `flags/prov.png` (d'après [niemela/flags](https://github.com/niemela/flags), images issues de Wikimedia Commons).
