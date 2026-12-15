@@ -50,4 +50,4 @@ Activer GitHub Pages (branche `main`, dossier racine), puis ouvrir `https://skyc
 
 ## Drapeaux locaux
 
-`flags/loc/` : drapeaux des communes, provinces et régions belges (d'après [niemela/flags](https://github.com/niemela/flags), images issues de Wikimedia Commons) et de quelques États ou régions étrangers (d'après [fonttools/region-flags](https://github.com/fonttools/region-flags)). Ils s'affichent dans les infos (pas dans le flash), d'après la ville de l'info, ou via un champ facultatif `lflags`.
+`flags/loc.png` (planche unique) : drapeaux des communes, provinces et régions belges (d'après [niemela/flags](https://github.com/niemela/flags), images issues de Wikimedia Commons) et de quelques États ou régions étrangers (d'après [fonttools/region-flags](https://github.com/fonttools/region-flags)). Ils s'affichent dans les infos (pas dans le flash), d'après la ville de l'info, ou via un champ facultatif `lflags`.
