@@ -1,1 +1,1235 @@
-{"items": [{"city": "Bruxelles", "date": "15 déc.", "flags": ["be"], "flash": true, "lat": 50.846, "lead": false, "local": true, "lon": 4.367, "region": "Europe", "source": "https://www.lavenir.net/actu/belgique/2026/12/15/la-chambre-commence-par-les-votes-reportes-et-assouplit-le-conge-pour-motif-imperieux-la-motion-sur-la-ministre-de-la-justice-tombe-a-leau-QUHI6O4DAZEC7AYY5VGK3UQAW4/", "summary": "Le gouvernement ayant démissionné, la motion de soutien à Annelies Verlinden n'a pas été soumise au vote. Les députés ont permis de prendre le congé pour motif impérieux et le congé d'aidant par heures.", "theme": "Politique", "title": "Chambre : la motion sur la ministre de la Justice tombe à l'eau"}, {"city": "Fléron", "date": "15 déc.", "flags": ["be"], "flash": false, "lat": 50.615, "lead": false, "local": true, "lon": 5.68, "region": "Europe", "source": "https://www.lavenir.net/regions/liege/fleron/2026/12/15/sept-agents-communaux-licencies-a-fleron-je-ne-me-leve-pas-le-matin-pour-virer-des-gens-2C6IPFHESRERZNSTVSUJCB2ZVI/", "summary": "Pour équilibrer le budget 2027, voté ce mardi soir, la commune licencie sept agents, dont trois puéricultrices ; la dotation au CPAS grimpe de 1,3 million d'euros.", "theme": "Société", "title": "Fléron licencie sept agents communaux"}, {"city": "Bruxelles", "date": "15 déc.", "flags": ["eu", "be"], "flash": false, "lat": 50.84, "lead": false, "local": false, "lon": 4.38, "region": "Europe", "source": "https://www.lavenir.net/actu/monde/2026/12/15/feu-vert-de-lunion-europeenne-pour-le-systeme-daide-a-la-conduite-de-tesla-deja-autorise-en-belgique-7XAUND6LIZDU3CY37H6K4R3IKQ/", "summary": "Un comité technique européen a rendu un avis favorable à l'homologation dans les 27 pays du « Tesla Assisted Driving », déjà autorisé en Belgique ; le conducteur reste responsable.", "theme": "Tech", "title": "Feu vert européen pour l'aide à la conduite de Tesla"}, {"city": "Détroit d'Ormuz", "date": "15 déc.", "flags": ["qa", "ir"], "flash": false, "lat": 26.57, "lead": false, "local": false, "lon": 56.25, "region": "Moyen-Orient", "source": "https://tribune.com.pk/story/2645671/qatar-linked-lng-carrier-hit-by-unidentified-object-in-strait-of-hormuz", "summary": "Selon Nakilat, l'Al Kharsaah a été frappé lundi par un objet non identifié : navire endommagé, équipage indemne. L'Iran évoque des pétroliers en feu après avoir heurté des mines.", "theme": "Conflits", "title": "Ormuz : un méthanier qatari touché"}, {"city": "Namur", "date": "15 déc.", "flags": ["be"], "flash": true, "lat": 50.47, "lead": false, "local": true, "lon": 4.89, "region": "Europe", "source": "https://www.lavenir.net/actu/belgique/2026/12/15/fusion-ipm-rossel-le-personnel-de-rossel-convie-a-une-assemblee-generale-extraordinaire-ce-mardi-LEXWOGXBDRCRVOI4CAPTTSL4N4/", "summary": "La direction veut supprimer 69 des 167 emplois, dont 55 à la rédaction, après la fusion Rossel-IPM ; les syndicats réunissent le personnel de Rossel ce mardi.", "theme": "Économie", "title": "L'Avenir : 69 emplois menacés après la fusion Rossel-IPM"}, {"date": "15 déc.", "flags": ["be"], "flash": false, "lead": false, "local": true, "region": "Europe", "source": "https://www.lavenir.net/actu/conso/2026/12/15/le-prix-du-diesel-poursuit-sa-baisse-en-belgique-22-de-moins-sur-un-plein-de-50-litres-depuis-le-record-doctobre-infographies-DR6G7S52ZBDEVIEELEJWM3IGZY/", "summary": "Le prix maximum tombe à 2,066 euros le litre ce mardi, soit 22 euros de moins pour un plein de 50 litres qu'au record du 28 octobre.", "theme": "Économie", "title": "Le diesel continue de baisser en Belgique"}, {"city": "Doral", "date": "14 déc.", "flags": ["us", "in"], "flash": false, "lat": 25.81, "lead": false, "local": false, "lon": -80.34, "region": "Amériques", "source": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit", "summary": "L'accord intérimaire fixe à 18 % les droits de douane sur les produits indiens ; l'Inde s'engagerait à acheter 500 milliards de dollars de biens américains en cinq ans.", "theme": "Économie", "title": "Washington et New Delhi signent un accord commercial au G20"}, {"city": "Maranello", "date": "14 déc.", "flags": ["it", "fr"], "flash": false, "lat": 44.53, "lead": false, "local": false, "lon": 10.86, "region": "Europe", "source": "https://www.the-race.com/formula-1/vasseur-resigns-as-ferrari-team-principal/", "summary": "Le Français démissionne avec effet immédiat pour raisons personnelles après quatre saisons ; le PDG Benedetto Vigna assure l'intérim.", "theme": "Société", "title": "Fred Vasseur quitte la direction de Ferrari"}, {"city": "Riyad", "date": "15 déc.", "flags": ["sa", "ye"], "flash": true, "lat": 24.71, "lead": false, "local": false, "lon": 46.68, "region": "Moyen-Orient", "source": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-houthi-missile-as-trump-pushes-israel-ties-1.500784004", "summary": "La coalition saoudienne a abattu tôt mardi un missile balistique visant la capitale, au lendemain d'une attaque de drones déjouée ; aucune victime signalée.", "theme": "Conflits", "title": "Riyad : un missile houthi intercepté"}, {"date": "15 déc.", "flags": ["ua", "ru"], "flash": false, "lead": false, "local": false, "region": "Ukraine–Russie", "source": "https://en.lb.ua/news/2026/12/15/54580_russian_drones_hit_12_locations.html", "summary": "La Russie a lancé 131 drones dans la nuit ; 113 ont été abattus ou neutralisés, mais douze sites ont été touchés, dont des infrastructures à Odessa, sans victime.", "theme": "Conflits", "title": "Nouvelle vague de drones russes sur l'Ukraine"}, {"city": "Doral", "date": "15 déc.", "flags": ["fi", "gb", "us"], "flash": false, "lat": 25.81, "lead": false, "local": false, "lon": -80.34, "region": "Monde", "source": "https://www.abc.net.au/news/2026-12-15/g20-summit-leaders-split-on-trade-conflicts-ai/107503158", "summary": "Alexander Stubb a mis en garde contre une « catastrophe » liée à l'IA ; Andy Burnham en fera une priorité de la présidence britannique du G20 en 2027, avant une séance dédiée ce mardi.", "theme": "Tech", "title": "Au G20, plusieurs dirigeants réclament des garde-fous pour l'IA"}, {"city": "Beqaa", "date": "15 déc.", "flags": ["il", "lb"], "flash": false, "lat": 33.85, "lead": false, "local": false, "lon": 36, "region": "Moyen-Orient", "source": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-houthi-missile-as-trump-pushes-israel-ties-1.500784004", "summary": "L'armée israélienne dit avoir frappé lundi soir des dépôts et sites de production d'armes souterrains du Hezbollah dans l'est du Liban.", "theme": "Conflits", "title": "Israël frappe le Hezbollah dans la Beqaa"}, {"city": "Seraing", "date": "15 déc.", "flags": ["be"], "flash": false, "lat": 50.6, "lead": false, "local": true, "lon": 5.51, "region": "Europe", "source": "https://www.lavenir.net/regions/liege/seraing/2026/12/15/lequivalent-de-50-terrains-de-football-de-bois-et-de-prairies-sur-le-site-du-val-saint-lambert-a-seraing-interdits-durbanisation-LU7UIBTHMJFXZAJDT2QUJRFG2M/", "summary": "Le conseil communal a voté à l'unanimité la protection d'environ 33 hectares de bois et de prairies, anciennement prévus pour le projet immobilier Cristal Park.", "theme": "Climat", "title": "Seraing : 33 hectares du Val Saint-Lambert interdits à la construction"}, {"city": "Doral", "date": "15 déc.", "flags": ["fr", "ru", "ua"], "flash": true, "lat": 25.81, "lead": true, "local": false, "lon": -80.34, "region": "Europe", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/g20-macron-appelle-poutine-a-un-armistice-avec-kiev-sil-veut-la-fin-des-sanctions-ERSTBTJJ3NDO7IAFZI7S6QDKCI/", "summary": "En visioconférence face à Poutine, Emmanuel Macron a lié une levée des sanctions à la fin de la guerre et demandé que les combats ne reprennent pas après le Noël orthodoxe. Meloni, Merz et Burnham ont tenu le même discours.", "theme": "Conflits", "title": "Au G20, Macron propose à Poutine de muer la trêve des fêtes en armistice"}, {"city": "Moscou", "date": "15 déc.", "flags": ["ru", "ua"], "flash": true, "lat": 55.75, "lead": false, "local": false, "lon": 37.62, "region": "Ukraine–Russie", "source": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/", "summary": "Intervenant au G20 par vidéo, le président russe a nié avoir envahi l'Ukraine et exige désormais que la légitimité de la Cour constitutionnelle ukrainienne soit d'abord établie avant tout accord.", "theme": "Politique", "title": "Poutine pose une nouvelle condition à la paix"}, {"city": "Doral", "date": "15 déc.", "flags": ["us", "cn", "un"], "flash": true, "lat": 25.81, "lead": false, "local": false, "lon": -80.34, "region": "Amériques", "source": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/", "summary": "Aucune réponse commune sur l'Ukraine n'a émergé ; Trump a défendu ses droits de douane tandis que Xi Jinping et Erdogan dénonçaient le protectionnisme.", "theme": "Politique", "title": "Le G20 de Floride étale ses divisions"}, {"city": "Palm Beach", "date": "15 déc.", "flags": ["us"], "flash": false, "lat": 26.68, "lead": false, "local": false, "lon": -80.04, "region": "Amériques", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/15/g20-les-patrons-de-la-tech-musk-altman-et-amodei-participent-au-diner-de-trump-a-mar-a-lago-57Y376LQPJDL5HCOMNZ3VRAYV4/", "summary": "Les patrons de Tesla, OpenAI, Anthropic et Apple ont participé au dîner officiel à Mar-a-Lago, à la veille d'une séance de travail consacrée à l'intelligence artificielle.", "theme": "Tech", "title": "Musk, Altman et Amodei au dîner du G20 chez Trump"}, {"city": "Pyongyang", "date": "15 déc.", "flags": ["kp", "kr", "us"], "flash": true, "lat": 39.03, "lead": false, "local": false, "lon": 125.75, "region": "Asie", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/15/tensions-avec-la-coree-du-nord-la-coree-du-nord-dit-revoir-sa-strategie-de-defense-nucleaire-face-aux-menaces-ennemies-CB35QMJP3FH2VDWAOWVOPEWF3Y/", "summary": "Pyongyang dit accélérer son programme face aux « menaces » américaines, sud-coréennes et japonaises ; des mesures seront présentées lors du plénum de fin d'année, après une visite de Kim Jong Un sur une base nucléaire.", "theme": "Conflits", "title": "La Corée du Nord revoit sa stratégie nucléaire"}, {"city": "Caracas", "date": "15 déc.", "flags": ["ve", "us"], "flash": true, "lat": 10.49, "lead": false, "local": false, "lon": -66.88, "region": "Amériques", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/15/venezuela-1200-personnes-graciees-en-majorite-poursuivies-pour-motifs-politiques-2KAN2Y4CBZDNVEVKRFFX75IEGE/", "summary": "La présidente par intérim Delcy Rodríguez a gracié de nombreux prisonniers politiques, près d'un an après la capture de Maduro par les États-Unis ; Washington a salué le geste.", "theme": "Politique", "title": "Venezuela : environ 1 200 personnes graciées"}, {"city": "Bogota", "date": "15 déc.", "flags": ["co", "cu", "ni"], "flash": false, "lat": 4.71, "lead": false, "local": false, "lon": -74.07, "region": "Amériques", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/15/la-colombie-rompt-ses-relations-diplomatiques-avec-cuba-et-le-nicaragua-ASUB4VUZ4NCDHFWFYRUGZLLHBM/", "summary": "Le président Abelardo de la Espriella a donné 24 heures aux diplomates des deux pays pour partir, en invoquant des violations des droits humains.", "theme": "Politique", "title": "La Colombie rompt avec Cuba et le Nicaragua"}, {"city": "Kigali", "date": "15 déc.", "flags": ["rw", "cd", "eu"], "flash": false, "lat": -1.95, "lead": false, "local": false, "lon": 30.06, "region": "Afrique", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/15/violences-dans-lest-de-la-rdc-le-rwanda-nomme-ministre-une-cadre-de-son-office-des-mines-recemment-sanctionnee-par-lue-NV22JYNGZVFPHKPXLMFSBGGMRU/", "summary": "Alice Uwase, sanctionnée le 10 décembre pour l'exploitation illicite de minerais congolais, prend la tête d'un nouveau ministère des Ressources minérales.", "theme": "Politique", "title": "Le Rwanda nomme ministre une responsable sanctionnée par l'UE"}, {"city": "Riyad", "date": "15 déc.", "flags": ["sa"], "flash": false, "lat": 24.71, "lead": false, "local": false, "lon": 46.68, "region": "Moyen-Orient", "source": "https://www.brecorder.com/news/40453688/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output", "summary": "Le Brent est retombé vers 84 dollars mardi matin : la crainte d'un surplus en 2027 l'emporte sur la coupe saoudienne de plus de 10 % et les attaques de pétroliers à Ormuz.", "theme": "Économie", "title": "Le pétrole recule malgré la baisse de production saoudienne"}, {"city": "Kiev", "date": "15 déc.", "flags": ["ua", "ru", "us"], "flash": false, "lat": 50.45, "lead": false, "local": false, "lon": 30.52, "region": "Ukraine–Russie", "source": "https://beninwebtv.com/ukraine-zelensky-confirme-trois-treves-pour-les-fetes-les-modalites-militaires-restent-a-fixer/", "summary": "Zelensky indique que les modalités politiques des pauses des 24-26 décembre, 31 décembre-2 janvier et 6-8 janvier sont arrêtées avec Washington ; des échanges de prisonniers se préparent.", "theme": "Conflits", "title": "Kiev confirme trois trêves pour les fêtes"}, {"city": "Téhéran", "date": "15 déc.", "flags": ["ir"], "flash": false, "lat": 35.69, "lead": false, "local": false, "lon": 51.39, "region": "Moyen-Orient", "source": "https://afreeque.com/fr/news/mohammad-khatami-appelle-l-iran-a-mettre-fin-a-la-guerre", "summary": "L'ancien président réformateur demande un retour à la sécurité après plus de neuf mois de conflit et met en garde contre le rétrécissement de l'espace politique.", "theme": "Politique", "title": "Khatami appelle l'Iran à mettre fin à la guerre"}, {"city": "Ouagadougou", "date": "15 déc.", "flags": ["bj", "bf"], "flash": false, "lat": 12.37, "lead": false, "local": false, "lon": -1.52, "region": "Afrique", "source": "https://matinlibre.com/2026/12/15/cooperation-benino-burkinabe-romuald-wadagni-et-ibrahim-traore-reaffirment-leur-volonte/", "summary": "Le président béninois Romuald Wadagni a rencontré le capitaine Ibrahim Traoré à Ouagadougou pour parler sécurité et relations bilatérales.", "theme": "Politique", "title": "Bénin et Burkina veulent resserrer leur coopération"}, {"city": "Abuja", "date": "15 déc.", "flags": ["ml", "bf", "ne"], "flash": false, "lat": 9.06, "lead": false, "local": false, "lon": 7.49, "region": "Afrique", "source": "https://afreeque.com/fr/news/birame-diop-exclut-tout-retour-de-l-aes-a-la-cedeao", "summary": "Le nouveau président de la Commission estime qu'un retour du Mali, du Burkina et du Niger dans l'organisation n'est pas à l'ordre du jour.", "theme": "Politique", "title": "Cédéao : Birame Diop exclut un retour de l'AES"}, {"city": "Rodrigues", "date": "15 déc.", "flags": ["mu"], "flash": false, "lat": -19.72, "lead": false, "local": false, "lon": 63.43, "region": "Afrique", "source": "https://defimedia.info/rodrigues-lavertissement-de-cyclone-de-classe-i-maintenu", "summary": "L'avis de classe I est maintenu sur l'île mauricienne alors que Bertrand s'est affaibli en cyclone tropical.", "theme": "Météo", "title": "Rodrigues reste en alerte cyclonique"}, {"city": "Pékin", "date": "15 déc.", "flags": ["cn", "eu"], "flash": false, "lat": 39.9, "lead": false, "local": false, "lon": 116.4, "region": "Asie", "source": "https://finimize.com/content/your-daily-brief-for-december-15th-2026", "summary": "L'excédent commercial chinois avec l'Union a atteint 35 milliards de dollars en novembre ; les constructeurs chinois détiennent désormais environ 14 % du marché automobile européen.", "theme": "Économie", "title": "Excédent record de la Chine avec l'UE"}, {"city": "Séoul", "date": "15 déc.", "flags": ["kr"], "flash": false, "lat": 37.57, "lead": false, "local": false, "lon": 126.98, "region": "Asie", "source": "https://news.sbs.co.kr/english/article.do?news_id=N1008893703", "summary": "La Cour constitutionnelle a désigné la juge Jung Gye-sun pour piloter la procédure visant Cho Hee-dae, avec des audiences hebdomadaires.", "theme": "Politique", "title": "Corée du Sud : le procès en destitution du président de la Cour suprême s'organise"}, {"city": "Liège", "date": "15 déc.", "flags": ["be"], "flash": false, "lat": 50.645, "lead": false, "local": true, "lon": 5.6, "region": "Europe", "source": "https://www.todayinliege.be/la-rue-du-moulin-a-bressoux-bientot-en-sens-unique/", "summary": "Dès ce mardi soir, la rue de Bressoux devient entièrement à sens unique pour fluidifier le trafic des bus et des secours ; les cyclistes gardent le double sens, test de six mois.", "theme": "Société", "title": "Liège : la rue du Moulin passe en sens unique"}, {"city": "Bruxelles", "date": "15 déc.", "flags": ["be"], "flash": true, "lat": 50.85, "lead": false, "local": true, "lon": 4.35, "region": "Europe", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/14/les-entreprises-versent-leur-premiere-cotisation-de-solidarite-malades-de-longue-duree-2FV5376RKJHM5F2ROZ6PKH5D64/", "summary": "L'ONSS envoie ce mardi à 6 807 entreprises la cotisation de solidarité, soit 30,7 millions d'euros pour plus de 40 000 travailleurs absents depuis plus d'un mois.", "theme": "Économie", "title": "Malades de longue durée : les employeurs reçoivent la première facture"}, {"city": "Liège", "date": "14 déc.", "flags": ["be"], "flash": true, "lat": 50.64, "lead": false, "local": true, "lon": 5.57, "region": "Europe", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/la-ville-de-liege-veut-obtenir-reparation-apres-les-emeutes-doctobre-BWM7QAZWCBH7TMSTTVXSJH2J7M/", "summary": "Le conseil communal autorise la Ville à porter plainte : mobilier urbain et véhicules endommagés représentent plusieurs centaines de milliers d'euros.", "theme": "Société", "title": "Liège se porte partie civile après les émeutes d'octobre"}, {"city": "Liège", "date": "14 déc.", "flags": ["be", "fr"], "flash": false, "lat": 50.64, "lead": false, "local": true, "lon": 5.57, "region": "Europe", "source": "https://www.todayinliege.be/rima-hassan-aura-lieu/", "summary": "Après le désistement de la Cité Miroir, les organisateurs maintiennent la rencontre du 28 janvier autour du livre de l'eurodéputée dans une salle à préciser.", "theme": "Société", "title": "Rima Hassan : la conférence liégeoise aura lieu ailleurs"}, {"city": "Auvelais", "date": "14 déc.", "flags": ["be"], "flash": false, "lat": 50.44, "lead": false, "local": true, "lon": 4.63, "region": "Europe", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/14/un-homme-tue-sa-compagne-a-auvelais-puis-se-suicide-a-tamines-NGQF3LZNEJEO5HD5EC7CJC7IIE/", "summary": "Le drame s'est produit samedi soir à Auvelais ; l'auteur présumé s'est donné la mort quelques heures plus tard à Tamines, selon le parquet de Namur.", "theme": "Société", "title": "Sambreville : un homme tue sa compagne puis se suicide"}, {"city": "Namur", "date": "14 déc.", "flags": ["be"], "flash": false, "lat": 50.47, "lead": false, "local": true, "lon": 4.87, "region": "Europe", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/14/distributeurs-dargent-en-wallonie-laccessibilite-sameliore-selon-liweps-JEDY6MB35VFKTEVMM44PFTXAVU/", "summary": "Selon l'Iweps, les objectifs d'accessibilité sont atteints dans les cinq provinces, mais trois communes n'avaient plus aucun distributeur fin 2025.", "theme": "Économie", "title": "Wallonie : l'accès aux distributeurs de billets s'améliore"}, {"date": "14 déc.", "flags": ["be", "fr"], "flash": false, "lead": false, "local": true, "region": "Europe", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/les-artistes-belges-teddybear-et-camille-yembe-nommes-aux-victoires-de-la-musique-2027-ZTJGSQUYOZGMRMTIOBND7KOQDE/", "summary": "Le Belge TeddyBear décroche quatre nominations, dont album de l'année ; Camille Yembe en obtient trois.", "theme": "Culture", "title": "Victoires de la musique : TeddyBear et Camille Yembe en lice"}, {"city": "Anvers", "date": "14 déc.", "flags": ["be"], "flash": false, "lat": 51.22, "lead": false, "local": true, "lon": 4.4, "region": "Europe", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/quatre-copies-du-carnet-perdu-de-rubens-reunies-a-anvers-en-2027-KYJ2T5NZI5BNNA4NVF5ZTTHCJE/", "summary": "Les quatre copies connues du carnet détruit en 1720 seront exposées ensemble au Snijders&Rockoxhuis à l'automne 2027, pour les 450 ans du peintre.", "theme": "Culture", "title": "Anvers réunira les copies du carnet perdu de Rubens"}, {"city": "Valence", "date": "14 déc.", "flags": ["be", "nl"], "flash": false, "lat": 39.47, "lead": false, "local": true, "lon": -0.38, "region": "Europe", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/14/hockey-pro-league-les-red-lions-battent-les-pays-bas-3-2-en-ouverture-de-leur-campagne-de-pro-league-36H4WPW7RVBQTG7PBTBULOKYXM/", "summary": "Les Belges ont lancé leur saison de Pro League par une victoire 3-2 à Valence, en Espagne.", "theme": "Société", "title": "Hockey : les Red Lions battent les Pays-Bas"}, {"city": "Ankara", "date": "14 déc.", "flags": ["tr", "us"], "flash": false, "lat": 39.93, "lead": false, "local": false, "lon": 32.86, "region": "Moyen-Orient", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/trump-dit-ouvrir-la-voie-a-la-vente-davions-de-combat-americains-f-35-a-la-turquie-GAX6KXNLPRFLDNF6IGK4RVLBDI/", "summary": "Selon lui, Ankara accepterait de se défaire de ses systèmes russes S-400, à l'origine de son exclusion du programme en 2020.", "theme": "Politique", "title": "Trump ouvre la porte à des F-35 pour la Turquie"}, {"city": "New York", "date": "14 déc.", "flags": ["un"], "flash": true, "lat": 40.75, "lead": false, "local": false, "lon": -73.97, "region": "Monde", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/le-chef-sortant-de-lonu-ne-se-fait-aucune-illusion-sur-letat-du-monde-GS3WISKRSFG23NMM4ZZTOLERWE/", "summary": "Le secrétaire général, qui part le 31 décembre, s'inquiète des conflits, des inégalités, du climat et de l'IA ; sa succession est bloquée au Conseil de sécurité.", "theme": "Politique", "title": "Guterres quitte l'ONU sans illusions"}, {"city": "Mato Grosso", "date": "14 déc.", "flags": ["br"], "flash": true, "lat": -10.6, "lead": false, "local": false, "lon": -52, "region": "Amériques", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/deces-de-raoni-au-bresil-lula-decrete-un-deuil-officiel-de-trois-jours-FBKURK7YN5DTVBEJ3CB2SCWFGM/", "summary": "Le chef kayapo est mort à 94 ans d'un cancer ; Lula a décrété trois jours de deuil national.", "theme": "Décès", "title": "Mort de Raoni, figure de la défense de l'Amazonie"}, {"city": "Bukavu", "date": "14 déc.", "flags": ["cd"], "flash": true, "lat": -2.51, "lead": false, "local": false, "lon": 28.86, "region": "Afrique", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/rdc-au-moins-19-morts-dans-leffondrement-dun-immeuble-dans-lest-7Y6GPK2J4BHKTCCEGJAJQJWVNY/", "summary": "Le bâtiment de cinq étages en construction s'est écroulé dimanche ; des enfants figurent parmi les victimes et quinze personnes sont blessées.", "theme": "Société", "title": "RDC : un immeuble s'effondre à Bukavu, 19 morts"}, {"city": "Rabat", "date": "14 déc.", "flags": ["ma", "il"], "flash": false, "lat": 34.02, "lead": false, "local": false, "lon": -6.84, "region": "Moyen-Orient", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/le-maroc-nomme-pour-la-premiere-fois-une-ambassadrice-en-israel-6EF3BT4VDBEGZOOILXPYDB4Q5M/", "summary": "Zineb Bentahila a été désignée par Mohammed VI, trois mois après l'annonce de l'ouverture d'ambassades dans les deux pays.", "theme": "Politique", "title": "Le Maroc nomme sa première ambassadrice en Israël"}, {"city": "Jérusalem", "date": "14 déc.", "flags": ["il", "us"], "flash": false, "lat": 31.77, "lead": false, "local": false, "lon": 35.21, "region": "Moyen-Orient", "source": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week", "summary": "Le nouveau Premier ministre israélien doit discuter de Gaza et de la guerre contre l'Iran à Mar-a-Lago.", "theme": "Politique", "title": "Eisenkot attendu chez Trump la semaine prochaine"}, {"city": "Ali Al Salem", "date": "14 déc.", "flags": ["ir", "kw", "us"], "flash": false, "lat": 29.35, "lead": false, "local": false, "lon": 47.52, "region": "Moyen-Orient", "source": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase", "summary": "Les Gardiens de la révolution disent avoir visé un centre de communication de la base d'Ali Al Salem ; le Koweït évoque des drones hostiles interceptés.", "theme": "Conflits", "title": "L'Iran revendique une attaque de drones contre une base au Koweït"}, {"city": "Beyrouth", "date": "14 déc.", "flags": ["lb"], "flash": false, "lat": 33.89, "lead": false, "local": false, "lon": 35.5, "region": "Moyen-Orient", "source": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank", "summary": "Les manifestants ont visé la banque centrale et le ministère de l'Intérieur après le renvoi d'un dossier de contrebande d'armes devant une haute juridiction.", "theme": "Politique", "title": "Liban : les partisans du Hezbollah bloquent des routes à Beyrouth"}, {"city": "Pokrovské", "date": "14 déc.", "flags": ["ua"], "flash": false, "lat": 47.9, "lead": false, "local": false, "lon": 36, "region": "Ukraine–Russie", "source": "https://kyivindependent.com/russian-attack-kills-teacher-during-online-lesson-for-elementary-school-students-in-dnipropetrovsk-oblast/", "summary": "Oksana Holoveshkina a été tuée chez elle, dans l'oblast de Dnipropetrovsk, alors qu'elle faisait classe à distance à des élèves de quatrième année.", "theme": "Conflits", "title": "Une enseignante tuée par un drone en plein cours en ligne"}, {"city": "Zaporijjia", "date": "14 déc.", "flags": ["ua"], "flash": false, "lat": 47.84, "lead": false, "local": false, "lon": 35.14, "region": "Ukraine–Russie", "source": "https://kyivindependent.com/russian-attacks-kill-3-injure-29-across-ukraine-over-past-day-as-russian-forces-strike-hospital-in-zaporizhzhia/", "summary": "Six blessés et 29 patients évacués ; les attaques russes ont fait trois morts et 29 blessés en Ukraine en une journée.", "theme": "Conflits", "title": "Zaporijjia : un hôpital touché par un drone russe"}, {"city": "Taganrog", "date": "14 déc.", "flags": ["ru", "ua"], "flash": false, "lat": 47.21, "lead": false, "local": false, "lon": 38.94, "region": "Ukraine–Russie", "source": "https://kyivindependent.com/large-fire-reported-in-russias-taganrog-amid-ukrainian-drone-attack/", "summary": "L'état-major confirme l'attaque contre l'usine Atlant-Aero, qui produit des drones d'attaque Molnia.", "theme": "Conflits", "title": "Kiev frappe une usine de drones à Taganrog"}, {"city": "Bruxelles", "date": "14 déc.", "flags": ["eu", "ru"], "flash": false, "lat": 50.84, "lead": false, "local": false, "lon": 4.38, "region": "Europe", "source": "https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/", "summary": "Les ministres ont donné leur accord politique, adoption formelle attendue d'ici le 17 décembre ; le volet sur les visas touristiques a été édulcoré.", "theme": "Politique", "title": "L'UE valide le 22e paquet de sanctions contre Moscou"}, {"city": "Londres", "date": "14 déc.", "flags": ["gb", "ru"], "flash": false, "lat": 51.5, "lead": false, "local": false, "lon": -0.13, "region": "Europe", "source": "https://kyivindependent.com/moscow-will-likely-escalate-hybrid-attacks-in-europe-next-year-uk-defense-chief-warns/", "summary": "Richard Knighton prévoit une hausse en 2027 tout en estimant que Moscou cherche à éviter une guerre ouverte avec l'Occident.", "theme": "Conflits", "title": "Le chef d'état-major britannique s'attend à plus d'attaques hybrides russes"}, {"date": "14 déc.", "flags": ["ph", "th", "ru"], "flash": false, "lead": false, "local": false, "region": "Asie", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/dupes-des-travailleurs-dasie-du-sud-est-finissent-en-chair-a-canon-sur-le-front-russe-BZVWY5FGVREUHDVYAT4WKOKO6I/", "summary": "Philippins et Thaïlandais recrutés avec des promesses d'emplois sûrs se retrouvent en première ligne ; plusieurs pays tentent de les rapatrier.", "theme": "Société", "title": "Des travailleurs asiatiques piégés sur le front russe"}, {"city": "Canberra", "date": "14 déc.", "flags": ["au"], "flash": false, "lat": -35.28, "lead": false, "local": false, "lon": 149.13, "region": "Asie", "source": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate", "summary": "Après une vague de cyberattaques en Australie, le Premier ministre a interpellé les patrons d'OpenAI, Anthropic et Google et propose une coopération avec les services de renseignement.", "theme": "Tech", "title": "Albanese réclame un contrôle humain de l'IA"}, {"city": "Dordrecht", "date": "14 déc.", "flags": ["nl"], "flash": false, "lat": 51.81, "lead": false, "local": false, "lon": 4.67, "region": "Europe", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/attaque-au-couteau-dans-une-ecole-aux-pays-bas-la-victime-et-les-suspects-ages-de-17-ans-QTJHLY56WBAFFHB7YIVF5PFNLU/", "summary": "L'attaque a eu lieu dans un établissement professionnel de Dordrecht ; deux suspects du même âge ont été arrêtés.", "theme": "Société", "title": "Pays-Bas : un élève de 17 ans tué au couteau dans une école"}, {"city": "Paris", "date": "14 déc.", "flags": ["fr"], "flash": false, "lat": 48.86, "lead": false, "local": false, "lon": 2.35, "region": "Europe", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/15/france-un-policier-blesse-par-balle-a-paris-pas-de-suspicion-de-terrorisme-TRC5IRVVQ5ERLCVCBUO3VWIJQ4/", "summary": "Le tireur, qui s'était disputé avec sa compagne, a retourné l'arme contre lui ; la piste terroriste n'est pas retenue.", "theme": "Société", "title": "Paris : un policier blessé par balle"}, {"city": "Paris", "date": "14 déc.", "flags": ["fr"], "flash": false, "lat": 48.86, "lead": false, "local": false, "lon": 2.35, "region": "Europe", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/grippe-plus-covid-et-bronchiolite-la-crainte-dune-triple-epidemie-dans-les-hopitaux-pendant-les-fetes-M6WUQ4QOMRAZDKV3VZCNXEE6XE/", "summary": "Grippe, Covid et bronchiolite pourraient culminer en même temps, avec un pic grippal attendu fin décembre.", "theme": "Santé", "title": "France : crainte d'une triple épidémie pendant les fêtes"}, {"city": "Strasbourg", "date": "14 déc.", "flags": ["eu"], "flash": false, "lat": 48.6, "lead": false, "local": false, "lon": 7.77, "region": "Europe", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/les-eurodeputes-donnent-leur-feu-vert-a-linstauration-dune-regle-made-in-europe-WDNRLZI2UJHRTPJX5I6MICCQLU/", "summary": "Le texte imposerait aux entreprises aidées dans les secteurs stratégiques de s'approvisionner dans l'UE ou chez quelques partenaires.", "theme": "Économie", "title": "« Made in Europe » : feu vert des eurodéputés en commission"}, {"city": "Nicosie", "date": "14 déc.", "flags": ["cy", "eu"], "flash": false, "lat": 35.17, "lead": false, "local": false, "lon": 33.36, "region": "Europe", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/demantelement-dune-vaste-escroquerie-a-linvestissement-en-cryptomonnaies-en-europe-YT4QUEHPEFAWPEMECJBOBTZZWM/", "summary": "Le réseau aurait fait 2 600 victimes en Europe pour environ 48 millions d'euros de pertes ; Europol et Eurojust ont participé.", "theme": "Économie", "title": "Escroquerie aux cryptos démantelée à Chypre"}, {"city": "Lomé", "date": "14 déc.", "flags": ["fr", "tg"], "flash": false, "lat": 6.13, "lead": false, "local": false, "lon": 1.22, "region": "Afrique", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/14/juge-pour-corruption-bollore-defend-le-recrutement-dun-frere-du-president-togolais-4LR25K3YOJGK7MB5VYIJOVNPZQ/", "summary": "Vincent Bolloré nie tout lien entre ce recrutement de 2010 et les contrats portuaires de Lomé.", "theme": "Économie", "title": "Procès Bolloré : l'embauche d'un proche du président togolais au cœur des débats"}, {"date": "14 déc.", "flags": ["eu"], "flash": false, "lead": false, "local": false, "region": "Monde", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/14/plus-de-la-moitie-des-produits-a-base-de-caviar-enfreignent-plusieurs-regles-selon-le-wwf-Y23KEBHPVZGFVJSMPSYQUEBG6Q/", "summary": "Une étude du WWF relève de nombreuses infractions d'étiquetage et des produits « russes » sans ADN animal.", "theme": "Société", "title": "Caviar : près de la moitié des produits hors des clous"}, {"city": "Los Angeles", "date": "14 déc.", "flags": ["us"], "flash": false, "lat": 34.05, "lead": false, "local": false, "lon": -118.24, "region": "Amériques", "source": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor", "summary": "Première maire d'origine sud-asiatique et socialiste démocrate, elle fait du sans-abrisme et du logement ses priorités.", "theme": "Politique", "title": "Nithya Raman devient maire de Los Angeles"}], "markets": [{"label": "Brent (15 déc., 2 h)", "note": "Recul de 0,8 % : la crainte d'un surplus en 2027 pèse plus que les attaques à Ormuz.", "value": "≈ 84,1 $"}, {"label": "Bitcoin (14 déc.)", "note": "Dernière cotation relevée ; fourchette 24 h d'environ 47 100 à 48 700 $.", "value": "≈ 47 900 $"}, {"label": "EUR/USD (14 déc., 16 h 30)", "note": "Dernière cotation relevée, en recul face au dollar avant la réunion de la BCE.", "value": "≈ 1,0745"}, {"label": "Bel 20 (14 déc., clôture)", "note": "6 108,40 points ; Bruxelles a fini dans le rouge contrairement à ses voisins.", "value": "−0,99 %"}, {"label": "Banques centrales", "note": "Hausse des taux largement attendue jeudi ; la Banque du Japon décide vendredi.", "value": "BCE 17 déc."}], "updated": "2026-12-15T15:53:30+01:00"}
+{
+ "items": [
+  {
+   "region": "Ukraine–Russie",
+   "theme": "Conflits",
+   "date": "15 déc.",
+   "title": "Kiev et Moscou échangent 500 prisonniers chacun",
+   "summary": "Cet échange, issu de pourparlers sous médiation américaine, est présenté par Zelensky comme la première étape d'un échange plus large.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/15/invasion-de-lukraine-lukraine-et-la-russie-ont-echange-500-prisonniers-de-guerre-chacun-XPSKITKIRJDLZLUS57SCUBHTWE/",
+   "city": "Kiev",
+   "lat": 50.45,
+   "lon": 30.52,
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false
+  },
+  {
+   "region": "Amériques",
+   "theme": "Politique",
+   "date": "15 déc.",
+   "title": "Trump presse Poutine et Zelensky de négocier",
+   "summary": "Au G20, le président américain a cité en exemple la paix entre l'Arménie et l'Azerbaïdjan et dit voir des signes de volonté de paix à Moscou comme à Kiev.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/15/invasion-de-lukraine-g20-trump-appelle-poutine-et-zelensky-a-sasseoir-et-negocier-EQVKFW7QSJGBJEO4H4PGTBWLHU/",
+   "city": "Doral",
+   "lat": 25.81,
+   "lon": -80.34,
+   "flags": [
+    "us",
+    "ru",
+    "ua"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false
+  },
+  {
+   "region": "Amériques",
+   "theme": "Politique",
+   "date": "15 déc.",
+   "title": "Brésil, Canada et Mexique s'allient à l'écart de Washington",
+   "summary": "Lula, Carney et Sheinbaum lancent au G20 un partenariat sur les minerais critiques, l'alimentation et le crime organisé ; Brasilia et Ottawa ouvrent des négociations de libre-échange.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/15/g20-le-bresil-le-canada-et-le-mexique-nouent-un-partenariat-renforce-a-lecart-des-usa-NYVI44U2OFBG7NZL2HNMRD3THA/",
+   "city": "Doral",
+   "lat": 25.81,
+   "lon": -80.34,
+   "flags": [
+    "br",
+    "ca",
+    "mx"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false
+  },
+  {
+   "region": "Amériques",
+   "theme": "Conflits",
+   "date": "15 déc.",
+   "title": "Colombie : 63 blessés dans une attaque de drones",
+   "summary": "Des drones explosifs ont frappé la place d'Inza (Cauca) en pleine fête de village ; selon le ministre de la Défense, ils visaient un poste de police.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/15/colombie-une-attaque-de-drones-fait-plus-de-60-blesses-lors-dune-fete-de-village-LU42INQG2VFDZJ4RESSUQNGZMM/",
+   "city": "Inza",
+   "lat": 2.55,
+   "lon": -76.06,
+   "flags": [
+    "co"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false
+  },
+  {
+   "region": "Asie",
+   "theme": "Société",
+   "date": "15 déc.",
+   "title": "Inde : six morts dans une mine, plus de 50 mineurs bloqués",
+   "summary": "L'explosion, probablement due au méthane, a frappé dimanche la mine de Chinakuri (Bengale-Occidental) ; la chaleur et les gaz freinent les secours.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/15/explosion-dans-une-mine-en-inde-la-chaleur-et-le-gaz-compliquent-le-sauvetage-de-mineurs-pieges-CQSGEQM75NCWNCPG3JGVSZ62HQ/",
+   "city": "Asansol",
+   "lat": 23.68,
+   "lon": 86.98,
+   "flags": [
+    "in"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false
+  },
+  {
+   "region": "Moyen-Orient",
+   "theme": "Politique",
+   "date": "15 déc.",
+   "title": "Kaja Kallas renoue avec Israël",
+   "summary": "La cheffe de la diplomatie européenne rencontre le nouveau gouvernement Eisenkot ; Yair Lapid promet d'agir contre la violence des colons.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/15/la-cheffe-de-la-diplomatie-europeenne-en-israel-pour-rencontrer-le-nouveau-gouvernement-ICSQ4SQSCNCJVMOJTHIIPJIQ6E/",
+   "city": "Jérusalem",
+   "lat": 31.77,
+   "lon": 35.21,
+   "flags": [
+    "eu",
+    "il"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false
+  },
+  {
+   "region": "Europe",
+   "theme": "Économie",
+   "date": "15 déc.",
+   "title": "Belgique : les billets SNCB augmentent de plus de 4 %",
+   "summary": "Au 1er février, les tickets grimpent de 4,06 % et les abonnements de 4,70 % ; le prix de Train+ ne bouge pas.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/15/les-tickets-et-abonnements-sncb-en-hausse-de-plus-de-4-en-fevrier-XILL74XUFNG5ZEZVFP7T5YCK3Q/",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": true
+  },
+  {
+   "region": "Europe",
+   "theme": "Société",
+   "date": "15 déc.",
+   "title": "L'UE veut interdire les licenciements décidés par un algorithme",
+   "summary": "La Commission propose une directive sur la qualité de l'emploi, avec droit à une révision humaine et droit à la déconnexion.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/15/les-algorithmes-ne-pourront-pas-decider-de-licencier-un-travailleur-QYFBHE4ICZHZPCZVKV3IA3T434/",
+   "city": "Bruxelles",
+   "lat": 50.84,
+   "lon": 4.38,
+   "flags": [
+    "eu"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false
+  },
+  {
+   "region": "Asie",
+   "theme": "Société",
+   "date": "14 déc.",
+   "title": "Chine : un séisme fait 61 morts dans le Gansu",
+   "summary": "Le tremblement de terre de magnitude 5,8 a frappé lundi à l'aube le district de Huining ; plus de cent blessés, les rescapés affrontent le froid.",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/un-seisme-fait-61-morts-dans-le-nord-ouest-de-la-chine-WY2PYHDSUBEVREJVKPAREIN76E/",
+   "city": "Huining",
+   "lat": 35.69,
+   "lon": 105.05,
+   "flags": [
+    "cn"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false
+  },
+  {
+   "region": "Europe",
+   "theme": "Conflits",
+   "date": "14 déc.",
+   "title": "Londres accuse Moscou d'une cyberattaque contre son énergie",
+   "summary": "Le Royaume-Uni sanctionne le Centre 16 du FSB, tenu pour responsable d'une attaque en juin ; le Kremlin dément.",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/londres-accuse-moscou-dune-cyberattaque-inedite-contre-son-secteur-energetique-NRA47QTJC5CKZAQWFECBTW2VNU/",
+   "city": "Londres",
+   "lat": 51.5,
+   "lon": -0.13,
+   "flags": [
+    "gb",
+    "ru"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false
+  },
+  {
+   "city": "Bruxelles",
+   "date": "15 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": true,
+   "lat": 50.846,
+   "lead": false,
+   "local": true,
+   "lon": 4.367,
+   "region": "Europe",
+   "source": "https://www.lavenir.net/actu/belgique/2026/12/15/la-chambre-commence-par-les-votes-reportes-et-assouplit-le-conge-pour-motif-imperieux-la-motion-sur-la-ministre-de-la-justice-tombe-a-leau-QUHI6O4DAZEC7AYY5VGK3UQAW4/",
+   "summary": "Le gouvernement ayant démissionné, la motion de soutien à Annelies Verlinden n'a pas été soumise au vote. Les députés ont permis de prendre le congé pour motif impérieux et le congé d'aidant par heures.",
+   "theme": "Politique",
+   "title": "Chambre : la motion sur la ministre de la Justice tombe à l'eau"
+  },
+  {
+   "city": "Fléron",
+   "date": "15 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": false,
+   "lat": 50.615,
+   "lead": false,
+   "local": true,
+   "lon": 5.68,
+   "region": "Europe",
+   "source": "https://www.lavenir.net/regions/liege/fleron/2026/12/15/sept-agents-communaux-licencies-a-fleron-je-ne-me-leve-pas-le-matin-pour-virer-des-gens-2C6IPFHESRERZNSTVSUJCB2ZVI/",
+   "summary": "Pour équilibrer le budget 2027, voté ce mardi soir, la commune licencie sept agents, dont trois puéricultrices ; la dotation au CPAS grimpe de 1,3 million d'euros.",
+   "theme": "Société",
+   "title": "Fléron licencie sept agents communaux"
+  },
+  {
+   "city": "Bruxelles",
+   "date": "15 déc.",
+   "flags": [
+    "eu",
+    "be"
+   ],
+   "flash": false,
+   "lat": 50.84,
+   "lead": false,
+   "local": false,
+   "lon": 4.38,
+   "region": "Europe",
+   "source": "https://www.lavenir.net/actu/monde/2026/12/15/feu-vert-de-lunion-europeenne-pour-le-systeme-daide-a-la-conduite-de-tesla-deja-autorise-en-belgique-7XAUND6LIZDU3CY37H6K4R3IKQ/",
+   "summary": "Un comité technique européen a rendu un avis favorable à l'homologation dans les 27 pays du « Tesla Assisted Driving », déjà autorisé en Belgique ; le conducteur reste responsable.",
+   "theme": "Tech",
+   "title": "Feu vert européen pour l'aide à la conduite de Tesla"
+  },
+  {
+   "city": "Détroit d'Ormuz",
+   "date": "15 déc.",
+   "flags": [
+    "qa",
+    "ir"
+   ],
+   "flash": false,
+   "lat": 26.57,
+   "lead": false,
+   "local": false,
+   "lon": 56.25,
+   "region": "Moyen-Orient",
+   "source": "https://tribune.com.pk/story/2645671/qatar-linked-lng-carrier-hit-by-unidentified-object-in-strait-of-hormuz",
+   "summary": "Selon Nakilat, l'Al Kharsaah a été frappé lundi par un objet non identifié : navire endommagé, équipage indemne. L'Iran évoque des pétroliers en feu après avoir heurté des mines.",
+   "theme": "Conflits",
+   "title": "Ormuz : un méthanier qatari touché"
+  },
+  {
+   "date": "15 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": true,
+   "lead": false,
+   "local": true,
+   "region": "Europe",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/15/fusion-ipm-rossel-quinze-licenciements-sur-160-salaries-au-sein-du-groupe-ipm-ECJD3LGUGVD6LKT25AXOBFZU64/",
+   "summary": "Après les 69 suppressions annoncées à L'Avenir, 15 des 160 salariés du groupe IPM sont licenciés ; les plans de réorganisation des rédactions sont attendus début janvier.",
+   "theme": "Économie",
+   "title": "Fusion Rossel-IPM : licenciements aussi chez IPM"
+  },
+  {
+   "date": "15 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": false,
+   "lead": false,
+   "local": true,
+   "region": "Europe",
+   "source": "https://www.lavenir.net/actu/conso/2026/12/15/le-prix-du-diesel-poursuit-sa-baisse-en-belgique-22-de-moins-sur-un-plein-de-50-litres-depuis-le-record-doctobre-infographies-DR6G7S52ZBDEVIEELEJWM3IGZY/",
+   "summary": "Le prix maximum tombe à 2,066 euros le litre ce mardi, soit 22 euros de moins pour un plein de 50 litres qu'au record du 28 octobre.",
+   "theme": "Économie",
+   "title": "Le diesel continue de baisser en Belgique"
+  },
+  {
+   "city": "Doral",
+   "date": "14 déc.",
+   "flags": [
+    "us",
+    "in"
+   ],
+   "flash": false,
+   "lat": 25.81,
+   "lead": false,
+   "local": false,
+   "lon": -80.34,
+   "region": "Amériques",
+   "source": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
+   "summary": "L'accord intérimaire fixe à 18 % les droits de douane sur les produits indiens ; l'Inde s'engagerait à acheter 500 milliards de dollars de biens américains en cinq ans.",
+   "theme": "Économie",
+   "title": "Washington et New Delhi signent un accord commercial au G20"
+  },
+  {
+   "city": "Maranello",
+   "date": "14 déc.",
+   "flags": [
+    "it",
+    "fr"
+   ],
+   "flash": false,
+   "lat": 44.53,
+   "lead": false,
+   "local": false,
+   "lon": 10.86,
+   "region": "Europe",
+   "source": "https://www.the-race.com/formula-1/vasseur-resigns-as-ferrari-team-principal/",
+   "summary": "Le Français démissionne avec effet immédiat pour raisons personnelles après quatre saisons ; le PDG Benedetto Vigna assure l'intérim.",
+   "theme": "Société",
+   "title": "Fred Vasseur quitte la direction de Ferrari"
+  },
+  {
+   "city": "Riyad",
+   "date": "15 déc.",
+   "flags": [
+    "sa",
+    "ye"
+   ],
+   "flash": false,
+   "lat": 24.71,
+   "lead": false,
+   "local": false,
+   "lon": 46.68,
+   "region": "Moyen-Orient",
+   "source": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-houthi-missile-as-trump-pushes-israel-ties-1.500784004",
+   "summary": "La coalition saoudienne a abattu tôt mardi un missile balistique visant la capitale, au lendemain d'une attaque de drones déjouée ; aucune victime signalée.",
+   "theme": "Conflits",
+   "title": "Riyad : un missile houthi intercepté"
+  },
+  {
+   "date": "15 déc.",
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "flash": false,
+   "lead": false,
+   "local": false,
+   "region": "Ukraine–Russie",
+   "source": "https://en.lb.ua/news/2026/12/15/54580_russian_drones_hit_12_locations.html",
+   "summary": "La Russie a lancé 131 drones dans la nuit ; 113 ont été abattus ou neutralisés, mais douze sites ont été touchés, dont des infrastructures à Odessa, sans victime.",
+   "theme": "Conflits",
+   "title": "Nouvelle vague de drones russes sur l'Ukraine"
+  },
+  {
+   "city": "Doral",
+   "date": "15 déc.",
+   "flags": [
+    "fi",
+    "gb",
+    "us"
+   ],
+   "flash": false,
+   "lat": 25.81,
+   "lead": false,
+   "local": false,
+   "lon": -80.34,
+   "region": "Monde",
+   "source": "https://www.abc.net.au/news/2026-12-15/g20-summit-leaders-split-on-trade-conflicts-ai/107503158",
+   "summary": "Alexander Stubb a mis en garde contre une « catastrophe » liée à l'IA ; Andy Burnham en fera une priorité de la présidence britannique du G20 en 2027, avant une séance dédiée ce mardi.",
+   "theme": "Tech",
+   "title": "Au G20, plusieurs dirigeants réclament des garde-fous pour l'IA"
+  },
+  {
+   "city": "Beqaa",
+   "date": "15 déc.",
+   "flags": [
+    "il",
+    "lb"
+   ],
+   "flash": false,
+   "lat": 33.85,
+   "lead": false,
+   "local": false,
+   "lon": 36,
+   "region": "Moyen-Orient",
+   "source": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-intercepts-houthi-missile-as-trump-pushes-israel-ties-1.500784004",
+   "summary": "L'armée israélienne dit avoir frappé lundi soir des dépôts et sites de production d'armes souterrains du Hezbollah dans l'est du Liban.",
+   "theme": "Conflits",
+   "title": "Israël frappe le Hezbollah dans la Beqaa"
+  },
+  {
+   "city": "Seraing",
+   "date": "15 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": false,
+   "lat": 50.6,
+   "lead": false,
+   "local": true,
+   "lon": 5.51,
+   "region": "Europe",
+   "source": "https://www.lavenir.net/regions/liege/seraing/2026/12/15/lequivalent-de-50-terrains-de-football-de-bois-et-de-prairies-sur-le-site-du-val-saint-lambert-a-seraing-interdits-durbanisation-LU7UIBTHMJFXZAJDT2QUJRFG2M/",
+   "summary": "Le conseil communal a voté à l'unanimité la protection d'environ 33 hectares de bois et de prairies, anciennement prévus pour le projet immobilier Cristal Park.",
+   "theme": "Climat",
+   "title": "Seraing : 33 hectares du Val Saint-Lambert interdits à la construction"
+  },
+  {
+   "city": "Doral",
+   "date": "15 déc.",
+   "flags": [
+    "fr",
+    "ru",
+    "ua"
+   ],
+   "flash": true,
+   "lat": 25.81,
+   "lead": true,
+   "local": false,
+   "lon": -80.34,
+   "region": "Europe",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/g20-macron-appelle-poutine-a-un-armistice-avec-kiev-sil-veut-la-fin-des-sanctions-ERSTBTJJ3NDO7IAFZI7S6QDKCI/",
+   "summary": "En visioconférence face à Poutine, Emmanuel Macron a lié une levée des sanctions à la fin de la guerre et demandé que les combats ne reprennent pas après le Noël orthodoxe. Meloni, Merz et Burnham ont tenu le même discours.",
+   "theme": "Conflits",
+   "title": "Au G20, Macron propose à Poutine de muer la trêve des fêtes en armistice"
+  },
+  {
+   "city": "Moscou",
+   "date": "15 déc.",
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "flash": true,
+   "lat": 55.75,
+   "lead": false,
+   "local": false,
+   "lon": 37.62,
+   "region": "Ukraine–Russie",
+   "source": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/",
+   "summary": "Intervenant au G20 par vidéo, le président russe a nié avoir envahi l'Ukraine et exige désormais que la légitimité de la Cour constitutionnelle ukrainienne soit d'abord établie avant tout accord.",
+   "theme": "Politique",
+   "title": "Poutine pose une nouvelle condition à la paix"
+  },
+  {
+   "city": "Doral",
+   "date": "15 déc.",
+   "flags": [
+    "us",
+    "cn",
+    "un"
+   ],
+   "flash": false,
+   "lat": 25.81,
+   "lead": false,
+   "local": false,
+   "lon": -80.34,
+   "region": "Amériques",
+   "source": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/",
+   "summary": "Aucune réponse commune sur l'Ukraine n'a émergé ; Trump a défendu ses droits de douane tandis que Xi Jinping et Erdogan dénonçaient le protectionnisme.",
+   "theme": "Politique",
+   "title": "Le G20 de Floride étale ses divisions"
+  },
+  {
+   "city": "Palm Beach",
+   "date": "15 déc.",
+   "flags": [
+    "us"
+   ],
+   "flash": false,
+   "lat": 26.68,
+   "lead": false,
+   "local": false,
+   "lon": -80.04,
+   "region": "Amériques",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/15/g20-les-patrons-de-la-tech-musk-altman-et-amodei-participent-au-diner-de-trump-a-mar-a-lago-57Y376LQPJDL5HCOMNZ3VRAYV4/",
+   "summary": "Les patrons de Tesla, OpenAI, Anthropic et Apple ont participé au dîner officiel à Mar-a-Lago, à la veille d'une séance de travail consacrée à l'intelligence artificielle.",
+   "theme": "Tech",
+   "title": "Musk, Altman et Amodei au dîner du G20 chez Trump"
+  },
+  {
+   "city": "Pyongyang",
+   "date": "15 déc.",
+   "flags": [
+    "kp",
+    "kr",
+    "us"
+   ],
+   "flash": true,
+   "lat": 39.03,
+   "lead": false,
+   "local": false,
+   "lon": 125.75,
+   "region": "Asie",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/15/tensions-avec-la-coree-du-nord-la-coree-du-nord-dit-revoir-sa-strategie-de-defense-nucleaire-face-aux-menaces-ennemies-CB35QMJP3FH2VDWAOWVOPEWF3Y/",
+   "summary": "Pyongyang dit accélérer son programme face aux « menaces » américaines, sud-coréennes et japonaises ; des mesures seront présentées lors du plénum de fin d'année, après une visite de Kim Jong Un sur une base nucléaire.",
+   "theme": "Conflits",
+   "title": "La Corée du Nord revoit sa stratégie nucléaire"
+  },
+  {
+   "city": "Caracas",
+   "date": "15 déc.",
+   "flags": [
+    "ve",
+    "us"
+   ],
+   "flash": true,
+   "lat": 10.49,
+   "lead": false,
+   "local": false,
+   "lon": -66.88,
+   "region": "Amériques",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/15/venezuela-1200-personnes-graciees-en-majorite-poursuivies-pour-motifs-politiques-2KAN2Y4CBZDNVEVKRFFX75IEGE/",
+   "summary": "La présidente par intérim Delcy Rodríguez a gracié de nombreux prisonniers politiques, près d'un an après la capture de Maduro par les États-Unis ; Washington a salué le geste.",
+   "theme": "Politique",
+   "title": "Venezuela : environ 1 200 personnes graciées"
+  },
+  {
+   "city": "Bogota",
+   "date": "15 déc.",
+   "flags": [
+    "co",
+    "cu",
+    "ni"
+   ],
+   "flash": false,
+   "lat": 4.71,
+   "lead": false,
+   "local": false,
+   "lon": -74.07,
+   "region": "Amériques",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/15/la-colombie-rompt-ses-relations-diplomatiques-avec-cuba-et-le-nicaragua-ASUB4VUZ4NCDHFWFYRUGZLLHBM/",
+   "summary": "Le président Abelardo de la Espriella a donné 24 heures aux diplomates des deux pays pour partir, en invoquant des violations des droits humains.",
+   "theme": "Politique",
+   "title": "La Colombie rompt avec Cuba et le Nicaragua"
+  },
+  {
+   "city": "Kigali",
+   "date": "15 déc.",
+   "flags": [
+    "rw",
+    "cd",
+    "eu"
+   ],
+   "flash": false,
+   "lat": -1.95,
+   "lead": false,
+   "local": false,
+   "lon": 30.06,
+   "region": "Afrique",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/15/violences-dans-lest-de-la-rdc-le-rwanda-nomme-ministre-une-cadre-de-son-office-des-mines-recemment-sanctionnee-par-lue-NV22JYNGZVFPHKPXLMFSBGGMRU/",
+   "summary": "Alice Uwase, sanctionnée le 10 décembre pour l'exploitation illicite de minerais congolais, prend la tête d'un nouveau ministère des Ressources minérales.",
+   "theme": "Politique",
+   "title": "Le Rwanda nomme ministre une responsable sanctionnée par l'UE"
+  },
+  {
+   "city": "Riyad",
+   "date": "15 déc.",
+   "flags": [
+    "sa"
+   ],
+   "flash": false,
+   "lat": 24.71,
+   "lead": false,
+   "local": false,
+   "lon": 46.68,
+   "region": "Moyen-Orient",
+   "source": "https://www.brecorder.com/news/40453688/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output",
+   "summary": "Le Brent est retombé vers 84 dollars mardi matin : la crainte d'un surplus en 2027 l'emporte sur la coupe saoudienne de plus de 10 % et les attaques de pétroliers à Ormuz.",
+   "theme": "Économie",
+   "title": "Le pétrole recule malgré la baisse de production saoudienne"
+  },
+  {
+   "city": "Kiev",
+   "date": "15 déc.",
+   "flags": [
+    "ua",
+    "ru",
+    "us"
+   ],
+   "flash": false,
+   "lat": 50.45,
+   "lead": false,
+   "local": false,
+   "lon": 30.52,
+   "region": "Ukraine–Russie",
+   "source": "https://beninwebtv.com/ukraine-zelensky-confirme-trois-treves-pour-les-fetes-les-modalites-militaires-restent-a-fixer/",
+   "summary": "Zelensky indique que les modalités politiques des pauses des 24-26 décembre, 31 décembre-2 janvier et 6-8 janvier sont arrêtées avec Washington ; des échanges de prisonniers se préparent.",
+   "theme": "Conflits",
+   "title": "Kiev confirme trois trêves pour les fêtes"
+  },
+  {
+   "city": "Téhéran",
+   "date": "15 déc.",
+   "flags": [
+    "ir"
+   ],
+   "flash": false,
+   "lat": 35.69,
+   "lead": false,
+   "local": false,
+   "lon": 51.39,
+   "region": "Moyen-Orient",
+   "source": "https://afreeque.com/fr/news/mohammad-khatami-appelle-l-iran-a-mettre-fin-a-la-guerre",
+   "summary": "L'ancien président réformateur demande un retour à la sécurité après plus de neuf mois de conflit et met en garde contre le rétrécissement de l'espace politique.",
+   "theme": "Politique",
+   "title": "Khatami appelle l'Iran à mettre fin à la guerre"
+  },
+  {
+   "city": "Ouagadougou",
+   "date": "15 déc.",
+   "flags": [
+    "bj",
+    "bf"
+   ],
+   "flash": false,
+   "lat": 12.37,
+   "lead": false,
+   "local": false,
+   "lon": -1.52,
+   "region": "Afrique",
+   "source": "https://matinlibre.com/2026/12/15/cooperation-benino-burkinabe-romuald-wadagni-et-ibrahim-traore-reaffirment-leur-volonte/",
+   "summary": "Le président béninois Romuald Wadagni a rencontré le capitaine Ibrahim Traoré à Ouagadougou pour parler sécurité et relations bilatérales.",
+   "theme": "Politique",
+   "title": "Bénin et Burkina veulent resserrer leur coopération"
+  },
+  {
+   "city": "Abuja",
+   "date": "15 déc.",
+   "flags": [
+    "ml",
+    "bf",
+    "ne"
+   ],
+   "flash": false,
+   "lat": 9.06,
+   "lead": false,
+   "local": false,
+   "lon": 7.49,
+   "region": "Afrique",
+   "source": "https://afreeque.com/fr/news/birame-diop-exclut-tout-retour-de-l-aes-a-la-cedeao",
+   "summary": "Le nouveau président de la Commission estime qu'un retour du Mali, du Burkina et du Niger dans l'organisation n'est pas à l'ordre du jour.",
+   "theme": "Politique",
+   "title": "Cédéao : Birame Diop exclut un retour de l'AES"
+  },
+  {
+   "city": "Rodrigues",
+   "date": "15 déc.",
+   "flags": [
+    "mu"
+   ],
+   "flash": false,
+   "lat": -19.72,
+   "lead": false,
+   "local": false,
+   "lon": 63.43,
+   "region": "Afrique",
+   "source": "https://defimedia.info/rodrigues-lavertissement-de-cyclone-de-classe-i-maintenu",
+   "summary": "L'avis de classe I est maintenu sur l'île mauricienne alors que Bertrand s'est affaibli en cyclone tropical.",
+   "theme": "Météo",
+   "title": "Rodrigues reste en alerte cyclonique"
+  },
+  {
+   "city": "Pékin",
+   "date": "15 déc.",
+   "flags": [
+    "cn",
+    "eu"
+   ],
+   "flash": false,
+   "lat": 39.9,
+   "lead": false,
+   "local": false,
+   "lon": 116.4,
+   "region": "Asie",
+   "source": "https://finimize.com/content/your-daily-brief-for-december-15th-2026",
+   "summary": "L'excédent commercial chinois avec l'Union a atteint 35 milliards de dollars en novembre ; les constructeurs chinois détiennent désormais environ 14 % du marché automobile européen.",
+   "theme": "Économie",
+   "title": "Excédent record de la Chine avec l'UE"
+  },
+  {
+   "city": "Séoul",
+   "date": "15 déc.",
+   "flags": [
+    "kr"
+   ],
+   "flash": false,
+   "lat": 37.57,
+   "lead": false,
+   "local": false,
+   "lon": 126.98,
+   "region": "Asie",
+   "source": "https://news.sbs.co.kr/english/article.do?news_id=N1008893703",
+   "summary": "La Cour constitutionnelle a désigné la juge Jung Gye-sun pour piloter la procédure visant Cho Hee-dae, avec des audiences hebdomadaires.",
+   "theme": "Politique",
+   "title": "Corée du Sud : le procès en destitution du président de la Cour suprême s'organise"
+  },
+  {
+   "city": "Liège",
+   "date": "15 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": false,
+   "lat": 50.645,
+   "lead": false,
+   "local": true,
+   "lon": 5.6,
+   "region": "Europe",
+   "source": "https://www.todayinliege.be/la-rue-du-moulin-a-bressoux-bientot-en-sens-unique/",
+   "summary": "Dès ce mardi soir, la rue de Bressoux devient entièrement à sens unique pour fluidifier le trafic des bus et des secours ; les cyclistes gardent le double sens, test de six mois.",
+   "theme": "Société",
+   "title": "Liège : la rue du Moulin passe en sens unique"
+  },
+  {
+   "city": "Bruxelles",
+   "date": "15 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": false,
+   "lat": 50.85,
+   "lead": false,
+   "local": true,
+   "lon": 4.35,
+   "region": "Europe",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/14/les-entreprises-versent-leur-premiere-cotisation-de-solidarite-malades-de-longue-duree-2FV5376RKJHM5F2ROZ6PKH5D64/",
+   "summary": "L'ONSS envoie ce mardi à 6 807 entreprises la cotisation de solidarité, soit 30,7 millions d'euros pour plus de 40 000 travailleurs absents depuis plus d'un mois.",
+   "theme": "Économie",
+   "title": "Malades de longue durée : les employeurs reçoivent la première facture"
+  },
+  {
+   "city": "Liège",
+   "date": "14 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": true,
+   "lat": 50.64,
+   "lead": false,
+   "local": true,
+   "lon": 5.57,
+   "region": "Europe",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/la-ville-de-liege-veut-obtenir-reparation-apres-les-emeutes-doctobre-BWM7QAZWCBH7TMSTTVXSJH2J7M/",
+   "summary": "Le conseil communal autorise la Ville à porter plainte : mobilier urbain et véhicules endommagés représentent plusieurs centaines de milliers d'euros.",
+   "theme": "Société",
+   "title": "Liège se porte partie civile après les émeutes d'octobre"
+  },
+  {
+   "city": "Liège",
+   "date": "14 déc.",
+   "flags": [
+    "be",
+    "fr"
+   ],
+   "flash": false,
+   "lat": 50.64,
+   "lead": false,
+   "local": true,
+   "lon": 5.57,
+   "region": "Europe",
+   "source": "https://www.todayinliege.be/rima-hassan-aura-lieu/",
+   "summary": "Après le désistement de la Cité Miroir, les organisateurs maintiennent la rencontre du 28 janvier autour du livre de l'eurodéputée dans une salle à préciser.",
+   "theme": "Société",
+   "title": "Rima Hassan : la conférence liégeoise aura lieu ailleurs"
+  },
+  {
+   "city": "Auvelais",
+   "date": "14 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": false,
+   "lat": 50.44,
+   "lead": false,
+   "local": true,
+   "lon": 4.63,
+   "region": "Europe",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/14/un-homme-tue-sa-compagne-a-auvelais-puis-se-suicide-a-tamines-NGQF3LZNEJEO5HD5EC7CJC7IIE/",
+   "summary": "Le drame s'est produit samedi soir à Auvelais ; l'auteur présumé s'est donné la mort quelques heures plus tard à Tamines, selon le parquet de Namur.",
+   "theme": "Société",
+   "title": "Sambreville : un homme tue sa compagne puis se suicide"
+  },
+  {
+   "city": "Namur",
+   "date": "14 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": false,
+   "lat": 50.47,
+   "lead": false,
+   "local": true,
+   "lon": 4.87,
+   "region": "Europe",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/14/distributeurs-dargent-en-wallonie-laccessibilite-sameliore-selon-liweps-JEDY6MB35VFKTEVMM44PFTXAVU/",
+   "summary": "Selon l'Iweps, les objectifs d'accessibilité sont atteints dans les cinq provinces, mais trois communes n'avaient plus aucun distributeur fin 2025.",
+   "theme": "Économie",
+   "title": "Wallonie : l'accès aux distributeurs de billets s'améliore"
+  },
+  {
+   "date": "14 déc.",
+   "flags": [
+    "be",
+    "fr"
+   ],
+   "flash": false,
+   "lead": false,
+   "local": true,
+   "region": "Europe",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/les-artistes-belges-teddybear-et-camille-yembe-nommes-aux-victoires-de-la-musique-2027-ZTJGSQUYOZGMRMTIOBND7KOQDE/",
+   "summary": "Le Belge TeddyBear décroche quatre nominations, dont album de l'année ; Camille Yembe en obtient trois.",
+   "theme": "Culture",
+   "title": "Victoires de la musique : TeddyBear et Camille Yembe en lice"
+  },
+  {
+   "city": "Anvers",
+   "date": "14 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": false,
+   "lat": 51.22,
+   "lead": false,
+   "local": true,
+   "lon": 4.4,
+   "region": "Europe",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/quatre-copies-du-carnet-perdu-de-rubens-reunies-a-anvers-en-2027-KYJ2T5NZI5BNNA4NVF5ZTTHCJE/",
+   "summary": "Les quatre copies connues du carnet détruit en 1720 seront exposées ensemble au Snijders&Rockoxhuis à l'automne 2027, pour les 450 ans du peintre.",
+   "theme": "Culture",
+   "title": "Anvers réunira les copies du carnet perdu de Rubens"
+  },
+  {
+   "city": "Ankara",
+   "date": "14 déc.",
+   "flags": [
+    "tr",
+    "us"
+   ],
+   "flash": false,
+   "lat": 39.93,
+   "lead": false,
+   "local": false,
+   "lon": 32.86,
+   "region": "Moyen-Orient",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/trump-dit-ouvrir-la-voie-a-la-vente-davions-de-combat-americains-f-35-a-la-turquie-GAX6KXNLPRFLDNF6IGK4RVLBDI/",
+   "summary": "Selon lui, Ankara accepterait de se défaire de ses systèmes russes S-400, à l'origine de son exclusion du programme en 2020.",
+   "theme": "Politique",
+   "title": "Trump ouvre la porte à des F-35 pour la Turquie"
+  },
+  {
+   "city": "New York",
+   "date": "14 déc.",
+   "flags": [
+    "un"
+   ],
+   "flash": false,
+   "lat": 40.75,
+   "lead": false,
+   "local": false,
+   "lon": -73.97,
+   "region": "Monde",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/le-chef-sortant-de-lonu-ne-se-fait-aucune-illusion-sur-letat-du-monde-GS3WISKRSFG23NMM4ZZTOLERWE/",
+   "summary": "Le secrétaire général, qui part le 31 décembre, s'inquiète des conflits, des inégalités, du climat et de l'IA ; sa succession est bloquée au Conseil de sécurité.",
+   "theme": "Politique",
+   "title": "Guterres quitte l'ONU sans illusions"
+  },
+  {
+   "city": "Mato Grosso",
+   "date": "14 déc.",
+   "flags": [
+    "br"
+   ],
+   "flash": true,
+   "lat": -10.6,
+   "lead": false,
+   "local": false,
+   "lon": -52,
+   "region": "Amériques",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/deces-de-raoni-au-bresil-lula-decrete-un-deuil-officiel-de-trois-jours-FBKURK7YN5DTVBEJ3CB2SCWFGM/",
+   "summary": "Le chef kayapo est mort à 94 ans d'un cancer ; Lula a décrété trois jours de deuil national.",
+   "theme": "Décès",
+   "title": "Mort de Raoni, figure de la défense de l'Amazonie"
+  },
+  {
+   "city": "Bukavu",
+   "date": "14 déc.",
+   "flags": [
+    "cd"
+   ],
+   "flash": false,
+   "lat": -2.51,
+   "lead": false,
+   "local": false,
+   "lon": 28.86,
+   "region": "Afrique",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/rdc-au-moins-19-morts-dans-leffondrement-dun-immeuble-dans-lest-7Y6GPK2J4BHKTCCEGJAJQJWVNY/",
+   "summary": "Le bâtiment de cinq étages en construction s'est écroulé dimanche ; des enfants figurent parmi les victimes et quinze personnes sont blessées.",
+   "theme": "Société",
+   "title": "RDC : un immeuble s'effondre à Bukavu, 19 morts"
+  },
+  {
+   "city": "Rabat",
+   "date": "14 déc.",
+   "flags": [
+    "ma",
+    "il"
+   ],
+   "flash": false,
+   "lat": 34.02,
+   "lead": false,
+   "local": false,
+   "lon": -6.84,
+   "region": "Moyen-Orient",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/le-maroc-nomme-pour-la-premiere-fois-une-ambassadrice-en-israel-6EF3BT4VDBEGZOOILXPYDB4Q5M/",
+   "summary": "Zineb Bentahila a été désignée par Mohammed VI, trois mois après l'annonce de l'ouverture d'ambassades dans les deux pays.",
+   "theme": "Politique",
+   "title": "Le Maroc nomme sa première ambassadrice en Israël"
+  },
+  {
+   "city": "Jérusalem",
+   "date": "14 déc.",
+   "flags": [
+    "il",
+    "us"
+   ],
+   "flash": false,
+   "lat": 31.77,
+   "lead": false,
+   "local": false,
+   "lon": 35.21,
+   "region": "Moyen-Orient",
+   "source": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
+   "summary": "Le nouveau Premier ministre israélien doit discuter de Gaza et de la guerre contre l'Iran à Mar-a-Lago.",
+   "theme": "Politique",
+   "title": "Eisenkot attendu chez Trump la semaine prochaine"
+  },
+  {
+   "city": "Ali Al Salem",
+   "date": "14 déc.",
+   "flags": [
+    "ir",
+    "kw",
+    "us"
+   ],
+   "flash": false,
+   "lat": 29.35,
+   "lead": false,
+   "local": false,
+   "lon": 47.52,
+   "region": "Moyen-Orient",
+   "source": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+   "summary": "Les Gardiens de la révolution disent avoir visé un centre de communication de la base d'Ali Al Salem ; le Koweït évoque des drones hostiles interceptés.",
+   "theme": "Conflits",
+   "title": "L'Iran revendique une attaque de drones contre une base au Koweït"
+  },
+  {
+   "city": "Beyrouth",
+   "date": "14 déc.",
+   "flags": [
+    "lb"
+   ],
+   "flash": false,
+   "lat": 33.89,
+   "lead": false,
+   "local": false,
+   "lon": 35.5,
+   "region": "Moyen-Orient",
+   "source": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank",
+   "summary": "Les manifestants ont visé la banque centrale et le ministère de l'Intérieur après le renvoi d'un dossier de contrebande d'armes devant une haute juridiction.",
+   "theme": "Politique",
+   "title": "Liban : les partisans du Hezbollah bloquent des routes à Beyrouth"
+  },
+  {
+   "city": "Pokrovské",
+   "date": "14 déc.",
+   "flags": [
+    "ua"
+   ],
+   "flash": false,
+   "lat": 47.9,
+   "lead": false,
+   "local": false,
+   "lon": 36,
+   "region": "Ukraine–Russie",
+   "source": "https://kyivindependent.com/russian-attack-kills-teacher-during-online-lesson-for-elementary-school-students-in-dnipropetrovsk-oblast/",
+   "summary": "Oksana Holoveshkina a été tuée chez elle, dans l'oblast de Dnipropetrovsk, alors qu'elle faisait classe à distance à des élèves de quatrième année.",
+   "theme": "Conflits",
+   "title": "Une enseignante tuée par un drone en plein cours en ligne"
+  },
+  {
+   "city": "Zaporijjia",
+   "date": "14 déc.",
+   "flags": [
+    "ua"
+   ],
+   "flash": false,
+   "lat": 47.84,
+   "lead": false,
+   "local": false,
+   "lon": 35.14,
+   "region": "Ukraine–Russie",
+   "source": "https://kyivindependent.com/russian-attacks-kill-3-injure-29-across-ukraine-over-past-day-as-russian-forces-strike-hospital-in-zaporizhzhia/",
+   "summary": "Six blessés et 29 patients évacués ; les attaques russes ont fait trois morts et 29 blessés en Ukraine en une journée.",
+   "theme": "Conflits",
+   "title": "Zaporijjia : un hôpital touché par un drone russe"
+  },
+  {
+   "city": "Taganrog",
+   "date": "14 déc.",
+   "flags": [
+    "ru",
+    "ua"
+   ],
+   "flash": false,
+   "lat": 47.21,
+   "lead": false,
+   "local": false,
+   "lon": 38.94,
+   "region": "Ukraine–Russie",
+   "source": "https://kyivindependent.com/large-fire-reported-in-russias-taganrog-amid-ukrainian-drone-attack/",
+   "summary": "L'état-major confirme l'attaque contre l'usine Atlant-Aero, qui produit des drones d'attaque Molnia.",
+   "theme": "Conflits",
+   "title": "Kiev frappe une usine de drones à Taganrog"
+  },
+  {
+   "city": "Bruxelles",
+   "date": "14 déc.",
+   "flags": [
+    "eu",
+    "ru"
+   ],
+   "flash": false,
+   "lat": 50.84,
+   "lead": false,
+   "local": false,
+   "lon": 4.38,
+   "region": "Europe",
+   "source": "https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/",
+   "summary": "Les ministres ont donné leur accord politique, adoption formelle attendue d'ici le 17 décembre ; le volet sur les visas touristiques a été édulcoré.",
+   "theme": "Politique",
+   "title": "L'UE valide le 22e paquet de sanctions contre Moscou"
+  },
+  {
+   "city": "Londres",
+   "date": "14 déc.",
+   "flags": [
+    "gb",
+    "ru"
+   ],
+   "flash": false,
+   "lat": 51.5,
+   "lead": false,
+   "local": false,
+   "lon": -0.13,
+   "region": "Europe",
+   "source": "https://kyivindependent.com/moscow-will-likely-escalate-hybrid-attacks-in-europe-next-year-uk-defense-chief-warns/",
+   "summary": "Richard Knighton prévoit une hausse en 2027 tout en estimant que Moscou cherche à éviter une guerre ouverte avec l'Occident.",
+   "theme": "Conflits",
+   "title": "Le chef d'état-major britannique s'attend à plus d'attaques hybrides russes"
+  },
+  {
+   "date": "14 déc.",
+   "flags": [
+    "ph",
+    "th",
+    "ru"
+   ],
+   "flash": false,
+   "lead": false,
+   "local": false,
+   "region": "Asie",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/dupes-des-travailleurs-dasie-du-sud-est-finissent-en-chair-a-canon-sur-le-front-russe-BZVWY5FGVREUHDVYAT4WKOKO6I/",
+   "summary": "Philippins et Thaïlandais recrutés avec des promesses d'emplois sûrs se retrouvent en première ligne ; plusieurs pays tentent de les rapatrier.",
+   "theme": "Société",
+   "title": "Des travailleurs asiatiques piégés sur le front russe"
+  },
+  {
+   "city": "Canberra",
+   "date": "14 déc.",
+   "flags": [
+    "au"
+   ],
+   "flash": false,
+   "lat": -35.28,
+   "lead": false,
+   "local": false,
+   "lon": 149.13,
+   "region": "Asie",
+   "source": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate",
+   "summary": "Après une vague de cyberattaques en Australie, le Premier ministre a interpellé les patrons d'OpenAI, Anthropic et Google et propose une coopération avec les services de renseignement.",
+   "theme": "Tech",
+   "title": "Albanese réclame un contrôle humain de l'IA"
+  },
+  {
+   "city": "Dordrecht",
+   "date": "14 déc.",
+   "flags": [
+    "nl"
+   ],
+   "flash": false,
+   "lat": 51.81,
+   "lead": false,
+   "local": false,
+   "lon": 4.67,
+   "region": "Europe",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/attaque-au-couteau-dans-une-ecole-aux-pays-bas-la-victime-et-les-suspects-ages-de-17-ans-QTJHLY56WBAFFHB7YIVF5PFNLU/",
+   "summary": "L'attaque a eu lieu dans un établissement professionnel de Dordrecht ; deux suspects du même âge ont été arrêtés.",
+   "theme": "Société",
+   "title": "Pays-Bas : un élève de 17 ans tué au couteau dans une école"
+  },
+  {
+   "city": "Paris",
+   "date": "14 déc.",
+   "flags": [
+    "fr"
+   ],
+   "flash": false,
+   "lat": 48.86,
+   "lead": false,
+   "local": false,
+   "lon": 2.35,
+   "region": "Europe",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/15/france-un-policier-blesse-par-balle-a-paris-pas-de-suspicion-de-terrorisme-TRC5IRVVQ5ERLCVCBUO3VWIJQ4/",
+   "summary": "Le tireur, qui s'était disputé avec sa compagne, a retourné l'arme contre lui ; la piste terroriste n'est pas retenue.",
+   "theme": "Société",
+   "title": "Paris : un policier blessé par balle"
+  },
+  {
+   "city": "Paris",
+   "date": "14 déc.",
+   "flags": [
+    "fr"
+   ],
+   "flash": false,
+   "lat": 48.86,
+   "lead": false,
+   "local": false,
+   "lon": 2.35,
+   "region": "Europe",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/grippe-plus-covid-et-bronchiolite-la-crainte-dune-triple-epidemie-dans-les-hopitaux-pendant-les-fetes-M6WUQ4QOMRAZDKV3VZCNXEE6XE/",
+   "summary": "Grippe, Covid et bronchiolite pourraient culminer en même temps, avec un pic grippal attendu fin décembre.",
+   "theme": "Santé",
+   "title": "France : crainte d'une triple épidémie pendant les fêtes"
+  },
+  {
+   "city": "Strasbourg",
+   "date": "14 déc.",
+   "flags": [
+    "eu"
+   ],
+   "flash": false,
+   "lat": 48.6,
+   "lead": false,
+   "local": false,
+   "lon": 7.77,
+   "region": "Europe",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/les-eurodeputes-donnent-leur-feu-vert-a-linstauration-dune-regle-made-in-europe-WDNRLZI2UJHRTPJX5I6MICCQLU/",
+   "summary": "Le texte imposerait aux entreprises aidées dans les secteurs stratégiques de s'approvisionner dans l'UE ou chez quelques partenaires.",
+   "theme": "Économie",
+   "title": "« Made in Europe » : feu vert des eurodéputés en commission"
+  },
+  {
+   "city": "Nicosie",
+   "date": "14 déc.",
+   "flags": [
+    "cy",
+    "eu"
+   ],
+   "flash": false,
+   "lat": 35.17,
+   "lead": false,
+   "local": false,
+   "lon": 33.36,
+   "region": "Europe",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/14/demantelement-dune-vaste-escroquerie-a-linvestissement-en-cryptomonnaies-en-europe-YT4QUEHPEFAWPEMECJBOBTZZWM/",
+   "summary": "Le réseau aurait fait 2 600 victimes en Europe pour environ 48 millions d'euros de pertes ; Europol et Eurojust ont participé.",
+   "theme": "Économie",
+   "title": "Escroquerie aux cryptos démantelée à Chypre"
+  },
+  {
+   "city": "Lomé",
+   "date": "14 déc.",
+   "flags": [
+    "fr",
+    "tg"
+   ],
+   "flash": false,
+   "lat": 6.13,
+   "lead": false,
+   "local": false,
+   "lon": 1.22,
+   "region": "Afrique",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/14/juge-pour-corruption-bollore-defend-le-recrutement-dun-frere-du-president-togolais-4LR25K3YOJGK7MB5VYIJOVNPZQ/",
+   "summary": "Vincent Bolloré nie tout lien entre ce recrutement de 2010 et les contrats portuaires de Lomé.",
+   "theme": "Économie",
+   "title": "Procès Bolloré : l'embauche d'un proche du président togolais au cœur des débats"
+  },
+  {
+   "city": "Los Angeles",
+   "date": "14 déc.",
+   "flags": [
+    "us"
+   ],
+   "flash": false,
+   "lat": 34.05,
+   "lead": false,
+   "local": false,
+   "lon": -118.24,
+   "region": "Amériques",
+   "source": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor",
+   "summary": "Première maire d'origine sud-asiatique et socialiste démocrate, elle fait du sans-abrisme et du logement ses priorités.",
+   "theme": "Politique",
+   "title": "Nithya Raman devient maire de Los Angeles"
+  }
+ ],
+ "markets": [
+  {
+   "label": "Brent (15 déc., 2 h)",
+   "note": "Recul de 0,8 % : la crainte d'un surplus en 2027 pèse plus que les attaques à Ormuz.",
+   "value": "≈ 84,1 $"
+  },
+  {
+   "label": "Bitcoin (14 déc.)",
+   "note": "Dernière cotation relevée ; fourchette 24 h d'environ 47 100 à 48 700 $.",
+   "value": "≈ 47 900 $"
+  },
+  {
+   "label": "EUR/USD (14 déc., 16 h 30)",
+   "note": "Dernière cotation relevée, en recul face au dollar avant la réunion de la BCE.",
+   "value": "≈ 1,0745"
+  },
+  {
+   "label": "Bel 20 (14 déc., clôture)",
+   "note": "6 108,40 points ; Bruxelles a fini dans le rouge contrairement à ses voisins.",
+   "value": "−0,99 %"
+  },
+  {
+   "label": "Banques centrales",
+   "note": "Hausse des taux largement attendue jeudi ; la Banque du Japon décide vendredi.",
+   "value": "BCE 17 déc."
+  }
+ ],
+ "updated": "2026-12-15T18:55:00+01:00"
+}
