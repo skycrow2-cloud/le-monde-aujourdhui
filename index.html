@@ -285,6 +285,7 @@ button,input{font:inherit;font-size:15px}
 .flg{display:inline-flex;gap:4px;align-items:center;align-self:flex-start;color:var(--mut)}.flg img{display:block;width:22px;height:16px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18)}
 .flg .lfi{display:block;width:22px;height:16px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18);background:url(flags/prov.png) no-repeat;background-size:704px 640px}
 .flg .lfi.lfc{background-image:url(flags/com.png);background-size:704px 496px}
+.lgo{display:block;height:16px;width:auto;max-width:44px;object-fit:contain;border-radius:3px;background:#fff;padding:1px 2px;box-shadow:0 0 0 1px rgba(0,0,0,.18)}.chips .sb .lgo{margin-right:6px}
 .flg .lf{display:inline-flex;gap:4px;align-items:center;margin-left:3px;padding-left:7px;border-left:1px solid var(--border)}
 .tt .flg{align-self:center;gap:3px}.tt .flg img{width:16px;height:12px;border-radius:1.5px}.tt .flg svg.ic{width:14px;height:14px}
 .lp{margin:10px 0 4px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;font-size:14px;line-height:1.7}.lp b{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut);font-weight:600}.lp img{width:18px;height:13px;border-radius:2px}
@@ -471,6 +472,11 @@ function provOf(n){if(!PROV||!n.ll)return null;const x=n.ll[1]*100,y=n.ll[0]*100
     if(x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3]&&pip(x,y,g.pts)){if(g.a<ba){ba=g.a;best=P}}
     else if(!best&&x>=b[0]-30&&x<=b[2]+30&&y>=b[1]-30&&y<=b[3]+30){for(const p of g.pts){const dd=Math.hypot(p[0]-x,p[1]-y);if(dd<nd){nd=dd;near=P}}}}}
   return best||near}
+/* logos des sujets suivis (logos.json : sujet normalisé -> fichier) */
+let LOGOS={};fetch('logos.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(d=>{LOGOS=d||{};if(typeof render==='function')render()}).catch(()=>{});
+const logoOf=k=>LOGOS[norm(String(k)).trim()];
+const logoImg=k=>{const L=logoOf(k);return L?`<img class="lgo" src="${escH(L.f)}" alt="" title="${escH(L.n||k)}">`:''};
+const itemLogos=n=>SUBS.filter(k=>logoOf(k)&&hasK(n,k)).slice(0,2).map(logoImg).join('');
 let COM=null;fetch('flags/com.json').then(r=>r.json()).then(d=>{COM=d;if(typeof render==='function')render()}).catch(()=>{});
 const unesc=x=>String(x||'').replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&#39;|&apos;/g,"'").replace(/’/g,"'");
 function comOf(n){if(!COM)return null;const m=/^([^:]{2,40}) :/.exec(unesc(n[3]));const nm=[n[7],m&&m[1]].filter(Boolean).map(x=>norm(unesc(x)).trim());
@@ -478,7 +484,7 @@ function comOf(n){if(!COM)return null;const m=/^([^:]{2,40}) :/.exec(unesc(n[3])
 const locFlags=n=>{if(n.cm===undefined&&COM)n.cm=comOf(n);if(n.cm)return `<span class="lf"><i class="lfi lfc" role="img" aria-label="${escH(n.cm.n)}" title="${escH(n.cm.n)}" style="background-position:${-(n.cm.i%32)*22}px ${-Math.floor(n.cm.i/32)*16}px"></i></span>`;
   if(n.pv===undefined&&PROV)n.pv=provOf(n);const P=n.pv;if(!P||P.i<0)return '';
   return `<span class="lf"><i class="lfi" role="img" aria-label="${escH(P.n)}" title="${escH(P.n)}" style="background-position:${-(P.i%32)*22}px ${-Math.floor(P.i/32)*16}px"></i></span>`};
-const flagsLoc=n=>flags(n).replace(/<\/span>$/,locFlags(n)+'</span>');
+const flagsLoc=n=>{const g=itemLogos(n);return flags(n).replace(/<\/span>$/,locFlags(n)+(g?`<span class="lf">${g}</span>`:'')+'</span>')};
 const R=['Tout','Europe','Ukraine–Russie','Moyen-Orient','Amériques','Asie','Afrique','Monde'];
 const T=['Tous thèmes','Conflits','Santé','Politique','Décès','People','Économie','Tech','Climat','Météo','Société','Culture'];
 const LBL={Conflits:'Guerre',Santé:'Épidémie / santé'};const colT=t=>'transparent';
@@ -509,7 +515,7 @@ const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const hasK=(n,k)=>norm(n.slice(0,5).join(' ').replace(/<[^>]+>/g,'')+' '+(n[7]||'')).includes(norm(k));
 const match=n=>(st.r==='Tout'||n[0]===st.r)&&(st.t==='Tous thèmes'||n[1]===st.t)&&(!st.q||hasK(n,st.q))&&(!st.k||hasK(n,st.k));
 const escH=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-function subs(){$('subj').hidden=!SUBS.length;const v=$('q').value.trim();$('follow').disabled=!v||SUBS.some(x=>norm(x)===norm(v));$('subs').innerHTML=SUBS.map((k,i)=>{const c=N.filter(n=>hasK(n,k)).length;return `<button type="button" class="sb" data-i="${i}" aria-pressed="${st.k===k}">${escH(k)} <span class="mut">${c}</span><i data-x="${i}" aria-label="Retirer">×</i></button>`}).join('')}
+function subs(){$('subj').hidden=!SUBS.length;const v=$('q').value.trim();$('follow').disabled=!v||SUBS.some(x=>norm(x)===norm(v));$('subs').innerHTML=SUBS.map((k,i)=>{const c=N.filter(n=>hasK(n,k)).length;return `<button type="button" class="sb" data-i="${i}" aria-pressed="${st.k===k}">${logoImg(k)}${escH(k)} <span class="mut">${c}</span><i data-x="${i}" aria-label="Retirer">×</i></button>`}).join('')}
 const saveSubs=()=>{try{localStorage.setItem('monde-subs',JSON.stringify(SUBS))}catch(_){};if(typeof pushPrefs==='function')pushPrefs()};
 function lpAside(){const c=defCountry()||'Belgique';const b=$('lpbox');if(b&&CC[c]!==undefined||b)b.innerHTML=localPress(c,st.q||st.k||'').replace('<div class="lp">','<div class="lp lp0">').replace('<b>Presse locale','<b>')}
 function render(){
