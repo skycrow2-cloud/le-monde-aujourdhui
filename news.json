@@ -1,68 +1,31 @@
 {
  "items": [
   {
-   "region": "Amériques",
+   "region": "Europe",
    "theme": "Politique",
    "date": "16 déc.",
-   "title": "G20 de Miami : Trump ménage Poutine et désavoue Zelensky",
-   "summary": "Trump estime que Poutine veut un accord mais pas Zelensky. La déclaration finale, signée par tous sauf le Brésil, ne mentionne ni l'Ukraine ni le climat.",
-   "source": "https://www.lalibre.be/international/2026/12/16/au-g20-donald-trump-menage-poutine-et-adresse-un-nouveau-camouflet-a-zelensky-B4WIBENYZ5DQXCQ2UG63B5ANNQ/",
-   "lat": 25.81,
-   "lon": -80.35,
-   "city": "Doral (Miami)",
+   "title": "Liège : la navette fluviale ne reviendra pas",
+   "summary": "Faute de moyens, la Ville ne financera plus la navette sur la Meuse (100 000 euros par an). L'échevin Benoît Drèze dit chercher des prestataires privés.",
+   "source": "https://www.qu4tre.be/infos/tourisme/liege-la-navette-fluviale-ne-reviendra-pas/2018017",
+   "lat": 50.64,
+   "lon": 5.575,
+   "city": "Liège",
    "flags": [
-    "us",
-    "ua",
-    "ru"
-   ],
-   "lead": false,
-   "flash": true,
-   "local": false
-  },
-  {
-   "region": "Amériques",
-   "theme": "Économie",
-   "date": "16 déc.",
-   "title": "TSMC va construire un site de puces de 22,6 milliards de dollars au Texas",
-   "summary": "Le gouverneur Greg Abbott a annoncé l'implantation de ce nouveau campus de semi-conducteurs du géant taïwanais.",
-   "source": "https://www.bloomberg.com/news/articles/2026-12-16/abbott-says-tsmc-to-build-22-6-billion-chipmaking-site-in-texas",
-   "lat": 30.27,
-   "lon": -97.74,
-   "city": "Texas",
-   "flags": [
-    "us",
-    "tw"
+    "be"
    ],
    "lead": false,
    "flash": false,
-   "local": false
-  },
-  {
-   "region": "Amériques",
-   "theme": "Société",
-   "date": "16 déc.",
-   "title": "Minneapolis : un agent fédéral inculpé pour le meurtre d'un manifestant",
-   "summary": "Le Minnesota poursuit l'agent de la police aux frontières Jesus Ochoa pour la mort de l'infirmier Alex Pretti, tué en janvier lors d'une manifestation contre les opérations antimigrants.",
-   "source": "https://www.rtbf.be/article/un-agent-federal-americain-inculpe-pour-le-meurtre-d-un-manifestant-a-minneapolis-en-janvier-11830751",
-   "lat": 44.98,
-   "lon": -93.27,
-   "city": "Minneapolis",
-   "flags": [
-    "us"
-   ],
-   "lead": false,
-   "flash": false,
-   "local": false
+   "local": true
   },
   {
    "region": "Europe",
-   "theme": "Politique",
-   "date": "15 déc.",
-   "title": "Liège : le conseil communal adopte le budget 2027",
-   "summary": "Le budget passe après deux soirées de débats, PTB et Vert Ardent votant contre. La Région wallonne, qui doit l'approuver, a annoncé son intention de s'y opposer.",
-   "source": "https://www.rtbf.be/article/le-conseil-communal-de-liege-adopte-son-budget-a-la-suite-de-longs-debats-11830680",
-   "lat": 50.645,
-   "lon": 5.573,
+   "theme": "Société",
+   "date": "16 déc.",
+   "title": "Liège : l'échangeur de Burenville rouvre jeudi",
+   "summary": "L'échangeur n° 33 sera entièrement remis en service jeudi 17 décembre avant l'heure de pointe. Le chantier de 3,5 millions d'euros a remplacé les ronds-points par des feux et ajouté des pistes cyclopiétonnes.",
+   "source": "https://www.qu4tre.be/infos/mobilite/le-nouvel-echangeur-de-burenville-mis-en-service-ce-jeudi-1712/2018015",
+   "lat": 50.627,
+   "lon": 5.548,
    "city": "Liège",
    "flags": [
     "be"
@@ -73,15 +36,16 @@
   },
   {
    "region": "Europe",
-   "theme": "Société",
-   "date": "15 déc.",
-   "title": "Fléron licencie pour boucler son budget",
-   "summary": "La commune supprime 7 postes à l'administration après avoir dû trouver 800 000 euros en quinze jours ; le CPAS prévoit jusqu'à 7 pertes d'emploi.",
-   "source": "https://www.rtbf.be/article/pour-boucler-son-budget-fleron-licencie-a-l-administration-et-au-cpas-11830590",
-   "lat": 50.615,
-   "lon": 5.68,
-   "city": "Fléron",
+   "theme": "Politique",
+   "date": "16 déc.",
+   "title": "Sommet européen à Bruxelles : le quartier Schuman bouclé",
+   "summary": "Les dirigeants de l'UE se réunissent ce mercredi rue de la Loi. Périmètre fermé dès 17 h, tunnel Reyers fermé vers le centre dès 16 h 30 et bus déviés.",
+   "source": "https://www.bruxelles.be/sommet-europeen",
+   "lat": 50.843,
+   "lon": 4.382,
+   "city": "Bruxelles",
    "flags": [
+    "eu",
     "be"
    ],
    "lead": false,
@@ -89,21 +53,109 @@
    "local": true
   },
   {
-   "region": "Europe",
+   "city": "Doral (Miami)",
+   "date": "16 déc.",
+   "flags": [
+    "us",
+    "ua",
+    "ru"
+   ],
+   "flash": true,
+   "lat": 25.81,
+   "lead": false,
+   "local": false,
+   "lon": -80.35,
+   "region": "Amériques",
+   "source": "https://www.lalibre.be/international/2026/12/16/au-g20-donald-trump-menage-poutine-et-adresse-un-nouveau-camouflet-a-zelensky-B4WIBENYZ5DQXCQ2UG63B5ANNQ/",
+   "summary": "Trump estime que Poutine veut un accord mais pas Zelensky. La déclaration finale, signée par tous sauf le Brésil, ne mentionne ni l'Ukraine ni le climat.",
+   "theme": "Politique",
+   "title": "G20 de Miami : Trump ménage Poutine et désavoue Zelensky"
+  },
+  {
+   "city": "Texas",
+   "date": "16 déc.",
+   "flags": [
+    "us",
+    "tw"
+   ],
+   "flash": false,
+   "lat": 30.27,
+   "lead": false,
+   "local": false,
+   "lon": -97.74,
+   "region": "Amériques",
+   "source": "https://www.bloomberg.com/news/articles/2026-12-16/abbott-says-tsmc-to-build-22-6-billion-chipmaking-site-in-texas",
+   "summary": "Le gouverneur Greg Abbott a annoncé l'implantation de ce nouveau campus de semi-conducteurs du géant taïwanais.",
    "theme": "Économie",
+   "title": "TSMC va construire un site de puces de 22,6 milliards de dollars au Texas"
+  },
+  {
+   "city": "Minneapolis",
+   "date": "16 déc.",
+   "flags": [
+    "us"
+   ],
+   "flash": false,
+   "lat": 44.98,
+   "lead": false,
+   "local": false,
+   "lon": -93.27,
+   "region": "Amériques",
+   "source": "https://www.rtbf.be/article/un-agent-federal-americain-inculpe-pour-le-meurtre-d-un-manifestant-a-minneapolis-en-janvier-11830751",
+   "summary": "Le Minnesota poursuit l'agent de la police aux frontières Jesus Ochoa pour la mort de l'infirmier Alex Pretti, tué en janvier lors d'une manifestation contre les opérations antimigrants.",
+   "theme": "Société",
+   "title": "Minneapolis : un agent fédéral inculpé pour le meurtre d'un manifestant"
+  },
+  {
+   "city": "Liège",
    "date": "15 déc.",
-   "title": "SNCB : billets et abonnements plus chers en février",
-   "summary": "Les tickets augmenteront de 4,06 % et les abonnements de 4,70 % au 1er février 2027.",
-   "source": "https://www.rtbf.be/article/les-tickets-et-abonnements-sncb-seront-en-hausse-de-plus-de-4-en-fevrier-11830641",
-   "lat": 50.85,
-   "lon": 4.35,
-   "city": "Bruxelles",
    "flags": [
     "be"
    ],
+   "flash": true,
+   "lat": 50.645,
    "lead": false,
+   "local": true,
+   "lon": 5.573,
+   "region": "Europe",
+   "source": "https://www.rtbf.be/article/le-conseil-communal-de-liege-adopte-son-budget-a-la-suite-de-longs-debats-11830680",
+   "summary": "Le budget passe après deux soirées de débats, PTB et Vert Ardent votant contre. La Région wallonne, qui doit l'approuver, a annoncé son intention de s'y opposer.",
+   "theme": "Politique",
+   "title": "Liège : le conseil communal adopte le budget 2027"
+  },
+  {
+   "city": "Fléron",
+   "date": "15 déc.",
+   "flags": [
+    "be"
+   ],
    "flash": false,
-   "local": true
+   "lat": 50.615,
+   "lead": false,
+   "local": true,
+   "lon": 5.68,
+   "region": "Europe",
+   "source": "https://www.rtbf.be/article/pour-boucler-son-budget-fleron-licencie-a-l-administration-et-au-cpas-11830590",
+   "summary": "La commune supprime 7 postes à l'administration après avoir dû trouver 800 000 euros en quinze jours ; le CPAS prévoit jusqu'à 7 pertes d'emploi.",
+   "theme": "Société",
+   "title": "Fléron licencie pour boucler son budget"
+  },
+  {
+   "city": "Bruxelles",
+   "date": "15 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": false,
+   "lat": 50.85,
+   "lead": false,
+   "local": true,
+   "lon": 4.35,
+   "region": "Europe",
+   "source": "https://www.rtbf.be/article/les-tickets-et-abonnements-sncb-seront-en-hausse-de-plus-de-4-en-fevrier-11830641",
+   "summary": "Les tickets augmenteront de 4,06 % et les abonnements de 4,70 % au 1er février 2027.",
+   "theme": "Économie",
+   "title": "SNCB : billets et abonnements plus chers en février"
   },
   {
    "city": "Kiev",
@@ -746,7 +798,7 @@
    "flags": [
     "ug"
    ],
-   "flash": true,
+   "flash": false,
    "lat": 0.35,
    "lead": false,
    "local": false,
@@ -1093,5 +1145,5 @@
    "value": "BCE 17 déc."
   }
  ],
- "updated": "2026-12-16T10:05:00+01:00"
+ "updated": "2026-12-16T12:58:00+01:00"
 }
