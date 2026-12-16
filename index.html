@@ -286,6 +286,7 @@ button,input{font:inherit;font-size:15px}
 .flg .lfi{display:block;width:22px;height:16px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18);background:url(flags/prov.png) no-repeat;background-size:704px 640px}
 .flg .lfi.lfc{background-image:url(flags/com.png);background-size:704px 496px}
 .lgo{display:block;height:16px;width:auto;max-width:44px;object-fit:contain;border-radius:3px;background:#fff;padding:1px 2px;box-shadow:0 0 0 1px rgba(0,0,0,.18)}.chips .sb .lgo{margin-right:6px}
+.pi .pfl{display:inline-flex;vertical-align:middle;margin-right:8px}
 .flg .lf{display:inline-flex;gap:4px;align-items:center;margin-left:3px;padding-left:7px;border-left:1px solid var(--border)}
 .tt .flg{align-self:center;gap:3px}.tt .flg img{width:16px;height:12px;border-radius:1.5px}.tt .flg svg.ic{width:14px;height:14px}
 .lp{margin:10px 0 4px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;font-size:14px;line-height:1.7}.lp b{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut);font-weight:600}.lp img{width:18px;height:13px;border-radius:2px}
@@ -480,10 +481,14 @@ const itemLogos=n=>SUBS.filter(k=>logoOf(k)&&hasK(n,k)).slice(0,2).map(logoImg).
 let COM=null;fetch('flags/com.json').then(r=>r.json()).then(d=>{COM=d;if(typeof render==='function')render()}).catch(()=>{});
 const unesc=x=>String(x||'').replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&#39;|&apos;/g,"'").replace(/’/g,"'");
 function comOf(n){if(!COM)return null;const m=/^([^:]{2,40}) :/.exec(unesc(n[3]));const nm=[n[7],m&&m[1]].filter(Boolean).map(x=>norm(unesc(x)).trim());
-  for(const x of nm)for(const c of n.fl){const k=COM.m[c+'|'+x];if(k!==undefined)return{i:k,n:COM.n[k]}}return null}
+  for(const x of nm)for(const c of n.fl){const k=COM.m[c+'|'+x];if(k!==undefined)return{i:k,n:COM.n[k]}}
+  const t=norm(unesc(n[3])),w=t.split(/[^a-z0-9'-]+/);for(const c of n.fl)for(let j=0;j<w.length;j++)for(let L=3;L>=1;L--){const x=w.slice(j,j+L).join(' ');if(x.length<5)continue;const k=COM.m[c+'|'+x];if(k!==undefined)return{i:k,n:COM.n[k]}}
+  return null}
 const locFlags=n=>{if(n.cm===undefined&&COM)n.cm=comOf(n);if(n.cm)return `<span class="lf"><i class="lfi lfc" role="img" aria-label="${escH(n.cm.n)}" title="${escH(n.cm.n)}" style="background-position:${-(n.cm.i%32)*22}px ${-Math.floor(n.cm.i/32)*16}px"></i></span>`;
   if(n.pv===undefined&&PROV)n.pv=provOf(n);const P=n.pv;if(!P||P.i<0)return '';
   return `<span class="lf"><i class="lfi" role="img" aria-label="${escH(P.n)}" title="${escH(P.n)}" style="background-position:${-(P.i%32)*22}px ${-Math.floor(P.i/32)*16}px"></i></span>`};
+const oneFlag=n=>{const l=locFlags(n).replace('<span class="lf">','').replace(/<\/span>$/,'');if(l)return `<span class="flg pfl">${l}</span>`;
+  return n.fl.length?`<span class="flg pfl"><img src="flags/${n.fl[0]}.png" alt="${n.fl[0].toUpperCase()}" width="22" height="16"></span>`:''};
 const flagsLoc=n=>{const g=itemLogos(n);return flags(n).replace(/<\/span>$/,locFlags(n)+(g?`<span class="lf">${g}</span>`:'')+'</span>')};
 const R=['Tout','Europe','Ukraine–Russie','Moyen-Orient','Amériques','Asie','Afrique','Monde'];
 const T=['Tous thèmes','Conflits','Santé','Politique','Décès','People','Économie','Tech','Climat','Météo','Société','Culture'];
@@ -528,14 +533,14 @@ function render(){
 function panel(){
   let l,h,sub;
   if(st.k&&!st.p&&!st.c){l=N.filter(match);if(!l.length){$('panel').hidden=true;return}h='Sujet : '+escH(st.k);sub=l.length?l.length+' dépêche'+(l.length>1?'s':'')+(st.r!=='Tout'?' · '+st.r:''):'Rien sur ce sujet dans cet instantané.';
-    $('panel').hidden=false;$('panel').innerHTML=`<button type="button" class="x" id="pclose" aria-label="Fermer">×</button><h2>${h}</h2><div class="sub">${sub}</div>`+l.map(n=>`<div class="pi"><span class="tag tg">${ic(n[1])}${LBL[n[1]]||n[1]} · ${n[2]}</span><h4>${n[3]}</h4><p>${n[4]}</p><p class="sub" style="margin:4px 0 0"><a href="${n[5]}">source</a> · <a href="${photo(n)}">photos ↗</a></p></div>`).join('')+`<p class="sub" style="margin-top:12px">En direct : ${ext(st.k)}</p>`+localPress(st.c||defCountry()||'Belgique',st.k);return}
+    $('panel').hidden=false;$('panel').innerHTML=`<button type="button" class="x" id="pclose" aria-label="Fermer">×</button><h2>${h}</h2><div class="sub">${sub}</div>`+l.map(n=>`<div class="pi">${oneFlag(n)}<span class="tag tg">${ic(n[1])}${LBL[n[1]]||n[1]} · ${n[2]}</span><h4>${n[3]}</h4><p>${n[4]}</p><p class="sub" style="margin:4px 0 0"><a href="${n[5]}">source</a> · <a href="${photo(n)}">photos ↗</a></p></div>`).join('')+`<p class="sub" style="margin-top:12px">En direct : ${ext(st.k)}</p>`+localPress(st.c||defCountry()||'Belgique',st.k);return}
   if(st.p){l=atPin(st.p);h=l[0][7];sub=l.length+' dépêche'+(l.length>1?'s':'')+' · '+l[0][0]}
   else if(st.c){const loc=N.filter(n=>n[6]&&PC[n[6]]===st.c);h=st.c;
     if(loc.length){l=loc;sub=loc.length+' dépêche'+(loc.length>1?'s':'')+' localisée'+(loc.length>1?'s':'')+' · '+st.r}
     else{l=N.filter(n=>n[0]===st.r);sub='<span class="nopin">Aucune dépêche localisée dans ce pays. Voici celles de la région '+st.r+' :</span>'}}
   else if(st.r!=='Tout'){l=N.filter(n=>n[0]===st.r);h=st.r;sub=l.length+' dépêches · cliquez une balise pour le détail d\'un lieu'}
   else{$('panel').hidden=true;return}
-  $('panel').hidden=false;$('panel').innerHTML=`<button type="button" class="x" id="pclose" aria-label="Fermer">×</button><h2>${h}</h2><div class="sub">${sub}</div>`+(st.c?localPress(st.c,st.q||st.k):'')+l.map(n=>`<div class="pi"><span class="tag tg">${ic(n[1])}${LBL[n[1]]||n[1]} · ${n[2]}</span><h4>${n[3]}</h4><p>${n[4]}</p><p class="sub" style="margin:4px 0 0"><a href="${n[5]}">source</a> · <a href="${photo(n)}">photos ↗</a></p></div>`).join('');
+  $('panel').hidden=false;$('panel').innerHTML=`<button type="button" class="x" id="pclose" aria-label="Fermer">×</button><h2>${h}</h2><div class="sub">${sub}</div>`+(st.c?localPress(st.c,st.q||st.k):'')+l.map(n=>`<div class="pi">${oneFlag(n)}<span class="tag tg">${ic(n[1])}${LBL[n[1]]||n[1]} · ${n[2]}</span><h4>${n[3]}</h4><p>${n[4]}</p><p class="sub" style="margin:4px 0 0"><a href="${n[5]}">source</a> · <a href="${photo(n)}">photos ↗</a></p></div>`).join('');
 }
 $('panel').addEventListener('click',e=>{if(e.target.id==='pclose'){st.p=null;st.c=null;st.k=null;st.r='Tout';render()}});
 $('regions').onclick=e=>{const b=e.target.closest('button');if(!b)return;st.r=b.dataset.v;st.p=null;st.c=null;zoom(st.r);render()};
