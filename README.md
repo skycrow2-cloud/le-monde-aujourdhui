@@ -36,6 +36,21 @@ Page d'actualité mondiale sur une carte, dans le style d'[Our Météo](https://
 `region` : Europe, Ukraine–Russie, Moyen-Orient, Amériques, Asie, Afrique, Monde.
 `theme` : Conflits, Santé, Politique, Décès, People, Économie, Tech, Climat, Météo, Société, Culture.
 
+## Photos
+
+Chaque info peut porter une photo libre de droits (Wikimedia Commons), trouvée par `tools/photos.py` :
+
+```
+python3 -I tools/photos.py news.json photos db 20
+```
+
+- Requête : champ `pq` de l'info (personne, lieu ou objet à photographier), sinon `city` + pays.
+- Le script ajoute `photo` (clé), `photo_by` (auteur · licence) et `photo_url` (page Commons) à l'info,
+  écrit `photos/<clé>.webp` (GitHub Pages) et `db/<clé>.json` (document `photos/<clé>` de la base de la page Claude,
+  qui ne peut afficher que ses propres images).
+- `photos/index.json` garde les photos déjà trouvées : une même requête n'est cherchée qu'une fois.
+- Wikimedia limite le débit : le dernier argument est un budget en minutes ; les infos restantes sont complétées au passage suivant.
+
 ## Publication
 
 Activer GitHub Pages (branche `main`, dossier racine), puis ouvrir `https://skycrow2-cloud.github.io/le-monde-aujourdhui/`.

@@ -295,6 +295,13 @@ button,input{font:inherit;font-size:15px}
 .tag.tg svg.ic,.tt-pill svg.ic{color:var(--acc)}
 .tag.tg{background:transparent;border:1px solid var(--border);color:var(--ink)}
 .tag{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;font-size:12px;font-weight:700;padding:2px 9px;border-radius:6px;color:#0e1217}
+.it.hasph{display:flow-root}.it.hasph>*+*{margin-top:4px}.it.hasph .meta{clear:both}
+.it .ph{float:right;width:112px;aspect-ratio:1;object-fit:cover;border-radius:10px;margin:0 0 6px 12px;background:var(--border)}
+.it.lead .ph{width:min(46%,420px);aspect-ratio:16/9;margin:0 0 8px 16px}
+.panel .pi .ph{float:right;width:84px;aspect-ratio:1;object-fit:cover;border-radius:8px;margin:2px 0 4px 10px}
+.panel .pi{display:flow-root}
+.meta a.cr{color:var(--mut);text-decoration:none;font-size:12px}
+@media(max-width:600px){.it .ph{width:88px}.it.lead .ph{float:none;width:100%;margin:0 0 8px}}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:13px;color:var(--mut);margin-top:auto;padding-top:6px}
 .lead{grid-column:1/-1;position:relative;overflow:hidden;padding:14px 16px;border-color:var(--glass-border);background:radial-gradient(120% 120% at 90% 0%,var(--acc-soft),transparent 60%),var(--panel)}
 .lead h4{font:800 19px/1.2 var(--font);color:var(--acc)}.lead p{font-size:15px;max-width:90ch}
@@ -527,20 +534,25 @@ function render(){
   chips($('regions'),R,'r');chips($('themes'),T,'t');subs();
   const f=N.filter(match);
   $('count').hidden=!f.length;$('count').textContent=f.length+' dépêche'+(f.length>1?'s':'')+' sur '+N.length+(st.r!=='Tout'?' · '+st.r:'');
-  $('news').innerHTML=f.length?f.map(n=>`<article class="it${n[8]&&st.r==='Tout'&&!st.q&&st.t==='Tous thèmes'?' lead':''}">${flagsLoc(n)}<h4>${n[3]}</h4><p>${n[4]}</p><div class="meta">${pill(n[1])}<span>${n[2]}</span>${n[7]?`<span>${n[7]}</span>`:''}<a href="${n[5]}">source</a><a href="${photo(n)}" title="Chercher des photos de cet évènement">photos ↗</a></div></article>`).join(''):`<div class="nores"><h2>${st.k?'Sujet : '+escH(st.k):st.q?'Recherche : '+escH(st.q):'Aucun résultat'}</h2><p class="sub">Rien ${(st.q||st.k)?'sur ce sujet ':''}dans cet instantané${st.r!=='Tout'?' ('+st.r+')':''}.</p>${localPress(st.c||defCountry()||'Belgique',st.q||st.k)}${(st.q||st.k)?`<p class="sub">Presse internationale : ${ext(st.q||st.k)}</p>`:''}</div>`;
-  panel();paint();lpAside();
+  $('news').innerHTML=f.length?f.map(n=>`<article class="it${n[8]&&st.r==='Tout'&&!st.q&&st.t==='Tous thèmes'?' lead':''}${n.ph?' hasph':''}">${phImg(n)}${flagsLoc(n)}<h4>${n[3]}</h4><p>${n[4]}</p><div class="meta">${pill(n[1])}<span>${n[2]}</span>${n[7]?`<span>${n[7]}</span>`:''}<a href="${n[5]}">source</a><a href="${photo(n)}" title="Chercher des photos de cet évènement">photos ↗</a>${phCr(n)}</div></article>`).join(''):`<div class="nores"><h2>${st.k?'Sujet : '+escH(st.k):st.q?'Recherche : '+escH(st.q):'Aucun résultat'}</h2><p class="sub">Rien ${(st.q||st.k)?'sur ce sujet ':''}dans cet instantané${st.r!=='Tout'?' ('+st.r+')':''}.</p>${localPress(st.c||defCountry()||'Belgique',st.q||st.k)}${(st.q||st.k)?`<p class="sub">Presse internationale : ${ext(st.q||st.k)}</p>`:''}</div>`;
+  panel();paint();lpAside();loadPh();
 }
+const PH=new Map();
+function phImg(n){return n.ph?`<img class="ph" data-ph="${n.ph}" alt="" title="${n.pby?'Photo : '+n.pby:''}" hidden>`:''}
+function phCr(n){return n.ph&&n.purl?`<a class="cr" href="${n.purl}" title="Photo : ${n.pby} (Wikimedia Commons)">©</a>`:''}
+function phSrc(k){if(!PH.has(k))PH.set(k,DB?DB.doc('photos/'+k).get().then(x=>{const v=val(x);return v&&typeof v.d==='string'&&/^data:image\/(webp|jpeg|png);base64,/.test(v.d)?v.d:null}).catch(()=>null):Promise.resolve('photos/'+k+'.webp'));return PH.get(k)}
+function loadPh(){document.querySelectorAll('img.ph:not([src])').forEach(im=>{const k=im.dataset.ph;phSrc(k).then(u=>{if(!u){im.remove();return}im.onload=()=>{im.hidden=false};im.onerror=()=>im.remove();im.src=u})})}
 function panel(){
   let l,h,sub;
   if(st.k&&!st.p&&!st.c){l=N.filter(match);if(!l.length){$('panel').hidden=true;return}h='Sujet : '+escH(st.k);sub=l.length?l.length+' dépêche'+(l.length>1?'s':'')+(st.r!=='Tout'?' · '+st.r:''):'Rien sur ce sujet dans cet instantané.';
-    $('panel').hidden=false;$('panel').innerHTML=`<button type="button" class="x" id="pclose" aria-label="Fermer">×</button><h2>${h}</h2><div class="sub">${sub}</div>`+l.map(n=>`<div class="pi">${oneFlag(n)}<span class="tag tg">${ic(n[1])}${LBL[n[1]]||n[1]} · ${n[2]}</span><h4>${n[3]}</h4><p>${n[4]}</p><p class="sub" style="margin:4px 0 0"><a href="${n[5]}">source</a> · <a href="${photo(n)}">photos ↗</a></p></div>`).join('')+`<p class="sub" style="margin-top:12px">En direct : ${ext(st.k)}</p>`+localPress(st.c||defCountry()||'Belgique',st.k);return}
+    $('panel').hidden=false;$('panel').innerHTML=`<button type="button" class="x" id="pclose" aria-label="Fermer">×</button><h2>${h}</h2><div class="sub">${sub}</div>`+l.map(n=>`<div class="pi">${phImg(n)}${oneFlag(n)}<span class="tag tg">${ic(n[1])}${LBL[n[1]]||n[1]} · ${n[2]}</span><h4>${n[3]}</h4><p>${n[4]}</p><p class="sub" style="margin:4px 0 0"><a href="${n[5]}">source</a> · <a href="${photo(n)}">photos ↗</a></p></div>`).join('')+`<p class="sub" style="margin-top:12px">En direct : ${ext(st.k)}</p>`+localPress(st.c||defCountry()||'Belgique',st.k);return}
   if(st.p){l=atPin(st.p);h=l[0][7];sub=l.length+' dépêche'+(l.length>1?'s':'')+' · '+l[0][0]}
   else if(st.c){const loc=N.filter(n=>n[6]&&PC[n[6]]===st.c);h=st.c;
     if(loc.length){l=loc;sub=loc.length+' dépêche'+(loc.length>1?'s':'')+' localisée'+(loc.length>1?'s':'')+' · '+st.r}
     else{l=N.filter(n=>n[0]===st.r);sub='<span class="nopin">Aucune dépêche localisée dans ce pays. Voici celles de la région '+st.r+' :</span>'}}
   else if(st.r!=='Tout'){l=N.filter(n=>n[0]===st.r);h=st.r;sub=l.length+' dépêches · cliquez une balise pour le détail d\'un lieu'}
   else{$('panel').hidden=true;return}
-  $('panel').hidden=false;$('panel').innerHTML=`<button type="button" class="x" id="pclose" aria-label="Fermer">×</button><h2>${h}</h2><div class="sub">${sub}</div>`+(st.c?localPress(st.c,st.q||st.k):'')+l.map(n=>`<div class="pi">${oneFlag(n)}<span class="tag tg">${ic(n[1])}${LBL[n[1]]||n[1]} · ${n[2]}</span><h4>${n[3]}</h4><p>${n[4]}</p><p class="sub" style="margin:4px 0 0"><a href="${n[5]}">source</a> · <a href="${photo(n)}">photos ↗</a></p></div>`).join('');
+  $('panel').hidden=false;$('panel').innerHTML=`<button type="button" class="x" id="pclose" aria-label="Fermer">×</button><h2>${h}</h2><div class="sub">${sub}</div>`+(st.c?localPress(st.c,st.q||st.k):'')+l.map(n=>`<div class="pi">${phImg(n)}${oneFlag(n)}<span class="tag tg">${ic(n[1])}${LBL[n[1]]||n[1]} · ${n[2]}</span><h4>${n[3]}</h4><p>${n[4]}</p><p class="sub" style="margin:4px 0 0"><a href="${n[5]}">source</a> · <a href="${photo(n)}">photos ↗</a></p></div>`).join('');
 }
 $('panel').addEventListener('click',e=>{if(e.target.id==='pclose'){st.p=null;st.c=null;st.k=null;st.r='Tout';render()}});
 $('regions').onclick=e=>{const b=e.target.closest('button');if(!b)return;st.r=b.dataset.v;st.p=null;st.c=null;zoom(st.r);render()};
@@ -633,7 +645,7 @@ const okUrl=u=>typeof u==='string'&&/^https:\/\//.test(u)?u:'';
 function toTuple(it,i){const e=x=>escH(String(x||'').slice(0,400));const key=(typeof it.lat==='number'&&typeof it.lon==='number')?'g'+i:null;
   const reg=R.includes(it.region)&&it.region!=='Tout'?it.region:'Monde',th=T.includes(it.theme)&&it.theme!=='Tous thèmes'?it.theme:'Société';
   const n=[reg,th,e(it.date),e(it.title),e(it.summary),okUrl(it.source)||'#',key,e(it.city),!!it.lead];
-  n.fl=(Array.isArray(it.flags)?it.flags:[]).map(c=>String(c).toLowerCase()).filter(c=>/^[a-z]{2}$/.test(c)).slice(0,3);n.ll=key?[it.lat,it.lon]:null;n.flash=!!it.flash;n.local=!!it.local;n.id=hid(String(it.title||'')+'|'+String(it.city||''));return n}
+  n.fl=(Array.isArray(it.flags)?it.flags:[]).map(c=>String(c).toLowerCase()).filter(c=>/^[a-z]{2}$/.test(c)).slice(0,3);n.ll=key?[it.lat,it.lon]:null;n.flash=!!it.flash;n.local=!!it.local;n.ph=/^[a-f0-9]{12}$/.test(it.photo||'')?it.photo:null;n.pby=e(String(it.photo_by||'').slice(0,90));n.purl=okUrl(it.photo_url)||'';n.id=hid(String(it.title||'')+'|'+String(it.city||''));return n}
 function applyLive(){if(!LIVE||!W)return;const items=LIVE.items.slice(0,150).map(toTuple);if(!items.length)return;
   items.forEach(n=>{if(n.ll)W.places[n[6]]=proj(n.ll[0],n.ll[1])});N=items;
   if(LIVE.updated){const d=new Date(LIVE.updated);if(!isNaN(d))$('upd').textContent='Mis à jour le '+d.toLocaleDateString('fr-BE',{weekday:'long',day:'numeric',month:'long'})+' à '+d.toLocaleTimeString('fr-BE',{hour:'2-digit',minute:'2-digit'})}
