@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Trouve un logo (Wikimedia Commons) pour chaque sujet suivi.
 
-Usage : python3 -I tools/logos.py <prefs.json> <dossier logos/> <dossier db/> [budget en minutes, 10 par défaut]
+Usage : python3 -I tools/logos.py <prefs.json> <dossier logos/> <dossier db/> [budget en minutes] [domaines.json]
+
+- [domaines.json] : {"sujet": "site-officiel.be", ...} (facultatif). Pour un sujet
+  qui a un site, on prend d'abord l'icône du site (service d'icônes de Google, puis
+  DuckDuckGo) ; sinon, ou à défaut, un logo de Wikimedia Commons.
 
 - <prefs.json> : le document `prefs/main` de la base (champ `subjects`).
 - Écrit logos/<clé>.png et logos.json (GitHub Pages, à côté de logos/),
@@ -77,6 +81,24 @@ def search(subject):
     return None
 
 
+def site_icon(dom):
+    dom = re.sub(r'^https?://', '', str(dom)).split('/')[0].strip().lower()
+    if not re.fullmatch(r'[a-z0-9.-]+\.[a-z]{2,}', dom):
+        return None
+    for url in (f'https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://{dom}&size=128',
+                f'https://icons.duckduckgo.com/ip3/{dom}.ico'):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': UA})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                raw = r.read()
+            im = Image.open(io.BytesIO(raw))
+            if min(max(im.info.get('sizes') or [im.size])) >= 32:
+                return {'raw': raw, 'url': 'https://' + dom, 't': url.split('/')[2] + ' ' + dom}
+        except Exception:
+            continue  # 404 = pas d'icône pour ce site
+    return None
+
+
 def shrink(raw):
     im = Image.open(io.BytesIO(raw)).convert('RGBA')
     bg = Image.new('RGBA', im.size, (255, 255, 255, 255))
@@ -90,34 +112,39 @@ def shrink(raw):
     return out.getvalue()
 
 
-def main(prefs, ldir, ddir, budget='10'):
+def main(prefs, ldir, ddir, budget='10', domains=None):
     stop = time.time() + float(budget) * 60
     os.makedirs(ldir, exist_ok=True); os.makedirs(ddir, exist_ok=True)
     idx_path = os.path.join(ldir, 'index.json')
     idx = json.load(open(idx_path)) if os.path.exists(idx_path) else {}
     subs = [s for s in (json.load(open(prefs, encoding='utf-8')).get('subjects') or []) if isinstance(s, str) and s.strip()][:20]
     now = datetime.datetime.now(datetime.timezone.utc)
+    doms = {norm(k): v for k, v in (json.load(open(domains, encoding='utf-8')) if domains and os.path.exists(domains) else {}).items()}
     new = 0
     for s in subs:
         k = norm(s)
         e = idx.get(k)
+        if e and e.get('none') and doms.get(k) and e.get('dom') != doms[k]:
+            e = None  # nouveau site connu : on réessaie tout de suite
         if e and (not e.get('none') or now - datetime.datetime.fromisoformat(e['at']) < datetime.timedelta(days=RETRY_DAYS)):
             continue
         if time.time() > stop:
             break
-        time.sleep(5)
         try:
-            hit = search(s)
+            hit = site_icon(doms[k]) if doms.get(k) else None
+            if not hit:
+                time.sleep(5)
+                hit = search(s)
             if hit:
-                time.sleep(3)
-                png = shrink(get(hit['img']))
+                time.sleep(1)
+                png = shrink(hit.get('raw') or get(hit['img']))
                 key = hashlib.sha1(k.encode()).hexdigest()[:12]
                 open(os.path.join(ldir, key + '.png'), 'wb').write(png)
                 idx[k] = {'n': s, 'f': f'logos/{key}.png', 'url': hit['url']}
                 new += 1
                 print('logo', s, '<-', hit['t'])
             else:
-                idx[k] = {'n': s, 'none': True, 'at': now.isoformat()}
+                idx[k] = {'n': s, 'none': True, 'at': now.isoformat(), 'dom': doms.get(k)}
                 print('aucun logo', s)
         except Exception as ex:
             print('erreur', s, ex, file=sys.stderr)
@@ -135,4 +162,4 @@ def main(prefs, ldir, ddir, budget='10'):
 
 
 if __name__ == '__main__':
-    main(*sys.argv[1:5])
+    main(*sys.argv[1:6])

@@ -51,6 +51,16 @@ python3 -I tools/photos.py news.json photos db 20
 - `photos/index.json` garde les photos déjà trouvées : une même requête n'est cherchée qu'une fois.
 - Wikimedia limite le débit : le dernier argument est un budget en minutes ; les infos restantes sont complétées au passage suivant.
 
+## Logos des sujets suivis
+
+```
+python3 -I tools/logos.py prefs.json logos db 20 domaines.json
+```
+
+- Pour un sujet qui a un site officiel (domaines.json), icône du site via le service de Google puis DuckDuckGo ; sinon logo Wikimedia Commons.
+- Écrit `logos/<clé>.png`, `logos.json` (GitHub Pages) et `db/logos_index.json` (document `logos/index` de la base de la page Claude).
+- Une tâche programmée passe toutes les heures de 7 h à 23 h.
+
 ## Publication
 
 Activer GitHub Pages (branche `main`, dossier racine), puis ouvrir `https://skycrow2-cloud.github.io/le-monde-aujourdhui/`.
