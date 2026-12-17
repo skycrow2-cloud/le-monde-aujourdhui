@@ -481,9 +481,24 @@ function provOf(n){if(!PROV||!n.ll)return null;const x=n.ll[1]*100,y=n.ll[0]*100
     else if(!best&&x>=b[0]-30&&x<=b[2]+30&&y>=b[1]-30&&y<=b[3]+30){for(const p of g.pts){const dd=Math.hypot(p[0]-x,p[1]-y);if(dd<nd){nd=dd;near=P}}}}}
   return best||near}
 /* logos des sujets suivis (logos.json : sujet normalisé -> fichier) */
-let LOGOS={};fetch('logos.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(d=>{LOGOS=Object.assign(d||{},LOGOS);if(typeof render==='function')render()}).catch(()=>{});
+let LOGOS={};fetch('logos.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(d=>{LOGOS=Object.assign(d||{},LOGOS);if(typeof render==='function')render()}).catch(()=>{}).finally(()=>setTimeout(wdLogos,1500));
+/* logo trouvé tout de suite par le navigateur (Wikidata, propriété « logo ») pour un sujet qui n'en a pas encore ; gardé en mémoire 7 jours s'il n'y en a pas */
+let WDL={};try{WDL=JSON.parse(localStorage.getItem('monde-wdlogos')||'{}')||{}}catch(_){}
+const WD='https://www.wikidata.org/w/api.php?format=json&origin=*&';
+async function wdFind(k){const s=await (await fetch(WD+'action=wbsearchentities&type=item&limit=7&language=fr&uselang=fr&search='+encodeURIComponent(k))).json();
+  const ids=(s.search||[]).map(x=>x.id).filter(x=>/^Q\d+$/.test(x));if(!ids.length)return null;
+  const e=(await (await fetch(WD+'action=wbgetentities&props=claims|descriptions&languages=fr|en&ids='+ids.join('|'))).json()).entities||{};
+  const file=(id,p)=>{const c=((e[id]||{}).claims||{})[p];const v=c&&c[0]&&c[0].mainsnak&&c[0].mainsnak.datavalue&&c[0].mainsnak.datavalue.value;return typeof v==='string'?v:null};
+  const desc=id=>Object.values((e[id]||{}).descriptions||{}).map(d=>d.value).join(' ');
+  const has=ids.filter(id=>file(id,'P154'));const id=has.find(id=>/belg|li[eè]ge|wallon/i.test(desc(id)))||has[0];
+  return id?'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file(id,'P154'))+'?width=120':null}
+let wdBusy=false;async function wdLogos(){if(wdBusy)return;wdBusy=true;let ch=false;
+  for(const k of SUBS.slice()){const n=norm(k).trim();if(LOGOS[n])continue;const c=WDL[n];
+    if(c&&(c.f||Date.now()-c.at<7*864e5)){if(c.f){LOGOS[n]={f:c.f,n:k};ch=true}continue}
+    try{const f=await wdFind(k);WDL[n]=f?{f}:{at:Date.now()};if(f){LOGOS[n]={f,n:k};ch=true}}catch(_){} }
+  try{localStorage.setItem('monde-wdlogos',JSON.stringify(WDL))}catch(_){}wdBusy=false;if(ch&&typeof render==='function')render()}
 const logoOf=k=>LOGOS[norm(String(k)).trim()];
-const logoImg=k=>{const L=logoOf(k);return L?`<img class="lgo" src="${escH(L.f)}" alt="" title="${escH(L.n||k)}">`:''};
+const logoImg=k=>{const L=logoOf(k);return L?`<img class="lgo" src="${escH(L.f)}" onerror="this.remove()" alt="" title="${escH(L.n||k)}">`:''};
 const itemLogos=n=>SUBS.filter(k=>logoOf(k)&&hasK(n,k)).slice(0,2).map(logoImg).join('');
 let COM=null;fetch('flags/com.json').then(r=>r.json()).then(d=>{COM=d;if(typeof render==='function')render()}).catch(()=>{});
 const unesc=x=>String(x||'').replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&#39;|&apos;/g,"'").replace(/’/g,"'");
@@ -528,7 +543,7 @@ const hasK=(n,k)=>norm(n.slice(0,5).join(' ').replace(/<[^>]+>/g,'')+' '+(n[7]||
 const match=n=>(st.r==='Tout'||n[0]===st.r)&&(st.t==='Tous thèmes'||n[1]===st.t)&&(!st.q||hasK(n,st.q))&&(!st.k||hasK(n,st.k));
 const escH=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 function subs(){$('subj').hidden=!SUBS.length;const v=$('q').value.trim();$('follow').disabled=!v||SUBS.some(x=>norm(x)===norm(v));$('subs').innerHTML=SUBS.map((k,i)=>{const c=N.filter(n=>hasK(n,k)).length;return `<button type="button" class="sb" data-i="${i}" aria-pressed="${st.k===k}">${logoImg(k)}${escH(k)} <span class="mut">${c}</span><i data-x="${i}" aria-label="Retirer">×</i></button>`}).join('')}
-const saveSubs=()=>{try{localStorage.setItem('monde-subs',JSON.stringify(SUBS))}catch(_){};if(typeof pushPrefs==='function')pushPrefs()};
+const saveSubs=()=>{try{localStorage.setItem('monde-subs',JSON.stringify(SUBS))}catch(_){};if(typeof pushPrefs==='function')pushPrefs();setTimeout(wdLogos,300)};
 function lpAside(){const c=defCountry()||'Belgique';const b=$('lpbox');if(b&&CC[c]!==undefined||b)b.innerHTML=localPress(c,st.q||st.k||'').replace('<div class="lp">','<div class="lp lp0">').replace('<b>Presse locale','<b>')}
 function render(){
   chips($('regions'),R,'r');chips($('themes'),T,'t');subs();
