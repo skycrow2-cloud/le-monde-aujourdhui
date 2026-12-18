@@ -323,6 +323,18 @@ aside h3{font-size:18px;margin-bottom:6px;color:var(--acc)}
 .mk td:nth-child(2){text-align:right;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums;padding-left:10px}
 .mk,.mk tbody{display:block}.mk tr{display:grid;grid-template-columns:34px minmax(0,1fr) auto;padding:7px 0;border-bottom:1px solid var(--border)}
 .mk td:first-child{display:contents}.mk .mi{position:static;grid-area:1/1}.mk td:nth-child(2){grid-area:1/3;padding:0 0 0 10px;border:0}.mk td .mut{grid-area:2/1/3/4;margin-top:4px}
+.crh{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:2px 0 6px}.crh b{font:700 13px var(--font);color:var(--mut)}
+.crp{display:inline-flex;border:1px solid var(--border);border-radius:999px;overflow:hidden}.crp button{border:0;background:none;color:var(--mut);font:600 12px var(--font);padding:3px 10px;cursor:pointer;min-height:26px}.crp button[aria-pressed=true]{background:var(--acc-soft);color:var(--acc)}
+.crb{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:7px;margin-bottom:8px}
+.cr{border:1px solid var(--border);border-radius:10px;padding:6px 8px 4px;background:var(--field);transition:transform .15s,box-shadow .15s}
+@media (hover:hover){.cr:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(0,0,0,.18)}}
+.cr .l{display:flex;justify-content:space-between;gap:6px;font-size:12.5px;color:var(--mut);white-space:nowrap}.cr .l span{overflow:hidden;text-overflow:ellipsis}
+.cr .v{display:flex;align-items:baseline;justify-content:space-between;gap:6px;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cr .v i{font-style:normal;font-size:11.5px;font-weight:700}.cr .up{color:var(--acc2)}.cr .dn{color:var(--acc)}
+.cr svg{display:block;width:100%;height:46px;margin-top:3px;touch-action:pan-y;cursor:crosshair}
+.cr svg .ln{fill:none;stroke-width:1.8;vector-effect:non-scaling-stroke;stroke-linejoin:round}.cr svg .ar{stroke:none;opacity:.16}
+.cr svg .cx{stroke:var(--mut);stroke-width:1;vector-effect:non-scaling-stroke;opacity:0}.cr.on svg .cx{opacity:.7}
+.cr .d{font-size:11.5px;color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ag{list-style:none;margin:0;padding:0}.ag li{display:grid;grid-template-columns:82px 1fr;gap:10px;padding:7px 0;border-bottom:1px solid var(--border);font-size:15px}
 .ag b{white-space:nowrap;color:var(--acc2)}
 .ln{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font-size:15px}
@@ -332,6 +344,8 @@ aside h3{font-size:18px;margin-bottom:6px;color:var(--acc)}
   <aside>
     <section>
       <h3 class="mkh"><svg class="ic" viewBox="0 0 24 24"><use href="#m-bourse"/></svg>Marchés, repères</h3>
+      <div id="crw" hidden><div class="crh"><b>Courbes</b><span class="crp" role="group" aria-label="Période"><button type="button" data-p="22" aria-pressed="false">1 mois</button><button type="button" data-p="0" aria-pressed="true">3 mois</button></span></div>
+      <div class="crb" id="crb"></div><p class="mut" style="margin:0 0 6px">Clôtures quotidiennes, source <a href="https://fred.stlouisfed.org/" target="_blank" rel="noopener">FRED</a> (Réserve fédérale de Saint-Louis).</p></div>
       <table class="mk"><tbody>
         <tr><td><span class="mi"><svg class="ic"><use href="#m-oil"/></svg></span>Brent (1er déc.)<div class="mut">≈ −20 % sur novembre</div></td><td>≈ 91,8 $</td></tr>
         <tr><td><span class="mi"><svg class="ic"><use href="#m-btc"/></svg></span>Bitcoin (1er déc.)<div class="mut">Plus bas de deux ans le 3 déc.</div></td><td>≈ 60 500 $</td></tr>
@@ -669,16 +683,38 @@ function applyLive(){if(!LIVE||!W)return;const items=LIVE.items.slice(0,150).map
   if(Array.isArray(LIVE.markets))renderMarkets(LIVE.markets);
   buildPins();ticker();render()}
 function renderMarkets(m){const tb=document.querySelector('.mk tbody');if(!tb)return;const mk=l=>{l=norm(l||'');return /brent|wti|petrol|oil/.test(l)?'oil':/bitcoin|btc|ether|crypto/.test(l)?'btc':/\/|eur|usd|jpy|chf|gbp|change/.test(l)?'fx':/vix|volat/.test(l)?'vix':/fed|bce|ecb|banque|taux/.test(l)?'bank':'growth'};tb.innerHTML=m.slice(0,10).map(x=>`<tr><td><span class="mi"><svg class="ic"><use href="#m-${mk(x.label)}"/></svg></span>${escH(x.label||'')}${x.note?`<div class="mut">${escH(x.note)}</div>`:''}</td><td>${escH(x.value||'')}</td></tr>`).join('')}
+/* courbes de la bourse (FRED) : db markets/charts, sinon charts.json */
+let CH=null,CHP=0;
+function fmtN(v,d){return v.toLocaleString('fr-BE',{minimumFractionDigits:d,maximumFractionDigits:d})}
+function fmtD(t){const d=new Date(t+'T12:00:00Z');return isNaN(d)?'':d.toLocaleDateString('fr-BE',{day:'numeric',month:'short'})}
+function renderCharts(){const box=document.getElementById('crb');if(!box||!CH)return;
+  const ser=CH.series.map(x=>{const pts=(Array.isArray(x.points)?x.points:[]).filter(p=>Array.isArray(p)&&/^\d{4}-\d\d-\d\d$/.test(p[0])&&isFinite(p[1]));return{l:escH(String(x.label||'').slice(0,30)),u:String(x.unit||'').slice(0,4),d:Math.min(4,Math.max(0,x.dec|0)),p:CHP?pts.slice(-CHP):pts}}).filter(x=>x.p.length>2).slice(0,12);
+  if(!ser.length)return;document.getElementById('crw').hidden=false;
+  box.innerHTML=ser.map((x,i)=>{const v=x.p.map(p=>+p[1]),mn=Math.min(...v),mx=Math.max(...v),r=mx-mn||1,n=v.length-1;
+    const pt=v.map((y,j)=>[(j/n*100).toFixed(2),(4+(1-(y-mn)/r)*36).toFixed(2)]);
+    const ln='M'+pt.map(q=>q.join(' ')).join('L'),ch=(v[n]/v[0]-1)*100,cl=ch>=0?'up':'dn',col=ch>=0?'var(--acc2)':'var(--acc)';
+    const u=x.u?(x.u==='$'?' $':' '+escH(x.u)):'';
+    return `<div class="cr" data-i="${i}"><div class="l"><span>${x.l}</span></div><div class="v"><span class="nv">${fmtN(v[n],x.d)}${u}</span><i class="${cl}">${ch>=0?'▲':'▼'} ${fmtN(Math.abs(ch),1)} %</i></div>
+<svg viewBox="0 0 100 44" preserveAspectRatio="none" aria-label="${x.l}, ${fmtD(x.p[0][0])} au ${fmtD(x.p[n][0])}"><path class="ar" fill="${col}" d="${ln}L100 44L0 44Z"/><path class="ln" stroke="${col}" d="${ln}"/><line class="cx" x1="0" x2="0" y1="0" y2="44"/></svg>
+<div class="d">au ${fmtD(x.p[n][0])}</div></div>`}).join('');
+  box.querySelectorAll('.cr').forEach(c=>{const x=ser[c.dataset.i],n=x.p.length-1,sv=c.querySelector('svg'),cx=c.querySelector('.cx'),nv=c.querySelector('.nv'),dd=c.querySelector('.d'),nv0=nv.innerHTML,dd0=dd.textContent,u=x.u?(x.u==='$'?' $':' '+x.u):'';
+    const mv=e=>{const b=sv.getBoundingClientRect(),j=Math.round(Math.max(0,Math.min(1,(e.clientX-b.left)/b.width))*n),X=(j/n*100).toFixed(2);cx.setAttribute('x1',X);cx.setAttribute('x2',X);c.classList.add('on');nv.textContent=fmtN(+x.p[j][1],x.d)+u;dd.textContent=fmtD(x.p[j][0])};
+    const out=()=>{c.classList.remove('on');nv.innerHTML=nv0;dd.textContent=dd0};
+    sv.addEventListener('pointermove',mv);sv.addEventListener('pointerdown',mv);sv.addEventListener('pointerleave',out);sv.addEventListener('pointercancel',out)})}
+function setCharts(d){if(d&&Array.isArray(d.series)&&d.series.length&&(!CH||d.updated!==CH.updated)){CH=d;renderCharts()}}
+async function loadCharts(){try{if(DB){const d=val(await DB.doc('markets/charts').get());if(d&&Array.isArray(d.series)){setCharts(d);return}}
+  const r=await fetch('charts.json',{cache:'no-store'});if(r.ok)setCharts(await r.json())}catch(e){}}
+document.querySelectorAll('.crp button').forEach(b=>b.addEventListener('click',()=>{CHP=+b.dataset.p;document.querySelectorAll('.crp button').forEach(o=>o.setAttribute('aria-pressed',o===b));renderCharts()}));
 let DB=null;
 const fileNews=async()=>{try{const r=await fetch('news.json',{cache:'no-store'});if(!r.ok)return;const d=await r.json();if(d&&Array.isArray(d.items)&&d.items.length){LIVE=d;applyLive()}}catch(e){}};
 const val=x=>!x?null:typeof x.data==='function'?x.data():(x.data&&typeof x.data==='object'?x.data:x);
 /* à chaque retour sur la page (onglet, appli rouverte), relire les dernières infos */
 let LAST_LOAD=Date.now();
-async function reloadNews(){LAST_LOAD=Date.now();try{if(DB){const d=val(await DB.doc('news/current').get());if(d&&Array.isArray(d.items)&&d.items.length){if(!LIVE||d.updated!==LIVE.updated){LIVE=d;applyLive()}return}}
+async function reloadNews(){LAST_LOAD=Date.now();loadCharts();try{if(DB){const d=val(await DB.doc('news/current').get());if(d&&Array.isArray(d.items)&&d.items.length){if(!LIVE||d.updated!==LIVE.updated){LIVE=d;applyLive()}return}}
   const r=await fetch('news.json',{cache:'no-store'});if(!r.ok)return;const d=await r.json();if(d&&Array.isArray(d.items)&&d.items.length&&(!LIVE||d.updated!==LIVE.updated)){LIVE=d;applyLive()}}catch(e){}}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-LAST_LOAD>120000)reloadNews()});
 window.addEventListener('pageshow',e=>{if(e.persisted)reloadNews()});
-(async()=>{try{if(!window.claude||!claude.use){fileNews();return}DB=await claude.use('db');if(!DB){fileNews();return}
+(async()=>{try{if(!window.claude||!claude.use){fileNews();loadCharts();return}DB=await claude.use('db');loadCharts();if(!DB){fileNews();return}
   const t=setTimeout(()=>{},10000);
   const snap=await DB.doc('news/current').get();clearTimeout(t);const d=val(snap);
   if(d&&Array.isArray(d.items)&&d.items.length){LIVE=d;applyLive()}else fileNews();
