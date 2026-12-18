@@ -419,7 +419,8 @@
 },
 "37e53ef9497c": {
 "q": "US Capitol",
-"none": true
+"by": "Noclip · Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg"
 },
 "62d30c0787ca": {
 "q": "Zaporizhzhia city",
@@ -431,7 +432,8 @@
 },
 "5aae577e5875": {
 "q": "\"Golfe Persique\" Iran, Islamic Republic of",
-"none": true
+"by": "Ali Rostami · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Snapshot-2022-04-10_Persian_gulf.jpg"
 },
 "a371096c368d": {
 "q": "\"Madrid\" Spain",
@@ -439,11 +441,13 @@
 },
 "08ee3e397ba1": {
 "q": "Perm Russia",
-"none": true
+"by": "Artyom Svetlov · CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:RZD_ES2G-096_2023-08_Perm_I_1693224439.jpg"
 },
 "5d8a6cfdffaa": {
 "q": "Élysée Palace",
-"none": true
+"by": "Siren-Com · CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Elys%C3%A9e-Palace_Paris_2012.jpg"
 },
 "b88578f29e1e": {
 "q": "Sebastian Stan",
@@ -464,7 +468,8 @@
 },
 "7bd6e26b329d": {
 "q": "Pope Leo XIV",
-"none": true
+"by": "Sergio López Prieto · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_blessing_the_crowd_at_Montserrat,_10_June_2026.jpg"
 },
 "a62488b9f50a": {
 "q": "Gadi Eisenkot",
@@ -472,11 +477,24 @@
 },
 "65fdb8b265d5": {
 "q": "Javier Milei",
-"none": true
+"by": "Elekes Andor · CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Javier_Milei_in_2026.jpg"
 },
 "b553cc6a9851": {
 "q": "Casa de Nariño Bogotá",
-"by": "EEIM · CC BY-SA 3.0",
-"url": "https://commons.wikimedia.org/wiki/File:Casa_de_Nari%C3%B1o_Bogot%C3%A1_abril_2017.jpg"
+"none": true
+},
+"45b63c598e8c": {
+"q": "Googleplex",
+"by": "Dietmar Rabich · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Abstellplatz_f%C3%BCr_Google-Fahrr%C3%A4der_--_2022_--_2899.jpg"
+},
+"cc9941f47660": {
+"q": "Jensen Huang",
+"none": true
+},
+"0efa15bc2e0e": {
+"q": "Raoni Metuktire",
+"none": true
 }
 }
