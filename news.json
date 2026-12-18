@@ -2,71 +2,141 @@
  "items": [
   {
    "region": "Europe",
-   "theme": "Société",
+   "theme": "Économie",
    "date": "18 déc.",
-   "title": "Liège : des milliers de fausses œuvres d'art saisies",
-   "summary": "Le parquet de Liège annonce la saisie de 5 500 à 6 500 œuvres dans une enquête sur un réseau international de contrefaçon actif aussi en France, en Italie et en Turquie. Le principal suspect s'est suicidé, l'enquête continue.",
-   "source": "https://www.rtbf.be/article/contrefacons-des-milliers-d-uvres-d-art-saisies-en-belgique-dans-une-enquete-impactant-aussi-la-france-l-italie-et-la-turquie-11832204",
-   "lat": 50.6326,
-   "lon": 5.5797,
+   "title": "Liège : le Country Hall vendu 4 millions d'euros",
+   "summary": "Estimé à 29 millions, le site du Sart Tilman est cédé par la Fédération Wallonie-Bruxelles à la société liégeoise Kallima, qui veut y garder sport et événements. Le Parlement doit encore approuver la vente.",
+   "source": "https://www.lavenir.net/regions/liege/liege/2026/12/18/liege-estime-a-29-millions-deuros-le-country-hall-du-sart-tilman-vendu-pour-seulement-4-millions-deuros-a-une-societe-liegeoise-XGP2MPBO45DIHGS3CNQGXAJJZE/",
+   "lat": 50.583,
+   "lon": 5.565,
    "city": "Liège",
    "flags": [
     "be"
    ],
    "lead": false,
-   "flash": true,
+   "flash": false,
    "local": true
   },
   {
    "region": "Europe",
    "theme": "Société",
    "date": "18 déc.",
-   "title": "Bruxelles gèlera l'indexation des loyers des passoires énergétiques",
-   "summary": "Dès 2028, les logements classés PEB F ou G ne pourront plus voir leur loyer indexé ; ils devront être rénovés d'ici 2033. Le texte est approuvé en première lecture.",
-   "source": "https://www.rtbf.be/article/bruxelles-gelera-a-partir-de-2028-l-indexation-de-loyers-des-passoires-energetiques-11832234",
-   "lat": 50.8467,
-   "lon": 4.3525,
+   "title": "Lampedusa : au moins 14 migrants morts dans un naufrage",
+   "summary": "Leur canot parti de Libye a heurté des rochers dans la nuit ; six enfants figurent parmi les victimes. 32 personnes ont été secourues et les recherches continuent.",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/18/asile-et-migration-au-moins-14-migrants-decedes-dans-un-naufrage-a-lampedusa-MRGM2N66LBHJJCXE5UU6DI4W2E/",
+   "lat": 35.508,
+   "lon": 12.598,
+   "city": "Lampedusa",
+   "flags": [
+    "it",
+    "ly"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false
+  },
+  {
+   "region": "Asie",
+   "theme": "Politique",
+   "date": "18 déc.",
+   "title": "Le Japon muscle sa stratégie de défense",
+   "summary": "Tokyo prévoit 66 300 milliards de yens (environ 382 milliards d'euros) pour sa défense sur cinq ans, contre 43 000 milliards dans le plan actuel, face à la Chine, la Corée du Nord et la Russie.",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/18/face-a-un-fort-sentiment-de-crise-le-japon-revoit-sa-strategie-de-defense-IU46RNZIERCGHCNQINRJFZDJCY/",
+   "lat": 35.6895,
+   "lon": 139.6917,
+   "city": "Tokyo",
+   "flags": [
+    "jp"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false
+  },
+  {
+   "region": "Europe",
+   "theme": "Tech",
+   "date": "17 déc.",
+   "title": "L'UE inflige 1,91 milliard d'euros d'amende à TikTok",
+   "summary": "La Commission reproche au réseau son design addictif (défilement infini, lecture automatique), nuisible surtout aux mineurs. TikTok doit adapter son application.",
+   "source": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+   "lat": 50.8466,
+   "lon": 4.3528,
    "city": "Bruxelles",
    "flags": [
-    "be"
+    "eu",
+    "cn"
    ],
    "lead": false,
-   "flash": false,
-   "local": true
+   "flash": true,
+   "local": false
   },
   {
-   "region": "Europe",
-   "theme": "Société",
+   "city": "Liège",
    "date": "18 déc.",
-   "title": "LeTec : un abonnement à 180 € par an pour les 12-25 ans",
-   "summary": "Le conseil d'administration de l'OTW a validé ce tarif jeune, valable sur tout le réseau TEC, Bus Express compris.",
-   "source": "https://www.rtbf.be/article/letec-les-12-25-ans-pourront-voyager-sur-tout-le-reseau-pour-180-euros-par-an-11832198",
-   "lat": 50.4108,
-   "lon": 4.4446,
+   "flags": [
+    "be"
+   ],
+   "flash": true,
+   "lat": 50.6326,
+   "lead": false,
+   "local": true,
+   "lon": 5.5797,
+   "region": "Europe",
+   "source": "https://www.rtbf.be/article/contrefacons-des-milliers-d-uvres-d-art-saisies-en-belgique-dans-une-enquete-impactant-aussi-la-france-l-italie-et-la-turquie-11832204",
+   "summary": "Le parquet de Liège annonce la saisie de 5 500 à 6 500 œuvres dans une enquête sur un réseau international de contrefaçon actif aussi en France, en Italie et en Turquie. Le principal suspect s'est suicidé, l'enquête continue.",
+   "theme": "Société",
+   "title": "Liège : des milliers de fausses œuvres d'art saisies"
+  },
+  {
+   "city": "Bruxelles",
+   "date": "18 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": false,
+   "lat": 50.8467,
+   "lead": false,
+   "local": true,
+   "lon": 4.3525,
+   "region": "Europe",
+   "source": "https://www.rtbf.be/article/bruxelles-gelera-a-partir-de-2028-l-indexation-de-loyers-des-passoires-energetiques-11832234",
+   "summary": "Dès 2028, les logements classés PEB F ou G ne pourront plus voir leur loyer indexé ; ils devront être rénovés d'ici 2033. Le texte est approuvé en première lecture.",
+   "theme": "Société",
+   "title": "Bruxelles gèlera l'indexation des loyers des passoires énergétiques"
+  },
+  {
    "city": "Charleroi",
+   "date": "18 déc.",
    "flags": [
     "be"
    ],
-   "lead": false,
    "flash": false,
-   "local": true
+   "lat": 50.4108,
+   "lead": false,
+   "local": true,
+   "lon": 4.4446,
+   "region": "Europe",
+   "source": "https://www.rtbf.be/article/letec-les-12-25-ans-pourront-voyager-sur-tout-le-reseau-pour-180-euros-par-an-11832198",
+   "summary": "Le conseil d'administration de l'OTW a validé ce tarif jeune, valable sur tout le réseau TEC, Bus Express compris.",
+   "theme": "Société",
+   "title": "LeTec : un abonnement à 180 € par an pour les 12-25 ans"
   },
   {
-   "region": "Europe",
-   "theme": "Société",
-   "date": "18 déc.",
-   "title": "Mons : deux détenus s'évadent en sciant leurs barreaux",
-   "summary": "Leur absence a été constatée à l'appel du matin ; ils se sont servis de draps pour sortir. Les syndicats dénoncent la vétusté et la surpopulation de la prison.",
-   "source": "https://www.rtbf.be/article/mons-deux-detenus-se-sont-evades-de-la-prison-ce-vendredi-11832142",
-   "lat": 50.4542,
-   "lon": 3.9567,
    "city": "Mons",
+   "date": "18 déc.",
    "flags": [
     "be"
    ],
-   "lead": false,
    "flash": false,
-   "local": true
+   "lat": 50.4542,
+   "lead": false,
+   "local": true,
+   "lon": 3.9567,
+   "region": "Europe",
+   "source": "https://www.rtbf.be/article/mons-deux-detenus-se-sont-evades-de-la-prison-ce-vendredi-11832142",
+   "summary": "Leur absence a été constatée à l'appel du matin ; ils se sont servis de draps pour sortir. Les syndicats dénoncent la vétusté et la surpopulation de la prison.",
+   "theme": "Société",
+   "title": "Mons : deux détenus s'évadent en sciant leurs barreaux"
   },
   {
    "city": "Bunia",
@@ -169,10 +239,10 @@
    "lon": 36.506,
    "pq": "Crimean Bridge",
    "region": "Ukraine–Russie",
-   "source": "https://www.kyivpost.com/post/93304",
-   "summary": "Des canaux de surveillance évoquent cinq ou six impacts de missiles Neptune dans la nuit, et des explosions près de Feodossia. Ni Kiev ni Moscou n'ont confirmé.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/18/nouvelle-attaque-de-lukraine-contre-le-pont-de-crimee-XUL7W33CTBACLGFSBXGQVV35MY/",
+   "summary": "Le chef de la Crimée nommé par Moscou a confirmé l'attaque, sans préciser l'arme utilisée. Le trafic ferroviaire a repris dans l'après-midi ; la route reste fermée depuis novembre.",
    "theme": "Conflits",
-   "title": "Le pont de Crimée de nouveau visé, selon des canaux locaux"
+   "title": "Pont de Crimée : nouvelle attaque confirmée par Moscou"
   },
   {
    "city": "Namur",
@@ -547,7 +617,7 @@
     "ve",
     "nl"
    ],
-   "flash": true,
+   "flash": false,
    "lat": 52.1056,
    "lead": false,
    "local": false,
@@ -688,31 +758,13 @@
    "title": "IA : Newsweek attaque OpenAI pour violation du droit d'auteur"
   },
   {
-   "city": "Medicine Bow–Routt",
-   "date": "17 déc.",
-   "flags": [
-    "us"
-   ],
-   "flash": false,
-   "lat": 41.35,
-   "lead": false,
-   "local": false,
-   "lon": -106.3,
-   "pq": "Medicine Bow National Forest",
-   "region": "Amériques",
-   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/17/trump-perd-la-face-sur-le-passe-des-parcs-nationaux-americains-RRBEMNZXKBG4XF6N4OTT4C5E2Y/",
-   "summary": "L'édition 2027 montre une tour de guet du Colorado et du Wyoming, photo lauréate d'un concours. Une association avait saisi la justice contre la version à l'effigie du président.",
-   "theme": "People",
-   "title": "Parcs nationaux américains : le portrait de Trump disparaît du pass"
-  },
-  {
    "city": "Bucarest",
    "date": "17 déc.",
    "flags": [
     "ro",
     "ru"
    ],
-   "flash": true,
+   "flash": false,
    "lat": 44.4268,
    "lead": false,
    "local": false,
@@ -992,24 +1044,6 @@
    "title": "Yémen : les combats font rage autour de Taëz assiégée"
   },
   {
-   "city": "Pyeongtaek",
-   "date": "17 déc.",
-   "flags": [
-    "kr"
-   ],
-   "flash": false,
-   "lat": 36.9921,
-   "lead": false,
-   "local": false,
-   "lon": 127.1129,
-   "pq": "Pyeongtaek",
-   "region": "Asie",
-   "source": "https://www.ajupress.com/view/20261218081132879",
-   "summary": "L'effondrement s'est produit dans un entrepôt de matières dangereuses à Pyeongtaek. Fuites chimiques et risque d'explosion compliquent les secours.",
-   "theme": "Société",
-   "title": "Corée du Sud : deux ouvriers piégés sous des rayonnages de 20 mètres"
-  },
-  {
    "city": "Lote Parshuram",
    "date": "17 déc.",
    "flags": [
@@ -1277,5 +1311,5 @@
    "value": "1,50 %"
   }
  ],
- "updated": "2026-12-18T12:58:00+01:00"
+ "updated": "2026-12-18T15:55:00+01:00"
 }
