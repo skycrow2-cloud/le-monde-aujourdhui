@@ -277,10 +277,9 @@ button,input{font:inherit;font-size:15px}
 .main{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:32px;padding-block:28px}
 .cnt{display:flex;align-items:center;justify-content:space-between;gap:10px;height:30px;margin:0 0 10px}.cnt #count{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .main>aside{margin-top:40px}@media(max-width:980px){.main>aside{margin-top:0}}
-.rnav{display:flex;gap:8px;flex:none}.rnavb{justify-content:space-between;margin-top:14px}.rnavb:empty{display:none}
+.rnav{display:flex;gap:8px;flex:none}.rnavb{justify-content:center;margin-top:14px}.rnavb:empty{display:none}
 .rnav button{border:1px solid var(--border);background:var(--panel);color:var(--ink);font:600 13px var(--font);border-radius:999px;padding:4px 12px;min-height:30px;cursor:pointer;white-space:nowrap}.rnav button:hover{border-color:var(--acc);color:var(--acc)}.rnav button b{color:var(--acc)}
 .rnavb button{padding:7px 16px;min-height:38px}
-@media(max-width:640px){.rnav1-prev{display:none}}
 @media(max-width:980px){.main{grid-template-columns:1fr}}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
 .it{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:4px;transition:transform .15s,box-shadow .15s}
@@ -557,13 +556,13 @@ const ext=k=>{const q=encodeURIComponent(k);return [['Google Actualités',`https
 const ic=t=>`<svg class="ic"><use href="#i-${t}"/></svg>`;
 const PRI=['Conflits','Santé','Décès','Météo','Politique','People','Climat','Économie','Tech','Société','Culture'];
 const col=r=>getComputedStyle(document.documentElement).getPropertyValue('--'+r).trim()||'#7a8590';
-let st={r:'Tout',t:'Tous thèmes',q:'',p:null,c:null,k:null};let SUBS=[];try{SUBS=JSON.parse(localStorage.getItem('monde-subs')||'[]').filter(x=>typeof x==='string').slice(0,20)}catch(_){}let PC={};
+let st={more:false,r:'Tout',t:'Tous thèmes',q:'',p:null,c:null,k:null};let SUBS=[];try{SUBS=JSON.parse(localStorage.getItem('monde-subs')||'[]').filter(x=>typeof x==='string').slice(0,20)}catch(_){}let PC={};
 try{localStorage.removeItem('monde-f')}catch(e){}
 const $=id=>document.getElementById(id);
 const chips=(el,arr,k)=>{el.innerHTML=arr.map(x=>`<button type="button" aria-pressed="${st[k]===x}" data-v="${x}">${k==='r'&&x!=='Tout'?`<span class="dotc" style="background:${col(x)}"></span>`:''}${k==='t'&&x!=='Tous thèmes'?`${bd(x)} `:''}${k==='t'?(LBL[x]||x):x}</button>`).join('')};
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const hasK=(n,k)=>norm(n.slice(0,5).join(' ').replace(/<[^>]+>/g,'')+' '+(n[7]||'')).includes(norm(k));
-const match=n=>(st.r==='Tout'||n[0]===st.r)&&(st.t==='Tous thèmes'||n[1]===st.t)&&(!st.q||hasK(n,st.q))&&(!st.k||hasK(n,st.k));
+const match=n=>(st.r==='Tout'||(st.more===st.r?n[0]!==st.r:n[0]===st.r))&&(st.t==='Tous thèmes'||n[1]===st.t)&&(!st.q||hasK(n,st.q))&&(!st.k||hasK(n,st.k));
 const escH=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 function subs(){$('subj').hidden=!SUBS.length;const v=$('q').value.trim();$('follow').disabled=!v||SUBS.some(x=>norm(x)===norm(v));$('subs').innerHTML=SUBS.map((k,i)=>{const c=N.filter(n=>hasK(n,k)).length;return `<button type="button" class="sb" data-i="${i}" aria-pressed="${st.k===k}">${logoImg(k)}${escH(k)} <span class="mut">${c}</span><i data-x="${i}" aria-label="Retirer">×</i></button>`}).join('')}
 const saveSubs=()=>{try{localStorage.setItem('monde-subs',JSON.stringify(SUBS))}catch(_){};if(typeof pushPrefs==='function')pushPrefs();setTimeout(wdLogos,300)};
@@ -571,19 +570,17 @@ function lpAside(){const c=defCountry()||'Belgique';const b=$('lpbox');if(b&&CC[
 function render(){
   chips($('regions'),R,'r');chips($('themes'),T,'t');subs();
   const f=N.filter(match);
-  $('count').style.visibility=f.length?'':'hidden';rnav();$('count').textContent=f.length+' dépêche'+(f.length>1?'s':'')+' sur '+N.length+(st.r!=='Tout'?' · '+st.r:'');
+  $('count').style.visibility=f.length?'':'hidden';rnav();$('count').textContent=f.length+' dépêche'+(f.length>1?'s':'')+' sur '+N.length+(st.r!=='Tout'?(st.more===st.r?' · hors '+st.r:' · '+st.r):'');
   $('news').innerHTML=f.length?f.map(n=>`<article class="it${n[8]&&st.r==='Tout'&&!st.q&&st.t==='Tous thèmes'?' lead':''}${n.ph?' hasph':''}">${phImg(n)}${flagsLoc(n)}<h4>${n[3]}</h4><p>${n[4]}</p><div class="meta">${pill(n[1])}<span>${n[2]}</span>${n[7]?`<span>${n[7]}</span>`:''}<a href="${n[5]}">source</a><a href="${photo(n)}" title="Chercher des photos de cet évènement">photos ↗</a>${phCr(n)}</div></article>`).join(''):`<div class="nores"><h2>${st.k?'Sujet : '+escH(st.k):st.q?'Recherche : '+escH(st.q):'Aucun résultat'}</h2><p class="sub">Rien ${(st.q||st.k)?'sur ce sujet ':''}dans cet instantané${st.r!=='Tout'?' ('+st.r+')':''}.</p>${localPress(st.c||defCountry()||'Belgique',st.q||st.k)}${(st.q||st.k)?`<p class="sub">Presse internationale : ${ext(st.q||st.k)}</p>`:''}</div>`;
   panel();paint();lpAside();loadPh();
 }
-/* région précédente / suivante quand une région est choisie */
-function rnav(){const a=$('rnav1'),b=$('rnav2');if(!a)return;if(st.r==='Tout'||st.p){a.innerHTML=b.innerHTML='';return}
-  const m=r=>N.filter(n=>n[0]===r&&(st.t==='Tous thèmes'||n[1]===st.t)&&(!st.q||hasK(n,st.q))&&(!st.k||hasK(n,st.k))).length;
-  const rs=R.slice(1).filter(r=>r===st.r||m(r));const i=rs.indexOf(st.r);if(rs.length<2||i<0){a.innerHTML=b.innerHTML='';return}
-  const pv=rs[(i-1+rs.length)%rs.length],nx=rs[(i+1)%rs.length];
-  const btn=(r,d)=>`<button type="button" class="${d<0?'rnav1-prev':''}" data-go="${escH(r)}">${d<0?'‹ ':''}${d>0?'Suivant : ':''}${escH(r)} <b>${m(r)}</b>${d>0?' ›':''}</button>`;
-  a.innerHTML=btn(pv,-1)+btn(nx,1);b.innerHTML=btn(pv,-1).replace('class="rnav1-prev"','')+btn(nx,1)}
-document.addEventListener('click',e=>{const b=e.target.closest('.rnav button[data-go]');if(!b)return;st.r=b.dataset.go;st.c=null;try{zoom(st.r)}catch(_){}render();
-  if(b.closest('#rnav2'))document.querySelector('.cnt').scrollIntoView({behavior:'smooth',block:'start'})});
+/* « Suivant » : quand une région est choisie, affiche les dépêches des autres régions */
+function rnav(f){const a=$('rnav1'),b=$('rnav2');if(!a)return;if(st.r==='Tout'||st.p){a.innerHTML=b.innerHTML='';return}
+  const rest=N.filter(n=>n[0]!==st.r&&(st.t==='Tous thèmes'||n[1]===st.t)&&(!st.q||hasK(n,st.q))&&(!st.k||hasK(n,st.k))).length;
+  const h=st.more===st.r?`<button type="button" data-go="back">‹ Retour : ${escH(st.r)}</button>`:rest?`<button type="button" data-go="more">Suivant : ${rest} autre${rest>1?'s':''} ›</button>`:'';
+  a.innerHTML=b.innerHTML=h}
+document.addEventListener('click',e=>{const b=e.target.closest('.rnav button[data-go]');if(!b)return;st.more=b.dataset.go==='more'?st.r:false;render();
+  document.querySelector('.cnt').scrollIntoView({behavior:'smooth',block:'start'})});
 const PH=new Map();
 function phImg(n){return n.ph?`<img class="ph" data-ph="${n.ph}" alt="" title="${n.pby?'Photo : '+n.pby:''}" hidden>`:''}
 function phCr(n){return n.ph&&n.purl?`<a class="cr" href="${n.purl}" title="Photo : ${n.pby} (Wikimedia Commons)">©</a>`:''}
