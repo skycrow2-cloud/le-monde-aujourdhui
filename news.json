@@ -4,12 +4,12 @@
    "region": "Europe",
    "theme": "Société",
    "date": "18 déc.",
-   "title": "Mons : deux détenus s'évadent en sciant leurs barreaux",
-   "summary": "Un Albanais et un Français condamnés pour stupéfiants se sont échappés de la prison de Mons avec des draps noués. Les syndicats dénoncent la vétusté et le manque de personnel.",
-   "source": "https://www.dhnet.be/actu/2026/12/18/nouvelle-evasion-dans-une-prison-belge-deux-detenus-sont-parvenus-a-sechapper-HV5AVJKYSNFMVCESWIGXOLT2PA/",
-   "lat": 50.4542,
-   "lon": 3.9567,
-   "city": "Mons",
+   "title": "Herstal : tentative d'assassinat à l'IPES, trois suspects arrêtés",
+   "summary": "Un jeune de 19 ans a pointé une arme sur des élèves, qui s'est enrayée sans faire de blessé ; il s'est rendu à la police et deux mineurs ont aussi été interpellés.",
+   "source": "https://www.sudinfo.be/id1242643/article/2026-12-18/il-sort-une-arme-au-sein-de-lipes-de-herstal-cest-une-tentative-dassassinat",
+   "lat": 50.6626,
+   "lon": 5.6337,
+   "city": "Herstal",
    "flags": [
     "be"
    ],
@@ -18,72 +18,89 @@
    "local": true
   },
   {
-   "region": "Europe",
-   "theme": "Société",
+   "city": "Mons",
    "date": "18 déc.",
-   "title": "Assises de Liège : 15 ans pour le meurtre d'une grand-mère",
-   "summary": "Laurence Leclercq a été condamnée pour avoir tué Marie Fomin, 71 ans, de plus de trente coups de couteau en 2023. Le parquet réclamait vingt ans.",
-   "source": "https://www.rtbf.be/article/assises-de-liege-laurence-leclercq-condamnee-a-15-ans-d-emprisonnement-11832386",
+   "flags": [
+    "be"
+   ],
+   "flash": true,
+   "lat": 50.4542,
+   "lead": false,
+   "local": true,
+   "lon": 3.9567,
+   "region": "Europe",
+   "source": "https://www.dhnet.be/actu/2026/12/18/nouvelle-evasion-dans-une-prison-belge-deux-detenus-sont-parvenus-a-sechapper-HV5AVJKYSNFMVCESWIGXOLT2PA/",
+   "summary": "Un Albanais et un Français condamnés pour stupéfiants se sont échappés de la prison de Mons avec des draps noués. Les syndicats dénoncent la vétusté et le manque de personnel.",
+   "theme": "Société",
+   "title": "Mons : deux détenus s'évadent en sciant leurs barreaux"
+  },
+  {
+   "city": "Liège",
+   "date": "18 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": false,
    "lat": 50.6326,
+   "lead": false,
+   "local": true,
    "lon": 5.5797,
-   "city": "Liège",
-   "flags": [
-    "be"
-   ],
-   "lead": false,
-   "flash": false,
-   "local": true
-  },
-  {
    "region": "Europe",
-   "theme": "Culture",
-   "date": "18 déc.",
-   "title": "Le Country Hall de Liège vendu 4 millions d'euros",
-   "summary": "La Fédération Wallonie-Bruxelles retient l'offre du groupe Kallima, qui veut y garder sport, culture et événements. Le Parlement doit encore approuver.",
-   "source": "https://www.rtbf.be/article/la-fwb-retient-une-offre-de-quatre-millions-d-euros-pour-le-country-hall-de-liege-11832334",
-   "lat": 50.5826,
-   "lon": 5.5672,
-   "city": "Liège",
-   "flags": [
-    "be"
-   ],
-   "lead": false,
-   "flash": false,
-   "local": true
-  },
-  {
-   "region": "Europe",
+   "source": "https://www.rtbf.be/article/assises-de-liege-laurence-leclercq-condamnee-a-15-ans-d-emprisonnement-11832386",
+   "summary": "Laurence Leclercq a été condamnée pour avoir tué Marie Fomin, 71 ans, de plus de trente coups de couteau en 2023. Le parquet réclamait vingt ans.",
    "theme": "Société",
+   "title": "Assises de Liège : 15 ans pour le meurtre d'une grand-mère"
+  },
+  {
+   "city": "Liège",
    "date": "18 déc.",
-   "title": "Lampedusa : 15 migrants, femmes et enfants, morts dans un naufrage",
-   "summary": "Leur canot parti de Libye a heurté des rochers ; 32 personnes ont été secourues et deux sont disparues.",
-   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/18/au-moins-15-migrants-tous-des-femmes-et-enfants-decedes-dans-un-naufrage-a-lampedusa-N4PL7CEPXFC2HKGMOCPA6P22OM/",
-   "lat": 35.5078,
-   "lon": 12.6047,
+   "flags": [
+    "be"
+   ],
+   "flash": false,
+   "lat": 50.5826,
+   "lead": false,
+   "local": true,
+   "lon": 5.5672,
+   "region": "Europe",
+   "source": "https://www.rtbf.be/article/la-fwb-retient-une-offre-de-quatre-millions-d-euros-pour-le-country-hall-de-liege-11832334",
+   "summary": "La Fédération Wallonie-Bruxelles retient l'offre du groupe Kallima, qui veut y garder sport, culture et événements. Le Parlement doit encore approuver.",
+   "theme": "Culture",
+   "title": "Le Country Hall de Liège vendu 4 millions d'euros"
+  },
+  {
    "city": "Lampedusa",
+   "date": "18 déc.",
    "flags": [
     "it"
    ],
+   "flash": false,
+   "lat": 35.5078,
    "lead": false,
-   "flash": true,
-   "local": false
+   "local": false,
+   "lon": 12.6047,
+   "region": "Europe",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/18/au-moins-15-migrants-tous-des-femmes-et-enfants-decedes-dans-un-naufrage-a-lampedusa-N4PL7CEPXFC2HKGMOCPA6P22OM/",
+   "summary": "Leur canot parti de Libye a heurté des rochers ; 32 personnes ont été secourues et deux sont disparues.",
+   "theme": "Société",
+   "title": "Lampedusa : 15 migrants, femmes et enfants, morts dans un naufrage"
   },
   {
-   "region": "Moyen-Orient",
-   "theme": "Politique",
-   "date": "18 déc.",
-   "title": "Beyrouth : un incendie près du siège du gouvernement",
-   "summary": "Des partisans du Hezbollah protestaient contre le renvoi d'une affaire d'explosifs devant une cour d'exception ; leurs feux d'artifice ont provoqué un incendie près du Grand Sérail.",
-   "source": "https://www.euronews.com/video/2026/12/18/fire-breaks-out-near-lebanese-government-hq-as-hezbollah-supporters-protest-in-beirut",
-   "lat": 33.8959,
-   "lon": 35.4995,
    "city": "Beyrouth",
+   "date": "18 déc.",
    "flags": [
     "lb"
    ],
-   "lead": false,
    "flash": false,
-   "local": false
+   "lat": 33.8959,
+   "lead": false,
+   "local": false,
+   "lon": 35.4995,
+   "region": "Moyen-Orient",
+   "source": "https://www.euronews.com/video/2026/12/18/fire-breaks-out-near-lebanese-government-hq-as-hezbollah-supporters-protest-in-beirut",
+   "summary": "Des partisans du Hezbollah protestaient contre le renvoi d'une affaire d'explosifs devant une cour d'exception ; leurs feux d'artifice ont provoqué un incendie près du Grand Sérail.",
+   "theme": "Politique",
+   "title": "Beyrouth : un incendie près du siège du gouvernement"
   },
   {
    "city": "New York",
@@ -1225,40 +1242,6 @@
    "summary": "Les dépenses sont ramenées à 66 450 milliards pour mettre fin au chevauchement de plusieurs budgets, explique le ministère des Finances.",
    "theme": "Économie",
    "title": "Nigeria : le budget 2026 raboté de 1 870 milliards de nairas"
-  },
-  {
-   "city": "Bougouni",
-   "date": "17 déc.",
-   "flags": [
-    "ml",
-    "cn"
-   ],
-   "flash": false,
-   "lat": 11.4177,
-   "lead": false,
-   "local": false,
-   "lon": -7.4832,
-   "pq": "Bougouni Mali",
-   "region": "Afrique",
-   "source": "https://abcnews.com/International/wireStory/malian-army-rescued-18-chinese-mining-workers-abducted-139018080",
-   "summary": "Ils avaient été enlevés sur deux sites de la région de Bougouni et ont été retrouvés sains et saufs deux jours plus tard. Personne n'a revendiqué le rapt.",
-   "theme": "Conflits",
-   "title": "Mali : l'armée dit avoir libéré 18 mineurs chinois"
-  },
-  {
-   "date": "17 déc.",
-   "flags": [
-    "us"
-   ],
-   "flash": false,
-   "lead": false,
-   "local": false,
-   "pq": "Netflix headquarters Los Gatos",
-   "region": "Monde",
-   "source": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox",
-   "summary": "La Fifa confirme l'attribution des droits américains, en anglais et en espagnol. Les 104 matchs de chaque édition seront réservés aux abonnés.",
-   "theme": "Culture",
-   "title": "Netflix rafle les Coupes du monde 2030 et 2034 aux États-Unis"
   }
  ],
  "markets": [
@@ -1288,5 +1271,5 @@
    "value": "4,00–4,25 %"
   }
  ],
- "updated": "2026-12-19T09:55:00+01:00"
+ "updated": "2026-12-19T12:53:58+01:00"
 }
