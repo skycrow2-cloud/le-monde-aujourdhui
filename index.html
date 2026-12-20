@@ -225,7 +225,7 @@ button,input{font:inherit;font-size:15px}
   <div class="hlph"><h3 id="hlpt">Aide</h3><button type="button" id="hlpx" aria-label="Fermer l'aide">✕</button></div>
   <div class="hlpc">
     <h4>La page</h4>
-    <p>Les infos sont mises à jour chaque matin vers 7 h&nbsp;: actualité mondiale, presse belge et liégeoise, et vos sujets suivis. Chaque info renvoie à sa source.</p>
+    <p>Les infos sont mises à jour chaque matin vers 7 h&nbsp;: actualité mondiale, presse belge et liégeoise, et vos sujets suivis. Chaque info renvoie à sa source : double-cliquez (ou touchez deux fois) une info pour l’ouvrir.</p>
     <h4>Bandeau FLASH</h4>
     <p>Tout en haut, les infos importantes défilent. Survolez-le pour le mettre en pause&nbsp;; touchez une info pour la voir sur la carte.</p>
     <h4>La carte</h4>
@@ -288,6 +288,7 @@ button,input{font:inherit;font-size:15px}
 @media(max-width:980px){.main{grid-template-columns:1fr}}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
 .it{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:4px;transition:transform .15s,box-shadow .15s}
+.it,.panel .pi{touch-action:manipulation}
 .it:hover{border-color:var(--glass-border);box-shadow:var(--shadow)}
 .it h4{margin:0;font:700 16px/1.3 var(--font)}.it p{margin:0;font-size:15px}
 .tt-pill{display:inline-flex;align-items:center;gap:5px;padding:1px 9px 1px 6px;border-radius:6px;color:var(--ink);border:1px solid var(--border);font-weight:600;font-size:12px}
@@ -602,6 +603,8 @@ function panel(){
   else{$('panel').hidden=true;return}
   $('panel').hidden=false;$('panel').innerHTML=`<button type="button" class="x" id="pclose" aria-label="Fermer">×</button><h2>${h}</h2><div class="sub">${sub}</div>`+(st.c?localPress(st.c,st.q||st.k):'')+l.map(n=>`<div class="pi">${phImg(n)}${oneFlag(n)}<span class="tag tg">${ic(n[1])}${LBL[n[1]]||n[1]} · ${n[2]}</span><h4>${n[3]}</h4><p>${n[4]}</p><p class="sub" style="margin:4px 0 0"><a href="${n[5]}">source</a> · <a href="${photo(n)}">photos ↗</a></p></div>`).join('');
 }
+{let lc=null,lt=0;document.addEventListener('click',e=>{const c=e.target.closest('.it,.panel .pi');if(!c||e.target.closest('a,button,input,select,label')){lc=null;return}
+  const t=e.timeStamp;if(lc===c&&t-lt<400){lc=null;const a=[...c.querySelectorAll('a[href]')].find(a=>a.textContent.trim()==='source'&&a.getAttribute('href')!=='#');if(a){getSelection().removeAllRanges();a.click()}return}lc=c;lt=t})}
 $('panel').addEventListener('click',e=>{if(e.target.id==='pclose'){st.p=null;st.c=null;st.k=null;st.r='Tout';render()}});
 $('regions').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;let a=v==='Tout'?[]:RS().includes(v)?RS().filter(x=>x!==v):[...RS(),v];if(a.length===R.length-1)a=[];st.rs=a;st.r=!a.length?'Tout':a.length===1?a[0]:'+';st.more=false;st.p=null;st.c=null;zoom(st.r);render()};
 $('themes').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;st.t=v==='Tous thèmes'?[]:st.t.includes(v)?st.t.filter(x=>x!==v):[...st.t,v];if(st.t.length===T.length-1)st.t=[];render()};
