@@ -1,6 +1,43 @@
 {
  "items": [
   {
+   "city": "Kertch",
+   "date": "20 déc.",
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "flash": true,
+   "lat": 45.31,
+   "lead": false,
+   "local": false,
+   "lon": 36.51,
+   "pq": "Crimean Bridge Kerch",
+   "region": "Ukraine–Russie",
+   "source": "https://www.ouest-france.fr/europe/ukraine/lukraine-frappe-une-nouvelle-fois-le-pont-de-crimee-le-trafic-est-suspendu-selon-la-russie-1a44d396-fc42-11f1-a606-fb5dc38b9a4b",
+   "summary": "Selon le chef de l'administration installée par Moscou, plus de 200 drones et missiles ont été tirés et le trafic ferroviaire est suspendu. Les dégâts ne sont pas précisés.",
+   "theme": "Conflits",
+   "title": "Crimée : nouvelle attaque ukrainienne contre le pont de Kertch"
+  },
+  {
+   "city": "Zaporijjia",
+   "date": "20 déc.",
+   "flags": [
+    "ua"
+   ],
+   "flash": true,
+   "lat": 47.84,
+   "lead": false,
+   "local": false,
+   "lon": 35.14,
+   "pq": "Zaporizhzhia city",
+   "region": "Ukraine–Russie",
+   "source": "https://en.h.ua/2026/12/20/russia-launches-311-drones-in-ukraine-attack",
+   "summary": "La Russie a lancé 311 drones sur l'Ukraine dans la nuit, selon l'armée de l'air ukrainienne. À Kharkiv, cinq enfants figurent parmi les blessés et plus de 50 maisons sont endommagées.",
+   "theme": "Conflits",
+   "title": "Nuit de frappes russes : trois morts à Zaporijjia, douze blessés à Kharkiv"
+  },
+  {
    "city": "Baric",
    "date": "20 déc.",
    "flags": [
@@ -468,7 +505,7 @@
    "flags": [
     "it"
    ],
-   "flash": true,
+   "flash": false,
    "lat": 35.5,
    "lead": false,
    "local": false,
@@ -831,81 +868,6 @@
    "summary": "L'ex-président, visé par des mandats d'arrêt internationaux, dit avoir voulu éviter un affrontement en octobre 2025.",
    "theme": "Politique",
    "title": "Madagascar : Rajoelina confirme que la France l'a aidé à partir"
-  },
-  {
-   "city": "Liège",
-   "date": "18 déc.",
-   "flags": [
-    "be"
-   ],
-   "flash": true,
-   "lat": 50.648,
-   "lead": false,
-   "local": true,
-   "lon": 5.572,
-   "photo": "5d901d45b824",
-   "photo_by": "Valérie VM · CC BY-SA 3.0",
-   "photo_url": "https://commons.wikimedia.org/wiki/File:La_place_Saint_Lambert_de_Li%C3%A8ge_(cropped).JPG",
-   "pq": "Liège Place Saint-Lambert",
-   "region": "Europe",
-   "source": "https://www.dhnet.be/regions/liege/2026/12/18/une-decouverte-incroyable-lors-des-fouilles-a-la-chapelle-saint-roch-en-voliere-a-liege-U3BD2QCCMBCPJMMM2ZGHEMLDNM/",
-   "summary": "Les fouilles sous le perron de la chapelle ont révélé un accès antérieur au XVIe siècle. Le chantier est chiffré à 145 731 euros.",
-   "theme": "Culture",
-   "title": "Liège : une ancienne porte cochère découverte à Saint-Roch en Volière"
-  },
-  {
-   "city": "Liège",
-   "date": "18 déc.",
-   "flags": [
-    "be"
-   ],
-   "flash": false,
-   "lat": 50.61,
-   "lead": false,
-   "local": true,
-   "lon": 5.543,
-   "pq": "Stade Maurice Dufrasne Sclessin",
-   "region": "Europe",
-   "source": "https://www.walfoot.be/news/2026-12-18/sclessin-a-guichets-fermes-pour-le-clasico-la-police-reste-sur-ses-gardes",
-   "summary": "Le match de dimanche à 13 h 30 est classé à risques. Les autorités n'ont pas d'indice de menace concrète, mais la sécurité est renforcée.",
-   "theme": "Société",
-   "title": "Standard–Anderlecht : Sclessin complet, la police vigilante"
-  },
-  {
-   "city": "Paris",
-   "date": "18 déc.",
-   "flags": [
-    "fr"
-   ],
-   "flash": false,
-   "lat": 48.85,
-   "lead": false,
-   "local": false,
-   "lon": 2.35,
-   "pq": "William Sheller",
-   "region": "Europe",
-   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/18/un-homme-heureux-sen-est-alle-le-chanteur-william-sheller-est-mort-FEXNDBJMFVEDXIQGWCMN2SD6KQ/",
-   "summary": "L'auteur d'« Un homme heureux » s'est éteint jeudi dans son sommeil, selon sa fille. De formation classique, il avait aussi travaillé pour Barbara.",
-   "theme": "Décès",
-   "title": "Le chanteur William Sheller est mort à 80 ans"
-  },
-  {
-   "city": "New York",
-   "date": "18 déc.",
-   "flags": [
-    "us"
-   ],
-   "flash": false,
-   "lat": 40.714,
-   "lead": false,
-   "local": false,
-   "lon": -74,
-   "pq": "Thurgood Marshall United States Courthouse",
-   "region": "Amériques",
-   "source": "https://usnewsamerica.com/luigi-mangione-sentenced-to-35-years-and-five-months-in-federal-prison-for-killing-unitedhealthcare-ceo-brian-thompson/",
-   "summary": "Il avait plaidé coupable dans l'affaire du meurtre du patron d'UnitedHealthcare, Brian Thompson, en 2024. L'accusation demandait la perpétuité.",
-   "theme": "Société",
-   "title": "New York : Luigi Mangione condamné à plus de 35 ans de prison"
   }
  ],
  "markets": [
@@ -935,5 +897,5 @@
    "value": "4,00–4,25 %"
   }
  ],
- "updated": "2026-12-20T06:59:55+01:00"
+ "updated": "2026-12-20T09:55:00+01:00"
 }
