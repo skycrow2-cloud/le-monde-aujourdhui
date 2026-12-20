@@ -833,7 +833,7 @@ const part=(d,z,o)=>new Intl.DateTimeFormat('fr-FR',{timeZone:z,...o}).format(d)
 const hm=(d,z)=>{const p=new Intl.DateTimeFormat('en-GB',{timeZone:z,hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(d);return[+p.find(x=>x.type==='hour').value,+p.find(x=>x.type==='minute').value]};
 const last={};
 function tick(){const d=new Date();C.forEach(([n,z],i)=>{const el=$('ck'+i),[h,mm]=hm(d,z),s=d.getSeconds();const ph=h>=22||h<7?2:h>=18?1:0;
-  if(last[i]!==ph){last[i]=ph;const K=[['#f6ecd6','#3a2c18','#2a2016'],['#a3a4a7','#1e1a14','#1e1a14'],['#0d0f12','#e9dcc0','#f3ead6']][ph];
+  if(last[i]!==ph){last[i]=ph;const K=[['#f6ecd6','#3a2c18','#2a2016'],['#7f8185','#16130e','#16130e'],['#0d0f12','#e9dcc0','#f3ead6']][ph];
     el.querySelector('.face').innerHTML=`<circle cx="50" cy="50" r="48" fill="#c9922f"/><circle cx="50" cy="50" r="44" fill="${K[0]}"/>`;
     el.querySelector('.ticks').setAttribute('fill',K[1]);el.querySelectorAll('.h,.m').forEach(l=>l.setAttribute('stroke',K[2]))}
   const set=(c,a)=>{const l=el.querySelector(c);l.style.transformOrigin='50px 50px';l.style.transform=`rotate(${a}deg)`;l.style.transition='none'};
