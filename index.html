@@ -205,6 +205,7 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 button,input{font:inherit;font-size:15px}
 .chips button{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 11px;font-size:14px;border:1px solid var(--border);background:var(--field);color:var(--ink);border-radius:8px;cursor:pointer}.chips button:hover{border-color:var(--acc)}
 .chips button[aria-pressed=true]{background:var(--acc-soft);color:var(--acc);border-color:var(--acc);font-weight:700}
+#themes{padding-top:4px;padding-right:4px}#themes button{position:relative}#themes button[aria-pressed=true]{background:var(--field);color:var(--ink);border-color:var(--acc);font-weight:600}#themes button[aria-pressed=true]::after{content:'';position:absolute;top:-4px;right:-4px;width:10px;height:10px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 2px var(--bg)}
 .bar input{flex:1 1 220px;min-height:42px;padding:0 14px;border:1px solid var(--border);border-radius:8px;background:var(--field);color:var(--ink);font-size:16px}
 @media(max-width:900px){.bar{position:static}}
 [hidden]{display:none!important}
@@ -556,13 +557,14 @@ const ext=k=>{const q=encodeURIComponent(k);return [['Google Actualités',`https
 const ic=t=>`<svg class="ic"><use href="#i-${t}"/></svg>`;
 const PRI=['Conflits','Santé','Décès','Météo','Politique','People','Climat','Économie','Tech','Société','Culture'];
 const col=r=>getComputedStyle(document.documentElement).getPropertyValue('--'+r).trim()||'#7a8590';
-let st={more:false,r:'Tout',t:'Tous thèmes',q:'',p:null,c:null,k:null};let SUBS=[];try{SUBS=JSON.parse(localStorage.getItem('monde-subs')||'[]').filter(x=>typeof x==='string').slice(0,20)}catch(_){}let PC={};
+let st={more:false,r:'Tout',t:[],q:'',p:null,c:null,k:null};let SUBS=[];try{SUBS=JSON.parse(localStorage.getItem('monde-subs')||'[]').filter(x=>typeof x==='string').slice(0,20)}catch(_){}let PC={};
 try{localStorage.removeItem('monde-f')}catch(e){}
 const $=id=>document.getElementById(id);
-const chips=(el,arr,k)=>{el.innerHTML=arr.map(x=>`<button type="button" aria-pressed="${st[k]===x}" data-v="${x}">${k==='r'&&x!=='Tout'?`<span class="dotc" style="background:${col(x)}"></span>`:''}${k==='t'&&x!=='Tous thèmes'?`${bd(x)} `:''}${k==='t'?(LBL[x]||x):x}</button>`).join('')};
+const chips=(el,arr,k)=>{el.innerHTML=arr.map(x=>`<button type="button" aria-pressed="${k==='t'?(x==='Tous thèmes'?!st.t.length:st.t.includes(x)):st[k]===x}" data-v="${x}">${k==='r'&&x!=='Tout'?`<span class="dotc" style="background:${col(x)}"></span>`:''}${k==='t'&&x!=='Tous thèmes'?`${bd(x)} `:''}${k==='t'?(LBL[x]||x):x}</button>`).join('')};
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const hasK=(n,k)=>norm(n.slice(0,5).join(' ').replace(/<[^>]+>/g,'')+' '+(n[7]||'')).includes(norm(k));
-const match=n=>(st.r==='Tout'||(st.more===st.r?n[0]!==st.r:n[0]===st.r))&&(st.t==='Tous thèmes'||n[1]===st.t)&&(!st.q||hasK(n,st.q))&&(!st.k||hasK(n,st.k));
+const thOk=x=>!st.t.length||st.t.includes(x);
+const match=n=>(st.r==='Tout'||(st.more===st.r?n[0]!==st.r:n[0]===st.r))&&thOk(n[1])&&(!st.q||hasK(n,st.q))&&(!st.k||hasK(n,st.k));
 const escH=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 function subs(){$('subj').hidden=!SUBS.length;const v=$('q').value.trim();$('follow').disabled=!v||SUBS.some(x=>norm(x)===norm(v));$('subs').innerHTML=SUBS.map((k,i)=>{const c=N.filter(n=>hasK(n,k)).length;return `<button type="button" class="sb" data-i="${i}" aria-pressed="${st.k===k}">${logoImg(k)}${escH(k)} <span class="mut">${c}</span><i data-x="${i}" aria-label="Retirer">×</i></button>`}).join('')}
 const saveSubs=()=>{try{localStorage.setItem('monde-subs',JSON.stringify(SUBS))}catch(_){};if(typeof pushPrefs==='function')pushPrefs();setTimeout(wdLogos,300)};
@@ -571,12 +573,12 @@ function render(){
   chips($('regions'),R,'r');chips($('themes'),T,'t');subs();
   const f=N.filter(match);
   $('count').style.visibility=f.length?'':'hidden';rnav();$('count').textContent=f.length+' dépêche'+(f.length>1?'s':'')+' sur '+N.length+(st.r!=='Tout'?(st.more===st.r?' · hors '+st.r:' · '+st.r):'');
-  $('news').innerHTML=f.length?f.map(n=>`<article class="it${n[8]&&st.r==='Tout'&&!st.q&&st.t==='Tous thèmes'?' lead':''}${n.ph?' hasph':''}">${phImg(n)}${flagsLoc(n)}<h4>${n[3]}</h4><p>${n[4]}</p><div class="meta">${pill(n[1])}<span>${n[2]}</span>${n[7]?`<span>${n[7]}</span>`:''}<a href="${n[5]}">source</a><a href="${photo(n)}" title="Chercher des photos de cet évènement">photos ↗</a>${phCr(n)}</div></article>`).join(''):`<div class="nores"><h2>${st.k?'Sujet : '+escH(st.k):st.q?'Recherche : '+escH(st.q):'Aucun résultat'}</h2><p class="sub">Rien ${(st.q||st.k)?'sur ce sujet ':''}dans cet instantané${st.r!=='Tout'?' ('+st.r+')':''}.</p>${localPress(st.c||defCountry()||'Belgique',st.q||st.k)}${(st.q||st.k)?`<p class="sub">Presse internationale : ${ext(st.q||st.k)}</p>`:''}</div>`;
+  $('news').innerHTML=f.length?f.map(n=>`<article class="it${n[8]&&st.r==='Tout'&&!st.q&&!st.t.length?' lead':''}${n.ph?' hasph':''}">${phImg(n)}${flagsLoc(n)}<h4>${n[3]}</h4><p>${n[4]}</p><div class="meta">${pill(n[1])}<span>${n[2]}</span>${n[7]?`<span>${n[7]}</span>`:''}<a href="${n[5]}">source</a><a href="${photo(n)}" title="Chercher des photos de cet évènement">photos ↗</a>${phCr(n)}</div></article>`).join(''):`<div class="nores"><h2>${st.k?'Sujet : '+escH(st.k):st.q?'Recherche : '+escH(st.q):'Aucun résultat'}</h2><p class="sub">Rien ${(st.q||st.k)?'sur ce sujet ':''}dans cet instantané${st.r!=='Tout'?' ('+st.r+')':''}.</p>${localPress(st.c||defCountry()||'Belgique',st.q||st.k)}${(st.q||st.k)?`<p class="sub">Presse internationale : ${ext(st.q||st.k)}</p>`:''}</div>`;
   panel();paint();lpAside();loadPh();
 }
 /* « Suivant » : quand une région est choisie, affiche les dépêches des autres régions */
 function rnav(f){const a=$('rnav1'),b=$('rnav2');if(!a)return;if(st.r==='Tout'||st.p){a.innerHTML=b.innerHTML='';return}
-  const rest=N.filter(n=>n[0]!==st.r&&(st.t==='Tous thèmes'||n[1]===st.t)&&(!st.q||hasK(n,st.q))&&(!st.k||hasK(n,st.k))).length;
+  const rest=N.filter(n=>n[0]!==st.r&&thOk(n[1])&&(!st.q||hasK(n,st.q))&&(!st.k||hasK(n,st.k))).length;
   const h=st.more===st.r?`<button type="button" data-go="back">‹ Retour : ${escH(st.r)}</button>`:rest?`<button type="button" data-go="more">Suivant : ${rest} autre${rest>1?'s':''} ›</button>`:'';
   a.innerHTML=b.innerHTML=h}
 document.addEventListener('click',e=>{const b=e.target.closest('.rnav button[data-go]');if(!b)return;st.more=b.dataset.go==='more'?st.r:false;render();
@@ -600,7 +602,7 @@ function panel(){
 }
 $('panel').addEventListener('click',e=>{if(e.target.id==='pclose'){st.p=null;st.c=null;st.k=null;st.r='Tout';render()}});
 $('regions').onclick=e=>{const b=e.target.closest('button');if(!b)return;st.r=b.dataset.v;st.p=null;st.c=null;zoom(st.r);render()};
-$('themes').onclick=e=>{const b=e.target.closest('button');if(!b)return;st.t=b.dataset.v;render()};
+$('themes').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;st.t=v==='Tous thèmes'?[]:st.t.includes(v)?st.t.filter(x=>x!==v):[...st.t,v];if(st.t.length===T.length-1)st.t=[];render()};
 $('q').addEventListener('input',e=>{st.q=e.target.value;st.k=null;render()});
 $('subs').onclick=e=>{const x=e.target.closest('[data-x]');if(x){const k=SUBS[+x.dataset.x];SUBS.splice(+x.dataset.x,1);if(st.k===k)st.k=null;saveSubs();render();return}
   const b=e.target.closest('.sb');if(!b)return;const k=SUBS[+b.dataset.i];st.k=st.k===k?null:k;st.p=null;st.c=null;render()};
@@ -619,7 +621,7 @@ function paint(){if(!W)return;requestAnimationFrame(()=>{spread();labels()});
   const MIN=MS==='min';
   svg.querySelectorAll('path.c').forEach(p=>{const r=p.dataset.r,known=R.includes(r);const c=known?col(r):'';const land=MIN?'#ffffff':col('land');
     p.style.fill=st.r==='Tout'?(known&&!MIN?mix(c,land,.88):land):(r===st.r?(st.c&&p.dataset.n!==st.c?mix(c,land,.45):c):land);p.classList.toggle('dim',st.r!=='Tout'&&r!==st.r)});
-  svg.querySelectorAll('.pin').forEach(g=>{g.classList.toggle('on',g.dataset.k===st.p);const its=N.filter(n=>n[6]===g.dataset.k&&(st.r==='Tout'||n[0]===st.r));const T0=st.t==='Tous thèmes';g.style.display=its.length&&(T0||its.some(n=>n[1]===st.t))?'':'none';const u=g.querySelector('use');if(u)u.setAttribute('href','#i-'+(T0?g.dataset.th:st.t));g.classList.toggle('off',!!(st.k||st.q)&&!N.some(n=>n[6]===g.dataset.k&&match(n)))})}
+  svg.querySelectorAll('.pin').forEach(g=>{g.classList.toggle('on',g.dataset.k===st.p);const its=N.filter(n=>n[6]===g.dataset.k&&(st.r==='Tout'||n[0]===st.r));const T0=!st.t.length,hit=its.find(n=>thOk(n[1]));g.style.display=hit?'':'none';const u=g.querySelector('use');if(u)u.setAttribute('href','#i-'+(T0||st.t.includes(g.dataset.th)||!hit?g.dataset.th:hit[1]));g.classList.toggle('off',!!(st.k||st.q)&&!N.some(n=>n[6]===g.dataset.k&&match(n)))})}
 function box(x0,y0,x1,y1,pad){let w=x1-x0,h=y1-y0;if(w<140){x0-=(140-w)/2;w=140}if(h<80){y0-=(80-h)/2;h=80}x0-=pad;y0-=pad;w+=2*pad;h+=2*pad;const k=1000/520;if(w/h<k){const nw=h*k;x0-=(nw-w)/2;w=nw}else{const nh=w/k;y0-=(nh-h)/2;h=nh}return`${x0} ${y0} ${w} ${h}`}
 function zoomC(n){const p=[...svg.querySelectorAll('path.c')].find(p=>p.dataset.n===n);if(!p)return;const b=p.getBBox();
   if(b.width>500){animVB('0 0 1000 520');return}animVB(box(b.x,b.y,b.x+b.width,b.y+b.height,25))}
@@ -737,7 +739,7 @@ window.addEventListener('pageshow',e=>{if(e.persisted)reloadNews()});
   if(!DEF&&typeof p.def==='string'){DEF=p.def;if(W){buildDef(W);applyDef()}}
   saveSubs();render()}catch(e){}})();
 function pushPrefs(){if(!DB)return;try{DB.doc('prefs/main').set({subjects:SUBS,def:DEF||'',city:'Liège',updated:new Date().toISOString()})}catch(e){}}
-function atPin(k){const a=N.filter(n=>n[6]===k),t=a.filter(n=>st.t==='Tous thèmes'||n[1]===st.t);return t.length?t:a}
+function atPin(k){const a=N.filter(n=>n[6]===k),t=a.filter(n=>thOk(n[1]));return t.length?t:a}
 function pinTip(k){const its=atPin(k);const sh=its.slice(0,5);
   return `<span class="th">${escH(its[0][7])} · ${its.length} info${its.length>1?'s':''}</span>`+sh.map(n=>`<span class="tl">${bd(n[1])}<span>${n[3]}${its.length===1?`<span class="tm">${n[2]} · ${n[4]}</span>`:''}</span></span>`).join('')+(its.length>5?`<span class="tm">+ ${its.length-5} autre(s)</span>`:'')+`<span class="tm">Cliquer pour le détail</span>`}
 fetch('world.json').then(r=>r.json()).then(w=>{W=w;w.countries.forEach(c=>{if(c.a)CC[c.n]=c.a});
