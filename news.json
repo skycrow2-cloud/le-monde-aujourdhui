@@ -1,6 +1,58 @@
 {
  "items": [
   {
+   "city": "San Vicente",
+   "date": "20 déc.",
+   "flags": [
+    "ec"
+   ],
+   "flash": false,
+   "lat": -0.6,
+   "lead": false,
+   "local": false,
+   "lon": -80.41,
+   "region": "Amériques",
+   "source": "https://elcomercio.com/actualidad/ecuador/san-vicente-aumenta-19-fallecidos-aluvion-manabi",
+   "summary": "Le bilan de la deuxième coulée du 18 décembre dans la province de Manabí est passé à 19 morts ; plusieurs personnes restent disparues. Les pluies d'El Niño ont déjà fait plus de 75 morts dans le pays depuis fin août.",
+   "theme": "Climat",
+   "title": "Équateur : 19 morts dans la coulée de boue de San Vicente"
+  },
+  {
+   "city": "Liège",
+   "date": "20 déc.",
+   "flags": [
+    "be"
+   ],
+   "flash": true,
+   "lat": 50.61,
+   "lead": false,
+   "local": true,
+   "lon": 5.54,
+   "region": "Europe",
+   "source": "https://www.dhnet.be/sports/football/division-1a/standard/2026/12/20/trois-incertains-au-standard-deux-a-anderlecht-nielsen-postule-bruno-vise-la-stabilite-les-compositions-probables-de-standard-anderlecht-MN2KYSFHYVBEZOX43XBUVXX57A/",
+   "summary": "Le Standard s'incline à domicile face à Anderlecht, qui remonte sur le podium de la Pro League.",
+   "theme": "Société",
+   "title": "Clasico : Anderlecht s'impose 0-2 à Sclessin"
+  },
+  {
+   "city": "Djeddah",
+   "date": "20 déc.",
+   "flags": [
+    "sa",
+    "ye"
+   ],
+   "flash": false,
+   "lat": 21.49,
+   "lead": false,
+   "local": false,
+   "lon": 39.19,
+   "region": "Moyen-Orient",
+   "source": "https://thedefensepost.com/2026/12/20/saudi-led-coalition-says-houthi-drone-hit-jeddah-gas-facility/",
+   "summary": "La coalition menée par Riyad affirme qu'un drone a touché l'entreprise de gaz Khazeen, sans faire état de victimes, et promet une « réponse ferme ». Les Houthis venaient de désigner les ports saoudiens comme cibles.",
+   "theme": "Conflits",
+   "title": "Djeddah : un drone houthi frappe un site gazier"
+  },
+  {
    "city": "Gaza",
    "date": "20 déc.",
    "flags": [
@@ -480,7 +532,7 @@
    "flags": [
     "it"
    ],
-   "flash": true,
+   "flash": false,
    "lat": 35.5,
    "lead": false,
    "local": false,
@@ -912,5 +964,5 @@
    "value": "4,00–4,25 %"
   }
  ],
- "updated": "2026-12-20T18:58:00+01:00"
+ "updated": "2026-12-20T21:54:14+01:00"
 }
