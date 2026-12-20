@@ -827,14 +827,15 @@ $('defsel').onchange=e=>{DEF=e.target.value;try{localStorage.setItem('monde-def2
 document.querySelectorAll('#themesw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===(document.documentElement.getAttribute('data-theme')||'dark')));
 /* Horloges */
 const C=[['Bruxelles','Europe/Brussels'],['Londres','Europe/London'],['New York','America/New_York'],['L.A.','America/Los_Angeles'],['São Paulo','America/Sao_Paulo'],['Moscou','Europe/Moscow'],['Téhéran','Asia/Tehran'],['Kinshasa','Africa/Kinshasa'],['New Delhi','Asia/Kolkata'],['Pékin','Asia/Shanghai'],['Tokyo','Asia/Tokyo'],['Sydney','Australia/Sydney']];
-const ticks=['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'].map((r,i)=>{const a=i*Math.PI/6;return `<text x="${(50+35*Math.sin(a)).toFixed(1)}" y="${(54-35*Math.cos(a)).toFixed(1)}" text-anchor="middle" font-size="${i%3?9:12}" font-family="Georgia,'Times New Roman',serif" font-weight="700" fill="#3a2c18">${r}</text>`}).join('');
+const ticks=['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'].map((r,i)=>{const a=i*Math.PI/6;return `<text x="${(50+35*Math.sin(a)).toFixed(1)}" y="${(54-35*Math.cos(a)).toFixed(1)}" text-anchor="middle" font-size="${i%3?9:12}" font-family="Georgia,'Times New Roman',serif" font-weight="700">${r}</text>`}).join('');
 $('clocks').innerHTML=C.map(([n],i)=>`<div class="ck" id="ck${i}"><svg viewBox="0 0 100 100"><g class="face"></g>${''}<g class="ticks">${ticks}</g><line class="hand h" x1="50" y1="50" x2="50" y2="30" stroke="#2a2016" stroke-width="4" stroke-linecap="round"/><line class="hand m" x1="50" y1="50" x2="50" y2="20" stroke="#2a2016" stroke-width="2.4" stroke-linecap="round"/><line class="hand s" x1="50" y1="58" x2="50" y2="14" stroke="#c9922f" stroke-width="1"/><circle cx="50" cy="50" r="3.5" fill="#c9922f"/></svg><b>${n}</b><span></span></div>`).join('');
 const part=(d,z,o)=>new Intl.DateTimeFormat('fr-FR',{timeZone:z,...o}).format(d);
 const hm=(d,z)=>{const p=new Intl.DateTimeFormat('en-GB',{timeZone:z,hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(d);return[+p.find(x=>x.type==='hour').value,+p.find(x=>x.type==='minute').value]};
 const last={};
-function tick(){const d=new Date();C.forEach(([n,z],i)=>{const el=$('ck'+i),[h,mm]=hm(d,z),s=d.getSeconds();const night=h<7||h>=19;
-  if(last[i]!==night){last[i]=night;
-    el.querySelector('.face').innerHTML=`<circle cx="50" cy="50" r="48" fill="#c9922f"/><circle cx="50" cy="50" r="44" fill="#f6ecd6"/>`}
+function tick(){const d=new Date();C.forEach(([n,z],i)=>{const el=$('ck'+i),[h,mm]=hm(d,z),s=d.getSeconds();const ph=h>=22||h<7?2:h>=18?1:0;
+  if(last[i]!==ph){last[i]=ph;const K=[['#f6ecd6','#3a2c18','#2a2016'],['#a3a4a7','#1e1a14','#1e1a14'],['#0d0f12','#e9dcc0','#f3ead6']][ph];
+    el.querySelector('.face').innerHTML=`<circle cx="50" cy="50" r="48" fill="#c9922f"/><circle cx="50" cy="50" r="44" fill="${K[0]}"/>`;
+    el.querySelector('.ticks').setAttribute('fill',K[1]);el.querySelectorAll('.h,.m').forEach(l=>l.setAttribute('stroke',K[2]))}
   const set=(c,a)=>{const l=el.querySelector(c);l.style.transformOrigin='50px 50px';l.style.transform=`rotate(${a}deg)`;l.style.transition='none'};
   set('.h',(h%12)*30+mm/2);set('.m',mm*6);set('.s',s*6);
   {const wd=part(d,z,{weekday:'short'}),bw=part(d,'Europe/Brussels',{weekday:'short'});const sp=el.querySelector('span'),tx=part(d,z,{hour:'2-digit',minute:'2-digit'})+(wd!==bw?' · '+wd:'');if(sp.textContent!==tx)sp.textContent=tx}});}
