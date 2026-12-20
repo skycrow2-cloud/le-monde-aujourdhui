@@ -1,90 +1,141 @@
 {
  "items": [
   {
-   "flags": [
-    "ir"
-   ],
-   "lead": false,
-   "flash": false,
-   "local": false,
+   "city": "Gaza",
    "date": "20 déc.",
-   "region": "Moyen-Orient",
-   "theme": "Économie",
-   "title": "Iran : les administrations à nouveau fermées mardi",
-   "summary": "Faute de gaz, l'Iran fermera toutes ses administrations mardi pour économiser l'énergie. La plupart des provinces ont déjà fermé écoles et universités jusqu'en mars.",
-   "source": "https://dhnet.be/dernieres-depeches/2026/12/20/guerre-au-moyen-orient-liran-va-de-nouveau-fermer-ses-administrations-pour-economiser-lenergie-YSRNFSFP6ZEF5LRV3KIHYEFFHY",
-   "lat": 35.69,
-   "lon": 51.39,
-   "city": "Téhéran"
-  },
-  {
    "flags": [
-    "fr"
+    "ps"
    ],
-   "lead": false,
    "flash": true,
+   "lat": 31.52,
+   "lead": false,
    "local": false,
-   "date": "20 déc.",
-   "region": "Europe",
-   "theme": "Société",
-   "title": "Lille : deux jeunes hommes tués sur un point de deal",
-   "summary": "Deux hommes à trottinette ont ouvert le feu samedi soir à Lille-Sud, tuant deux jeunes et en blessant un troisième. Des balles ont traversé la façade d'une école voisine.",
-   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/20/lille-sous-le-choc-apres-la-mort-de-deux-jeunes-hommes-tues-sur-un-point-de-deal-DPKFYCTEFJEAZHD3LL53GNZFHU/",
-   "lat": 50.61,
-   "lon": 3.06,
-   "city": "Lille"
+   "lon": 34.45,
+   "region": "Moyen-Orient",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/20/conflit-israelo-palestinien-un-bebe-meurt-de-froid-a-gaza-le-quatrieme-depuis-novembre-PZH6ZXB2KVDBFGS3TR5UZERSDA/",
+   "summary": "La fillette, soignée pour hypothermie à l'hôpital al-Rantissi, est le quatrième enfant mort de froid depuis novembre. Les nuits passent sous 10 °C dans les abris de fortune.",
+   "theme": "Santé",
+   "title": "Gaza : un bébé de 38 jours meurt de froid"
   },
   {
+   "city": "Beyrouth",
+   "date": "20 déc.",
    "flags": [
     "lb"
    ],
-   "lead": false,
-   "flash": false,
-   "local": false,
-   "date": "20 déc.",
-   "region": "Moyen-Orient",
-   "theme": "Politique",
-   "title": "Beyrouth : le Hezbollah rassemble ses partisans près du gouvernement",
-   "summary": "Des milliers de partisans se sont réunis place Riad al-Solh avant un discours de Naïm Qassem. Le Premier ministre Nawaf Salam dit ne pas reculer.",
-   "source": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+   "flash": true,
    "lat": 33.9,
+   "lead": false,
+   "local": false,
    "lon": 35.5,
-   "city": "Beyrouth"
+   "region": "Moyen-Orient",
+   "source": "https://lalibre.be/dernieres-depeches/2026/12/20/liban-tirs-sur-des-partisans-du-hezbollah-a-beyrouth-au-moins-un-mort-4GTEKXSACBBOJDV43FPP4ZKGHQ",
+   "summary": "Des coups de feu ont visé des manifestants qui rentraient du grand rassemblement contre le gouvernement. L'armée dit avoir arrêté le tireur ; c'est le premier mort du mouvement depuis début décembre.",
+   "theme": "Conflits",
+   "title": "Beyrouth : un mort après des tirs sur des partisans du Hezbollah"
   },
   {
+   "city": "Berlin",
+   "date": "20 déc.",
+   "flags": [
+    "de"
+   ],
+   "flash": true,
+   "lat": 52.52,
+   "lead": false,
+   "local": false,
+   "lon": 13.4,
+   "region": "Europe",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/20/un-islamiste-arrete-preventivement-a-berlin-10-ans-apres-lattentat-du-marche-de-noel-KJ3PWE6CPBFHBI2W73EDHGWME4/",
+   "summary": "Un Syrien de 23 ans, sympathisant de l'État islamique, est détenu jusqu'au 25 décembre. Il avait visité plusieurs marchés de Noël malgré une interdiction.",
+   "theme": "Société",
+   "title": "Berlin : un islamiste arrêté, menace sur un marché de Noël"
+  },
+  {
+   "city": "Muradiye",
+   "date": "20 déc.",
+   "flags": [
+    "tr"
+   ],
+   "flash": false,
+   "lat": 39.05,
+   "lead": false,
+   "local": false,
+   "lon": 43.77,
+   "region": "Moyen-Orient",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/20/un-seisme-en-turquie-fait-plusieurs-blesses-J2TVL3AJQ5AG3CXJDS26K3W2IU/",
+   "summary": "La secousse nocturne a fait cinq hospitalisés et a partiellement effondré une mosquée à Muradiye, près de la frontière iranienne.",
+   "theme": "Société",
+   "title": "Turquie : un séisme fait plusieurs blessés près de Van"
+  },
+  {
+   "city": "Téhéran",
+   "date": "20 déc.",
+   "flags": [
+    "ir"
+   ],
+   "flash": false,
+   "lat": 35.69,
+   "lead": false,
+   "local": false,
+   "lon": 51.39,
+   "region": "Moyen-Orient",
+   "source": "https://dhnet.be/dernieres-depeches/2026/12/20/guerre-au-moyen-orient-liran-va-de-nouveau-fermer-ses-administrations-pour-economiser-lenergie-YSRNFSFP6ZEF5LRV3KIHYEFFHY",
+   "summary": "Faute de gaz, l'Iran fermera toutes ses administrations mardi pour économiser l'énergie. La plupart des provinces ont déjà fermé écoles et universités jusqu'en mars.",
+   "theme": "Économie",
+   "title": "Iran : les administrations à nouveau fermées mardi"
+  },
+  {
+   "city": "Lille",
+   "date": "20 déc.",
+   "flags": [
+    "fr"
+   ],
+   "flash": true,
+   "lat": 50.61,
+   "lead": false,
+   "local": false,
+   "lon": 3.06,
+   "region": "Europe",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/20/lille-sous-le-choc-apres-la-mort-de-deux-jeunes-hommes-tues-sur-un-point-de-deal-DPKFYCTEFJEAZHD3LL53GNZFHU/",
+   "summary": "Deux hommes à trottinette ont ouvert le feu samedi soir à Lille-Sud, tuant deux jeunes et en blessant un troisième. Des balles ont traversé la façade d'une école voisine.",
+   "theme": "Société",
+   "title": "Lille : deux jeunes hommes tués sur un point de deal"
+  },
+  {
+   "city": "Kasur",
+   "date": "20 déc.",
    "flags": [
     "in",
     "pk"
    ],
-   "lead": false,
    "flash": false,
-   "local": false,
-   "date": "20 déc.",
-   "region": "Asie",
-   "theme": "Conflits",
-   "title": "Inde et Pakistan convoquent leurs diplomates",
-   "summary": "Un agriculteur pakistanais a été tué près de Kasur, à la frontière. Islamabad dénonce des tirs indiens, New Delhi parle d'infiltration.",
-   "source": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
    "lat": 31.12,
+   "lead": false,
+   "local": false,
    "lon": 74.45,
-   "city": "Kasur"
+   "region": "Asie",
+   "source": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+   "summary": "Un agriculteur pakistanais a été tué près de Kasur, à la frontière. Islamabad dénonce des tirs indiens, New Delhi parle d'infiltration.",
+   "theme": "Conflits",
+   "title": "Inde et Pakistan convoquent leurs diplomates"
   },
   {
+   "city": "Bruxelles",
+   "date": "20 déc.",
    "flags": [
     "be"
    ],
-   "lead": false,
    "flash": true,
-   "local": true,
-   "date": "20 déc.",
-   "region": "Europe",
-   "theme": "Tech",
-   "title": "bpost : la cyberattaque perturbe encore les envois",
-   "summary": "Depuis vendredi soir, l'outil d'étiquettes Shipping Manager et la boutique en ligne de bpost sont hors service. Beaucoup de petites e-boutiques ne peuvent plus expédier de colis.",
-   "source": "https://www.lavenir.net/actu/belgique/2026/12/20/cyberattaque-chez-bpost-les-services-touches-ne-sont-pas-encore-retablis--KHZZXS67LZADFAUYIKEU5PE6UY/",
    "lat": 50.85,
+   "lead": false,
+   "local": true,
    "lon": 4.35,
-   "city": "Bruxelles"
+   "region": "Europe",
+   "source": "https://www.lavenir.net/actu/belgique/2026/12/20/cyberattaque-chez-bpost-les-services-touches-ne-sont-pas-encore-retablis--KHZZXS67LZADFAUYIKEU5PE6UY/",
+   "summary": "Depuis vendredi soir, l'outil d'étiquettes Shipping Manager et la boutique en ligne de bpost sont hors service. Beaucoup de petites e-boutiques ne peuvent plus expédier de colis.",
+   "theme": "Tech",
+   "title": "bpost : la cyberattaque perturbe encore les envois"
   },
   {
    "city": "Jérusalem",
@@ -451,7 +502,7 @@
     "ye",
     "sa"
    ],
-   "flash": true,
+   "flash": false,
    "lat": 16.89,
    "lead": false,
    "local": false,
@@ -472,7 +523,7 @@
    "flags": [
     "al"
    ],
-   "flash": true,
+   "flash": false,
    "lat": 41.33,
    "lead": false,
    "local": false,
@@ -861,5 +912,5 @@
    "value": "4,00–4,25 %"
   }
  ],
- "updated": "2026-12-20T15:53:27+01:00"
+ "updated": "2026-12-20T18:58:00+01:00"
 }
