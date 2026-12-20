@@ -165,6 +165,7 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .north{right:12px;top:12px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center}.north svg{width:34px;height:34px}
 .mv{position:relative;--glass:rgba(255,255,255,.62);--glass-strong:rgba(255,255,255,.86);--glass-border:rgba(224,122,0,.4);--ink:#1f2329;--mut:#5b626d;--border:rgba(120,110,95,.25);--bg:#fff;--acc:#e07a00;--acc-soft:rgba(224,122,0,.14);--panel:rgba(255,255,255,.9);--shadow:0 6px 18px rgba(40,60,80,.18);color:var(--ink)}
 .scl{left:12px;bottom:12px;border-radius:999px;padding:4px 12px 5px;font-size:12px;font-variant-numeric:tabular-nums}.scl i{display:block;height:6px;margin-top:2px;border:1.5px solid var(--ink);border-top:0;opacity:.9}
+.whint{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;opacity:0;transition:opacity .25s;background:rgba(14,18,23,.35);color:#fff;font:600 15px var(--font);text-shadow:0 1px 3px rgba(0,0,0,.5);border-radius:inherit;z-index:5}.whint.on{opacity:1}
 .zb{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;border:1px solid var(--glass-border);border-radius:10px;overflow:hidden;background:var(--glass);backdrop-filter:blur(10px)}
 .zb svg.ic{width:18px;height:18px;aspect-ratio:auto;display:inline-block;vertical-align:-3px}.zb button{width:36px;height:36px;border:0;background:transparent;color:var(--acc);font:700 18px var(--font);cursor:pointer}.zb button+button{border-top:1px solid var(--glass-border)}.zb button:hover{background:var(--acc-soft)}
 .pin text{font:600 11px var(--font);fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:3.5px;stroke-linejoin:round;pointer-events:none}
@@ -229,7 +230,7 @@ button,input{font:inherit;font-size:15px}
       <li>Touchez une région ou un pays pour zoomer et filtrer les dépêches.</li>
       <li>Les points blancs marquent un lieu&nbsp;; leur icône orange indique le thème. Touchez-les pour lire l'info.</li>
       <li><span class="hnw"></span>Un cercle orange qui clignote&nbsp;: info nouvelle depuis votre dernière visite.</li>
-      <li><b>+</b> et <b>−</b> zooment, le bouton cadre revient au monde entier. « Légende » rappelle couleurs et icônes.</li>
+      <li><b>+</b> et <b>−</b> zooment (ou Ctrl + molette sur ordinateur), le bouton cadre revient au monde entier. « Légende » rappelle couleurs et icônes.</li>
     </ul>
     <h4>Icônes des thèmes</h4>
     <ul class="hic"><li><span class="bd"><svg class="ic" viewBox="0 0 24 24"><use href="#i-Conflits"/></svg></span>Guerre, conflit</li><li><span class="bd"><svg class="ic" viewBox="0 0 24 24"><use href="#i-Santé"/></svg></span>Épidémie, santé</li><li><span class="bd"><svg class="ic" viewBox="0 0 24 24"><use href="#i-Politique"/></svg></span>Politique</li><li><span class="bd"><svg class="ic" viewBox="0 0 24 24"><use href="#i-Décès"/></svg></span>Décès</li><li><span class="bd"><svg class="ic" viewBox="0 0 24 24"><use href="#i-People"/></svg></span>People</li><li><span class="bd"><svg class="ic" viewBox="0 0 24 24"><use href="#i-Météo"/></svg></span>Météo</li><li><span class="bd"><svg class="ic" viewBox="0 0 24 24"><use href="#i-Économie"/></svg></span>Économie</li><li><span class="bd"><svg class="ic" viewBox="0 0 24 24"><use href="#i-Tech"/></svg></span>Tech</li><li><span class="bd"><svg class="ic" viewBox="0 0 24 24"><use href="#i-Climat"/></svg></span>Climat</li><li><span class="bd"><svg class="ic" viewBox="0 0 24 24"><use href="#i-Société"/></svg></span>Société</li><li><span class="bd"><svg class="ic" viewBox="0 0 24 24"><use href="#i-Culture"/></svg></span>Culture</li></ul>
@@ -752,7 +753,8 @@ fetch('world.json').then(r=>r.json()).then(w=>{W=w;w.countries.forEach(c=>{if(c.
   /* pan & zoom */
   const toSvg=(cx,cy)=>{const b=svg.getBoundingClientRect();return[cur[0]+(cx-b.left)/b.width*cur[2],cur[1]+(cy-b.top)/b.height*cur[3]]};
   const zoomAt=(f,cx,cy)=>{const [px,py]=toSvg(cx,cy);const w=Math.max(40,Math.min(Math.max(1000,520*AR()),cur[2]*f)),k=w/cur[2];setVB(clampVB([px-(px-cur[0])*k,py-(py-cur[1])*k,w,w/AR()]));clearTimeout(zoomAt.t);zoomAt.t=setTimeout(labels,120)};
-  svg.addEventListener('wheel',e=>{e.preventDefault();zoomAt(Math.exp(e.deltaY*(e.deltaMode?0.05:0.0015)),e.clientX,e.clientY)},{passive:false});
+  const wh=document.createElement('div');wh.className='whint';wh.setAttribute('aria-hidden','true');wh.textContent=/Mac|iPhone|iPad/.test(navigator.platform)?'⌘ + molette pour zoomer':'Ctrl + molette pour zoomer';$('mv').appendChild(wh);
+  svg.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey){wh.classList.add('on');clearTimeout(wh.t);wh.t=setTimeout(()=>wh.classList.remove('on'),1200);return}e.preventDefault();wh.classList.remove('on');zoomAt(Math.exp(e.deltaY*(e.deltaMode?0.05:0.0015)),e.clientX,e.clientY)},{passive:false});
   const P=new Map();let drag=null,moved=false,pinch=null;
   svg.addEventListener('pointerdown',e=>{P.set(e.pointerId,[e.clientX,e.clientY]);moved=false;
     if(P.size===1)drag={x:e.clientX,y:e.clientY,vb:cur.slice(),id:e.pointerId};
