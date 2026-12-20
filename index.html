@@ -86,6 +86,8 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .ck svg{width:36px;height:36px;display:block;margin:0 auto}
 .ck b{display:block;font-size:11px;margin-top:2px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ck span{font-size:11px;color:var(--mut);font-variant-numeric:tabular-nums}
 .ck b{font-weight:600;letter-spacing:.01em}
+@media(hover:hover) and (min-width:641px){.ck{position:relative}.ck svg{transition:transform .22s ease,filter .22s;transform-origin:50% 92%}.ck:hover{z-index:5}.ck:hover svg{transform:scale(1.6);filter:drop-shadow(0 4px 8px rgba(0,0,0,.35))}}
+@media(hover:hover) and (max-height:520px) and (orientation:landscape){.ck:hover svg{transform:none;filter:none}}
 </style>
 <style>
 .tick{display:flex;align-items:stretch;border-bottom:1px solid #d9d4ca;background:#fff;font-size:14px;position:relative;z-index:6}
