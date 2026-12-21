@@ -108,7 +108,7 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 <div class="tick" role="region" aria-label="Flashs infos"><div class="lab"><i></i>FLASH</div><div class="tv"><div class="tt" id="tt"></div></div></div>
 <header class="top">
   <div class="wrap">
-    <div class="mast"><div class="brand"><svg viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke="#feb84b" stroke-width="6"><path d="M14 30h68v62a10 10 0 0 1-10 10H24a10 10 0 0 1-10-10z"/><path d="M82 50h14v42a10 10 0 0 1-10 10H72"/><circle cx="35" cy="52" r="11"/><path d="M24 52h22M35 41c-5 5-5 17 0 22M35 41c5 5 5 17 0 22"/><path d="M56 44h16M56 58h16M26 76h46M26 88h34"/></g><g stroke="#49b6c4" stroke-width="5"><path d="M98 20a10 10 0 0 1 8 8M98 8a22 22 0 0 1 20 20"/><circle cx="98" cy="28" r="1.5" fill="#49b6c4"/></g></svg><div><h1>Le monde aujourd'hui</h1><div class="d"><span id="upd">Instantané du samedi 5 décembre 2026</span> · Bruxelles</div></div></div>
+    <div class="mast"><div class="brand"><svg viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke="#feb84b" stroke-width="6"><path d="M14 30h68v62a10 10 0 0 1-10 10H24a10 10 0 0 1-10-10z"/><path d="M82 50h14v42a10 10 0 0 1-10 10H72"/><circle cx="35" cy="52" r="11"/><path d="M24 52h22M35 41c-5 5-5 17 0 22M35 41c5 5 5 17 0 22"/><path d="M56 44h16M56 58h16M26 76h46M26 88h34"/></g><g stroke="#49b6c4" stroke-width="5"><path class="wv1" pathLength="1" d="M98 20a10 10 0 0 1 8 8"/><path class="wv2" pathLength="1" d="M98 8a22 22 0 0 1 20 20"/><circle cx="98" cy="28" r="1.5" fill="#49b6c4"/></g></svg><div><h1>Le monde aujourd'hui</h1><div class="d"><span id="upd">Instantané du samedi 5 décembre 2026</span> · Bruxelles</div></div></div>
       <div class="clocks" id="clocks" aria-label="Heures dans le monde"></div>
       <div class="hctl">
         <a class="om" href="https://skycrow2-cloud.github.io/our-meteo/" title="Our Météo"><svg viewBox="0 0 512 512" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke="#feb84b" stroke-width="34"><circle cx="300" cy="154" r="62"/><path d="M300 42v22M394 60l-16 16M412 154h-22M206 60l16 16"/><path d="M150 378h212a66 66 0 0 0 6-131 98 98 0 0 0-186-16 78 78 0 0 0-32 147z" fill="var(--field)"/></g><path d="M196 426l-12 22M258 426l-12 22M320 426l-12 22" stroke="#49b6c4" stroke-width="34"/></svg><span class="omt">Our Météo</span></a>
@@ -204,7 +204,7 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid var(--border)}
 .bar .wrap{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding-block:8px}
 .bar .chips+.chips{padding-left:14px;border-left:1px solid var(--border)}
-@media(max-width:700px){.bar .chips+.chips{padding-left:0;border-left:0}}
+.bar .chips+.chips{padding-left:0;border-left:0}
 .chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{flex:none}
 button,input{font:inherit;font-size:15px}
 .chips button{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 11px;font-size:14px;border:1px solid var(--border);background:var(--field);color:var(--ink);border-radius:8px;cursor:pointer}.chips button:hover{border-color:var(--acc)}
@@ -872,6 +872,14 @@ tick();setInterval(tick,1000);
 .zb button:hover,.seg button:hover{background:var(--panel)}
 }
 @media(prefers-reduced-motion:reduce){.om,.gear,.helpbtn,.zb button,.legbtn,.chips button,#follow,.rnav button,.x,.seg button,.crp button{transition:none}}
+</style>
+<style>
+/* Ondes bleues du logo : se dessinent à intervalle régulier */
+.brand .wv1,.brand .wv2{stroke-dasharray:1 2;animation:wave 7s ease-out infinite}
+.brand .wv2{animation-name:wave2}
+@keyframes wave{0%,4%{stroke-dashoffset:1.4}14%,100%{stroke-dashoffset:0}}
+@keyframes wave2{0%,12%{stroke-dashoffset:1.4}24%,100%{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.brand .wv1,.brand .wv2{animation:none}}
 </style>
 <script>
 {const d=new Date(),h=location.hash,m=d.getMonth(),j=d.getDate();
