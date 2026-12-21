@@ -860,6 +860,19 @@ tick();setInterval(tick,1000);
 @keyframes tw{to{opacity:.35;transform:scale(.7) rotate(20deg)}}
 @media(prefers-reduced-motion:reduce){#fetemsg,#fetemsg .t,#fetemsg .d svg{animation:none}}
 </style>
+<style>
+/* Effet 3D au survol des boutons (comme Our Météo) */
+.om,.gear,.helpbtn,.zb button,.legbtn,.chips button,#follow,.rnav button,.x,.seg button,.crp button{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease,background .2s ease}
+@media(hover:hover){
+.zb,.seg{overflow:visible}.zb button:first-child{border-radius:9px 9px 0 0}.zb button:last-child{border-radius:0 0 9px 9px}.seg button:first-child{border-radius:7px 0 0 7px}.seg button:last-child{border-radius:0 7px 7px 0}
+.chips{padding-top:4px;margin-top:-4px}
+.om:hover,.gear:hover,.helpbtn:hover,.zb button:hover,.legbtn:hover,.chips button:hover,#follow:not(:disabled):hover,.rnav button:hover,.x:hover,.seg button:hover,.crp button:hover,
+.om:focus-visible,.gear:focus-visible,.helpbtn:focus-visible,.zb button:focus-visible,.legbtn:focus-visible,.chips button:focus-visible,#follow:focus-visible,.rnav button:focus-visible,.seg button:focus-visible{transform:perspective(400px) rotateX(8deg) translateY(-3px) scale(1.05);box-shadow:0 8px 14px -6px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.08);z-index:3}
+.chips button:hover,.zb button:hover,.seg button:hover,.crp button:hover,.rnav button:hover{position:relative}
+.zb button:hover,.seg button:hover{background:var(--panel)}
+}
+@media(prefers-reduced-motion:reduce){.om,.gear,.helpbtn,.zb button,.legbtn,.chips button,#follow,.rnav button,.x,.seg button,.crp button{transition:none}}
+</style>
 <script>
 {const d=new Date(),h=location.hash,m=d.getMonth(),j=d.getDate();
 const f=h==='#fete-noel'?'noel':h==='#fete-an'?'an':(m===11&&j===25)?'noel':(m===0&&j===1)?'an':null;
