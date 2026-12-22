@@ -48,7 +48,7 @@ python3 -I tools/photos.py news.json photos db 20
 - Le script ajoute `photo` (clé), `photo_by` (auteur · licence) et `photo_url` (page Commons) à l'info,
   écrit `photos/<clé>.webp` (GitHub Pages) et `db/<clé>.json` (document `photos/<clé>` de la base de la page Claude,
   qui ne peut afficher que ses propres images).
-- `photos/index.json` garde les photos déjà trouvées : une même requête n'est cherchée qu'une fois.
+- `photos/index.json` garde les photos déjà trouvées : une requête sans résultat est retentée après 3 jours, 5 au plus par passage.
 - Wikimedia limite le débit : le dernier argument est un budget en minutes ; les infos restantes sont complétées au passage suivant.
 
 ## Logos des sujets suivis
