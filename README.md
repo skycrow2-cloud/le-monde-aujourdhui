@@ -12,6 +12,7 @@ Page d'actualité mondiale sur une carte, dans le style d'[Our Météo](https://
 - Bandeau FLASH défilant, 12 horloges mondiales, repères de marchés, agenda.
 - Drapeaux des pays concernés pour chaque info.
 - Presse locale proposée automatiquement pour le pays choisi (⚙ › Vue par défaut).
+- Bouton « Rafraîchir les news » : sur Claude, lance la tâche de rafraîchissement (connecteur Claude Code Remote, suivi dans le document `refresh/status`) ; sur GitHub Pages et Android, recharge `news.json`.
 - Thèmes clair, gris et sombre.
 
 ## Données

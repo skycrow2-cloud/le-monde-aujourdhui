@@ -68,6 +68,8 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .om{white-space:nowrap;display:inline-flex;justify-content:center;width:44px;padding:0!important;align-items:center;gap:8px;min-height:42px;padding:0 14px 0 10px;border:1px solid var(--border);border-radius:8px;background:var(--field);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}.om:hover,.gear:hover{border-color:var(--acc)}.om svg{width:26px;height:26px}
 .gear{display:inline-grid;place-items:center;width:44px;min-height:42px;padding:0;border:1px solid var(--border);border-radius:8px;background:var(--field);color:var(--acc);cursor:pointer}.gear svg{width:21px;height:21px;transition:transform .4s}.gear[aria-expanded=true] svg{transform:rotate(60deg)}
 .setpop{position:absolute;right:0;top:calc(100% + 6px);z-index:50;width:min(320px,92vw);padding:14px;background:var(--glass-strong);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border:1px solid var(--glass-border);border-radius:12px;box-shadow:var(--shadow);max-height:calc(100dvh - 80px);overflow-y:auto;overscroll-behavior:contain}
+.rfb.busy{border-color:var(--acc)}.rfb.busy svg{animation:rfs 1.1s linear infinite}@keyframes rfs{to{transform:rotate(360deg)}}
+.rft{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:150;width:max-content;max-width:min(440px,calc(100vw - 24px));box-sizing:border-box;padding:10px 14px;font-size:14px;line-height:1.4;background:var(--panel);color:var(--ink);border:1px solid var(--acc);border-radius:10px;box-shadow:var(--shadow)}.rft a{color:var(--acc2);font-weight:600}
 .setpop h3{font-size:17px;color:var(--acc);margin-bottom:4px}.setpop .lbl{display:block;font-size:13px;color:var(--mut);margin:12px 0 6px}
 .setpop select{width:100%;min-height:42px;padding:0 10px;font:inherit;font-size:16px;border:1px solid var(--border);border-radius:8px;background:var(--field);color:var(--ink)}
 .seg{display:inline-flex;border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--field)}.seg button{min-height:38px;padding:0 11px;font:inherit;font-size:13px;border:0;background:transparent;color:var(--mut);cursor:pointer}.seg button+button{border-left:1px solid var(--border)}.seg button[aria-pressed=true]{background:var(--acc-soft);color:var(--acc);font-weight:700}
@@ -81,6 +83,7 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
 @media(max-width:1240px){.mast h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mast .d{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.brand>div{min-width:0}
  .om,.gear{min-height:34px;width:34px;padding:0;justify-content:center}.om .omt{display:none!important}.om svg{width:22px;height:22px}.gear svg{width:18px;height:18px}}
 @media(max-width:1500px) and (min-width:901px){.omt{display:none}.om{padding:0 9px}}
+@media(max-width:480px){.mast{column-gap:8px}.mast .brand{gap:7px}.mast .brand svg{width:46px}.mast .hctl{gap:5px}.mast h1{font-size:clamp(14.5px,4.3vw,18px)!important;overflow:visible!important}.mast .d{white-space:normal!important;font-size:11px;line-height:1.25}}
 @media(max-width:640px){.clocks{grid-template-columns:repeat(6,minmax(0,1fr))}}
 .ck{text-align:center}
 .ck svg{width:36px;height:36px;display:block;margin:0 auto}
@@ -112,6 +115,7 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
       <div class="clocks" id="clocks" aria-label="Heures dans le monde"></div>
       <div class="hctl">
         <a class="om" href="https://skycrow2-cloud.github.io/our-meteo/" title="Our Météo"><svg viewBox="0 0 512 512" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke="#feb84b" stroke-width="34"><circle cx="300" cy="154" r="62"/><path d="M300 42v22M394 60l-16 16M412 154h-22M206 60l16 16"/><path d="M150 378h212a66 66 0 0 0 6-131 98 98 0 0 0-186-16 78 78 0 0 0-32 147z" fill="var(--field)"/></g><path d="M196 426l-12 22M258 426l-12 22M320 426l-12 22" stroke="#49b6c4" stroke-width="34"/></svg><span class="omt">Our Météo</span></a>
+        <button class="gear rfb" id="rfb" type="button" aria-label="Rafraîchir les news" title="Rafraîchir les news"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4.2L3.5 9"/><path d="M3.5 4v5h5"/><path d="M4 13a8 8 0 0 0 14.3 4.2l2.2-2.2"/><path d="M20.5 20v-5h-5"/></svg></button>
         <button class="gear" id="gear" type="button" aria-label="Options" aria-expanded="false" aria-controls="setpop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
         <div class="setpop" id="setpop" hidden>
           <h3>Options</h3>
@@ -126,6 +130,7 @@ svg.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-wid
       </div></div>
   </div>
 
+<div class="rft" id="rft" role="status" hidden></div>
 <style>
 .mapzone{padding-bottom:20px}
 
@@ -226,6 +231,7 @@ button,input{font:inherit;font-size:15px}
   <div class="hlpc">
     <h4>La page</h4>
     <p>Les infos sont mises à jour chaque matin vers 7 h&nbsp;: actualité mondiale, presse belge et liégeoise, et vos sujets suivis. Chaque info renvoie à sa source : double-cliquez (ou touchez deux fois) une info pour l’ouvrir.</p>
+    <p>Le bouton aux deux flèches, en haut à droite, lance une nouvelle recherche&nbsp;: les infos trouvées s'affichent toutes seules après quelques minutes. Sur la version GitHub et dans l'appli Android, il recharge seulement les dernières infos publiées.</p>
     <h4>Bandeau FLASH</h4>
     <p>Tout en haut, les infos importantes défilent. Survolez-le pour le mettre en pause&nbsp;; touchez une info pour la voir sur la carte.</p>
     <h4>La carte</h4>
@@ -740,10 +746,37 @@ window.addEventListener('pageshow',e=>{if(e.persisted)reloadNews()});
   const snap=await DB.doc('news/current').get();clearTimeout(t);const d=val(snap);
   if(d&&Array.isArray(d.items)&&d.items.length){LIVE=d;applyLive()}else fileNews();
   DB.doc('logos/index').get().then(x=>{const v=val(x);if(v&&v.items&&typeof v.items==='object'){for(const[k,o]of Object.entries(v.items))if(o&&typeof o.d==='string'&&/^data:image\/(png|webp|jpeg);base64,[A-Za-z0-9+\/=]+$/.test(o.d))LOGOS[k]={f:o.d,n:String(o.n||k).slice(0,40)};render()}}).catch(()=>{});
+  DB.doc('refresh/status').get().then(x=>{if(!RF.job)rfResume(val(x))}).catch(()=>{});
   const ps=await DB.doc('prefs/main').get();const p=val(ps)||{};
   if(Array.isArray(p.subjects))p.subjects.filter(x=>typeof x==='string').forEach(k=>{if(!SUBS.some(x=>norm(x)===norm(k)))SUBS.push(k.slice(0,40))});
   if(!DEF&&typeof p.def==='string'){DEF=p.def;if(W){buildDef(W);applyDef()}}
   saveSubs();render()}catch(e){}})();
+/* bouton « Rafraîchir » : sur Claude, lance la tâche de recherche puis attend son résultat ; ailleurs, relit news.json */
+const RF={srv:'Claude Code Remote',task:'trig_01V88atgpZgADsLB82A9GL9d',max:15*60e3,job:null,t:0};
+function rfSay(m,link){const b=$('rft');b.textContent=m;if(link){const a=document.createElement('a');a.href='https://claude.ai/artifact/LctBWk823MsMYyhfAX8zdo';a.target='_blank';a.rel='noopener';a.textContent='Ouvrir sur Claude';b.append(' ',a)}b.hidden=false;clearTimeout(rfSay.t);rfSay.t=setTimeout(()=>{b.hidden=true},link?12000:9000)}
+function rfBusy(job){RF.job=job;const b=$('rfb'),l=job?'Recherche de news en cours':'Rafraîchir les news';b.classList.toggle('busy',!!job);b.setAttribute('aria-label',l);b.title=l;clearTimeout(RF.t);if(job)RF.t=setTimeout(rfPoll,15000)}
+const rfHour=()=>{const d=new Date(LIVE&&LIVE.updated||NaN);return isNaN(d)?'':' (mises à jour à '+d.toLocaleTimeString('fr-BE',{hour:'2-digit',minute:'2-digit'})+')'};
+async function rfPoll(){const job=RF.job;if(!job)return;try{const s=val(await DB.doc('refresh/status').get());
+    if(s&&s.id===job.id&&s.state==='done'){await reloadNews();rfBusy(null);rfSay(LIVE&&LIVE.updated!==job.from?'Les nouvelles infos sont affichées.':'Recherche terminée : rien de nouveau d\'important.');return}}catch(e){}
+  if(Date.now()-job.at>RF.max){await reloadNews();rfBusy(null);rfSay('La recherche n\'a pas donné de réponse. Les dernières infos connues sont affichées'+rfHour()+'.');return}
+  if(RF.job===job)RF.t=setTimeout(rfPoll,15000)}
+const RFERR={needs_reauth:'Reconnectez « Claude Code Remote » dans Claude › Paramètres › Connecteurs, puis réessayez.',server_not_connected:'Le connecteur « Claude Code Remote » n\'est pas disponible ici : la recherche ne peut pas être lancée.',not_in_manifest:'La page n\'a pas l\'autorisation de lancer la recherche.',approval_required:'Lancement non autorisé. Touchez à nouveau le bouton et acceptez la demande.',consent_required:'Lancement non autorisé. Touchez à nouveau le bouton et acceptez la demande.',blocked_by_policy:'Le lancement est bloqué par les réglages du compte.',cancelled:'Lancement annulé.'};
+async function rfRun(){if(RF.job){rfSay('Recherche en cours, les infos s\'afficheront toutes seules.');return}
+  const b=$('rfb');b.disabled=true;b.classList.add('busy');
+  try{const mcp=DB&&window.claude&&claude.use?await claude.use('mcp'):null;await reloadNews();
+    if(!mcp){rfBusy(null);rfSay('Dernières infos rechargées'+rfHour()+'.'+(DB?' La recherche ne peut pas être lancée ici.':' Pour lancer une nouvelle recherche :'),!DB);return}
+    const s=val(await DB.doc('refresh/status').get().catch(()=>null));
+    if(rfResume(s)){rfSay('Une recherche est déjà en cours.');return}
+    const job={id:Date.now().toString(36)+Math.random().toString(36).slice(2,8),at:Date.now(),from:LIVE&&LIVE.updated||''};
+    const put=state=>DB.doc('refresh/status').set({id:job.id,state,at:new Date(job.at).toISOString(),from:job.from});
+    await put('running');
+    try{await mcp.callTool(RF.srv,'fire_trigger',{trigger_id:RF.task,text:'Lancement par le bouton « Rafraîchir les news » de la page. Fais ta mise à jour habituelle. À la toute fin, même s\'il n\'y a rien de nouveau ou en cas d\'échec, écris avec db_write (op "set") le document refresh/status de la page : {"id":"'+job.id+'","state":"done","at":"<maintenant, ISO 8601>"}. La page attend ce document pour afficher le résultat.'},{cache:false})}
+    catch(e){const c=e&&e.code;if(c!=='server_unavailable'&&c!=='upstream_error'){put('error').catch(()=>{});rfBusy(null);rfSay(RFERR[c]||'La recherche n\'a pas pu être lancée. Réessayez plus tard.');return}
+      rfBusy(job);rfSay('Pas de confirmation du lancement. La page surveille quand même l\'arrivée de nouvelles infos.');return}
+    rfBusy(job);rfSay('Recherche lancée. Les nouvelles infos s\'afficheront ici dans quelques minutes.')
+  }catch(e){rfBusy(null);rfSay('La recherche n\'a pas pu être lancée. Réessayez plus tard.')}finally{b.disabled=false}}
+function rfResume(s){const at=s&&s.state==='running'?Date.parse(s.at):NaN;if(isNaN(at)||Date.now()-at>RF.max)return false;rfBusy({id:s.id,at,from:s.from||''});return true}
+$('rfb').addEventListener('click',rfRun);
 function pushPrefs(){if(!DB)return;try{DB.doc('prefs/main').set({subjects:SUBS,def:DEF||'',city:'Liège',updated:new Date().toISOString()})}catch(e){}}
 function atPin(k){const a=N.filter(n=>n[6]===k),t=a.filter(n=>thOk(n[1]));return t.length?t:a}
 function pinTip(k){const its=atPin(k);const sh=its.slice(0,5);
