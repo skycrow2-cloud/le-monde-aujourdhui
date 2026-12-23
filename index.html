@@ -760,7 +760,7 @@ async function rfPoll(){const job=RF.job;if(!job)return;try{const s=val(await DB
     if(s&&s.id===job.id&&s.state==='done'){await reloadNews();rfBusy(null);rfSay(LIVE&&LIVE.updated!==job.from?'Les nouvelles infos sont affichées.':'Recherche terminée : rien de nouveau d\'important.');return}}catch(e){}
   if(Date.now()-job.at>RF.max){await reloadNews();rfBusy(null);rfSay('La recherche n\'a pas donné de réponse. Les dernières infos connues sont affichées'+rfHour()+'.');return}
   if(RF.job===job)RF.t=setTimeout(rfPoll,15000)}
-const RFERR={needs_reauth:'Reconnectez « Claude Code Remote » dans Claude › Paramètres › Connecteurs, puis réessayez.',server_not_connected:'Le connecteur « Claude Code Remote » n\'est pas disponible ici : la recherche ne peut pas être lancée.',not_in_manifest:'La page n\'a pas l\'autorisation de lancer la recherche.',approval_required:'Lancement non autorisé. Touchez à nouveau le bouton et acceptez la demande.',consent_required:'Lancement non autorisé. Touchez à nouveau le bouton et acceptez la demande.',blocked_by_policy:'Le lancement est bloqué par les réglages du compte.',cancelled:'Lancement annulé.'};
+const RFERR={needs_reauth:'Reconnectez « Claude Code Remote » dans Claude › Paramètres › Connecteurs, puis réessayez.',server_not_connected:'Le connecteur « Claude Code Remote » n\'est pas disponible ici : la recherche ne peut pas être lancée.',not_in_manifest:'La page n\'a pas l\'autorisation de lancer la recherche.',approval_required:'Lancement non autorisé. Touchez à nouveau le bouton et acceptez la demande.',consent_required:'Lancement non autorisé. Touchez à nouveau le bouton et acceptez la demande.',blocked_by_policy:'Le lancement est bloqué par les réglages du compte.',selection_required:'Plusieurs connecteurs « Claude Code Remote » existent : choisissez celui à utiliser quand Claude le demande.',cancelled:'Lancement annulé.'};
 async function rfRun(){if(RF.job){rfSay('Recherche en cours, les infos s\'afficheront toutes seules.');return}
   const b=$('rfb');b.disabled=true;b.classList.add('busy');
   try{const mcp=DB&&window.claude&&claude.use?await claude.use('mcp'):null;await reloadNews();
@@ -768,13 +768,14 @@ async function rfRun(){if(RF.job){rfSay('Recherche en cours, les infos s\'affich
     const s=val(await DB.doc('refresh/status').get().catch(()=>null));
     if(rfResume(s)){rfSay('Une recherche est déjà en cours.');return}
     const job={id:Date.now().toString(36)+Math.random().toString(36).slice(2,8),at:Date.now(),from:LIVE&&LIVE.updated||''};
-    const put=state=>DB.doc('refresh/status').set({id:job.id,state,at:new Date(job.at).toISOString(),from:job.from});
+    const put=(state,err)=>DB.doc('refresh/status').set({id:job.id,state,at:new Date(job.at).toISOString(),from:job.from,...(err?{err}:{})});
     await put('running');
     try{await mcp.callTool(RF.srv,'fire_trigger',{trigger_id:RF.task,text:'Lancement par le bouton « Rafraîchir les news » de la page. Fais ta mise à jour habituelle. À la toute fin, même s\'il n\'y a rien de nouveau ou en cas d\'échec, écris avec db_write (op "set") le document refresh/status de la page : {"id":"'+job.id+'","state":"done","at":"<maintenant, ISO 8601>"}. La page attend ce document pour afficher le résultat.'},{cache:false})}
-    catch(e){const c=e&&e.code;if(c!=='server_unavailable'&&c!=='upstream_error'){put('error').catch(()=>{});rfBusy(null);rfSay(RFERR[c]||'La recherche n\'a pas pu être lancée. Réessayez plus tard.');return}
+    catch(e){const c=e&&e.code;if(c!=='server_unavailable'&&c!=='upstream_error'){const m=String(e&&e.message||e||'').slice(0,600);let srv='';try{srv=JSON.stringify((await mcp.listTools()).servers.map(x=>[x.server,x.authStatus,x.tools.map(t=>t.name)])).slice(0,600)}catch(_){}
+      put('error',{code:String(c||''),message:m,servers:srv}).catch(()=>{});rfBusy(null);rfSay(RFERR[c]||'La recherche n\'a pas pu être lancée. Cause : '+(m||c||'inconnue').slice(0,160));return}
       rfBusy(job);rfSay('Pas de confirmation du lancement. La page surveille quand même l\'arrivée de nouvelles infos.');return}
     rfBusy(job);rfSay('Recherche lancée. Les nouvelles infos s\'afficheront ici dans quelques minutes.')
-  }catch(e){rfBusy(null);rfSay('La recherche n\'a pas pu être lancée. Réessayez plus tard.')}finally{b.disabled=false}}
+  }catch(e){rfBusy(null);rfSay('La recherche n\'a pas pu être lancée. Cause : '+String(e&&(e.message||e.code)||e||'inconnue').slice(0,160))}finally{b.disabled=false}}
 function rfResume(s){const at=s&&s.state==='running'?Date.parse(s.at):NaN;if(isNaN(at)||Date.now()-at>RF.max)return false;rfBusy({id:s.id,at,from:s.from||''});return true}
 $('rfb').addEventListener('click',rfRun);
 function pushPrefs(){if(!DB)return;try{DB.doc('prefs/main').set({subjects:SUBS,def:DEF||'',city:'Liège',updated:new Date().toISOString()})}catch(e){}}
