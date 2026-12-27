@@ -39,7 +39,8 @@
 },
 "f42ba16615dd": {
 "q": "Strait of Hormuz",
-"none": true
+"by": "MODIS Land Rapid Response Team, NASA GSFC · Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg"
 },
 "8dfe17c1ee84": {
 "q": "Baghdad Iraq",
@@ -1309,5 +1310,35 @@
 "q": "Gallabat Sudan",
 "by": "Bawden, Edward · Public domain",
 "url": "https://commons.wikimedia.org/wiki/File:The_Mt_Officer_-_1st_Bn,_Essex_Regt,_at_Gallabat_Art.IWMARTLD1034.jpg"
+},
+"008ea0f270d8": {
+"q": "Canis lupus",
+"by": "User:Mas3cf · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg"
+},
+"08fa61b024cf": {
+"q": "Kabul",
+"by": "Weaveravel · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Kabul,_Afghanistan_view.jpg"
+},
+"c89c9b9a2009": {
+"q": "Bazar de l'Hôtel de Ville",
+"by": "Chabe01 · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Bazar_H%C3%B4tel_Ville_-_Paris_IV_(FR75)_-_2020-09-30_-_3.jpg"
+},
+"de1888bf426b": {
+"q": "Eupen",
+"by": "DimiTalen · CC0",
+"url": "https://commons.wikimedia.org/wiki/File:Evening_view_of_Sankt_Nikolaus_from_Loten,_Eupen,_2023.jpg"
+},
+"4d4799878c0c": {
+"q": "Electricity meter",
+"by": "Greg Goebel from Loveland CO, USA · CC BY-SA 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Yipwm_1b_(7691592010).jpg"
+},
+"dfe56bd2a3e0": {
+"q": "Havana",
+"by": "RenaatPeeters · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg"
 }
 }
