@@ -1154,7 +1154,8 @@
 },
 "84972cfdc31f": {
 "q": "Gaza City",
-"none": true
+"by": "Jaber Jehad Badwan · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Images_of_war_23-25_from_Gaza,_by_Jaber_Badwen,_IMG_6315.jpg"
 },
 "7bc6ce7c5f44": {
 "q": "Tehran",
@@ -1225,5 +1226,20 @@
 "q": "Krymsk",
 "by": "NASA · Public domain",
 "url": "https://commons.wikimedia.org/wiki/File:KRYMSK,_KRASNODAR_REGION.jpg"
+},
+"67376d71abc4": {
+"q": "Belgrade National Assembly",
+"by": "Pudelek (Marcin Szala) · CC BY-SA 3.0 rs",
+"url": "https://commons.wikimedia.org/wiki/File:National_Assembly_of_Serbia_building_(by_Pudelek).JPG"
+},
+"847033943247": {
+"q": "Fibre optic cable",
+"by": "Hustvedt · CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Fiber_optic_illuminated.jpg"
+},
+"b8342b36afd1": {
+"q": "Hôpital Erasme",
+"by": "Goris · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:H%C3%B4pital_Erasme_Haupteingang.jpg"
 }
 }
