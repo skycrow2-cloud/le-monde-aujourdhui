@@ -52,7 +52,8 @@
 },
 "17da950965e7": {
 "q": "Sheikh Hasina",
-"none": true
+"by": "Press Information Department · Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_(PID-0011626)_(cropped).jpg"
 },
 "85e9d1fb8a46": {
 "q": "Sanam Luang Bangkok",
@@ -1038,7 +1039,8 @@
 },
 "f314c769d99d": {
 "q": "Zaporizhzhia",
-"none": true
+"by": "Alexey Tolmachov · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg"
 },
 "ed5a9b772eaa": {
 "q": "Mohsen Rezaei",
@@ -1297,5 +1299,15 @@
 "q": "Veurne",
 "by": "Bart Seys · CC BY-SA 4.0",
 "url": "https://commons.wikimedia.org/wiki/File:Veurne_skyline.jpg"
+},
+"e7edd7ba20c6": {
+"q": "Taiz",
+"by": "المصور أنس الحاج · CC BY-SA 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Taiz_(15182373707)_(retouched).jpg"
+},
+"3c93fe1b6597": {
+"q": "Gallabat Sudan",
+"by": "Bawden, Edward · Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:The_Mt_Officer_-_1st_Bn,_Essex_Regt,_at_Gallabat_Art.IWMARTLD1034.jpg"
 }
 }
