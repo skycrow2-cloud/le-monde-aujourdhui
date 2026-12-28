@@ -788,7 +788,8 @@
 },
 "a3c2f40251c8": {
 "q": "Azadi Tower Tehran",
-"none": true
+"by": "Laurens R. Krol · CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:2018-09-26_Iran,_Tehran,_Azadi_Tower_(2).jpg"
 },
 "226eed2ee898": {
 "q": "Basra Iraq",
@@ -1451,5 +1452,20 @@
 "q": "Anwar Ibrahim",
 "by": "Cabinet Public Relations Office of the Cabinet Secretariat · CC BY 4.0",
 "url": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim_in_June_2026.jpg"
+},
+"6440dcec8bfe": {
+"q": "Georgetown Guyana",
+"by": "David Stanley · CC BY 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Guyana_Parliament_Building.jpg"
+},
+"c80cd3d109a7": {
+"q": "Finnish Air Force F/A-18 Hornet",
+"by": "Julian Herzog (Website) · CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_McDonnell_Douglas_FA-18C_Hornet_HN-442_Royal_International_Air_Tattoo_2025_01.jpg"
+},
+"41bd4280793a": {
+"q": "Vladimir Putin",
+"by": "Kremlin.ru · CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(3x4_cropped;_Rule_of_thirds).jpg"
 }
 }
