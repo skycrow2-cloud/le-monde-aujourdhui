@@ -486,7 +486,8 @@
 },
 "b553cc6a9851": {
 "q": "Casa de Nariño Bogotá",
-"none": true
+"by": "EEIM · CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Casa_de_Nari%C3%B1o_Bogot%C3%A1_abril_2017.jpg"
 },
 "45b63c598e8c": {
 "q": "Googleplex",
@@ -898,7 +899,8 @@
 },
 "f06283a036a0": {
 "q": "Emmanuel Macron",
-"none": true
+"by": "Nebojša Tejić · Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg"
 },
 "ecd300f37236": {
 "q": "Abbas Araghchi",
@@ -1577,5 +1579,20 @@
 "q": "Kashim Shettima",
 "by": "Opeyemi Adelani · CC BY-SA 4.0",
 "url": "https://commons.wikimedia.org/wiki/File:Kashim_Shettima_office_portrait.jpg"
+},
+"b92b91723765": {
+"q": "Country Fire Authority truck Victoria Australia",
+"by": "Bidgee · CC BY-SA 3.0 au",
+"url": "https://commons.wikimedia.org/wiki/File:CFA_Lara_Tanker_1_Iveco_Eurocargo_on_display_at_the_2025_Australian_International_Airshow.jpg"
+},
+"ec2f777b551f": {
+"q": "Constitutional Court of Korea Seoul",
+"by": "User:Gs30ng · CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Lacebark_pine_-_Jaedong,_Seoul,_South_Korea.jpg"
+},
+"8900a0db28b9": {
+"q": "Canary Wharf London",
+"by": "King of Hearts · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Canary_Wharf_from_Limehouse_London_June_2016_HDR.jpg"
 }
 }

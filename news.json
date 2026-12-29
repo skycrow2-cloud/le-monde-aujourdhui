@@ -1,1 +1,1093 @@
-{"items": [{"city": "Bruxelles", "date": "28 déc.", "flags": ["be"], "flash": true, "lat": 50.846, "lead": false, "local": true, "lon": 4.366, "pq": "Bart De Wever", "region": "Europe", "source": "https://www.rtbf.be/article/chute-du-gouvernement-bart-de-wever-soumet-une-nouvelle-proposition-a-vooruit-11835506", "summary": "Selon Het Laatste Nieuws, les mesures sur l'index et les allocations seraient atténuées, et la TVA sur les produits de luxe passerait à 22 %. Vooruit n'aurait pas encore formellement refusé.", "theme": "Politique", "title": "De Wever soumet une nouvelle proposition à Vooruit"}, {"city": "La Havane", "date": "28 déc.", "flags": ["cu", "us"], "flash": true, "lat": 23.146, "lead": false, "local": false, "lon": -82.388, "pq": "Miguel Díaz-Canel", "region": "Amériques", "source": "https://www.arabnews.com/world/nobody-here-surrenders-damn-it-cuban-leader-says-after-us-attack-3018105", "summary": "Devant des milliers de personnes réunies à La Havane, le président Miguel Díaz-Canel dément les discussions annoncées par Trump avec Marco Rubio.", "theme": "Politique", "title": "Cuba refuse de négocier « sous la pression »", "photo": "d23b1d622ef4", "photo_by": "El divo de placetas · CC BY-SA 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg"}, {"city": "New York", "date": "28 déc.", "flags": ["un", "ru", "cn"], "flash": true, "lat": 40.75, "lead": false, "local": false, "lon": -73.97, "pq": "António Guterres", "region": "Amériques", "source": "https://www.arabnews.com/world/un-security-council-to-hold-emergency-meeting-on-cuba-on-tuesday-3018103", "summary": "La réunion d'urgence a été demandée par la Russie, la Chine et Cuba. António Guterres juge les frappes américaines contraires au droit international.", "theme": "Politique", "title": "Cuba : le Conseil de sécurité se réunit mardi à 16 h", "photo": "1da24fe9a095", "photo_by": "U.S. Department of State from United States · Public domain", "photo_url": "https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_Guterres_United_Nations_Secretary-General_in_2024_(cropped).jpg"}, {"city": "Gaza", "date": "28 déc.", "flags": ["ps", "il"], "flash": true, "lat": 31.5, "lead": false, "local": false, "lon": 34.46, "pq": "Gaza City skyline", "region": "Moyen-Orient", "source": "https://www.arabnews.com/middle-east/gaza-death-toll-reaches-75000-health-ministry-says-3018039", "summary": "Ce chiffre du ministère de la Santé de Gaza, qui ne distingue pas civils et combattants, inclut 1 850 personnes tuées depuis le cessez-le-feu d'octobre 2025.", "theme": "Conflits", "title": "Gaza : le bilan atteint 75 000 morts"}, {"city": "Alamar", "date": "28 déc.", "flags": ["cu"], "flash": false, "lat": 23.16, "lead": false, "local": false, "lon": -82.28, "pq": "Manuel Cuesta Morúa", "region": "Amériques", "source": "https://www.riotimesonline.com/cuba-detains-dissident-cuesta-morua-after-us-strike/", "summary": "Il a été emmené de son domicile lundi, après les frappes américaines. Son mouvement ignore où il est détenu et aucun motif n'a été donné.", "theme": "Politique", "title": "Cuba : l'opposant Manuel Cuesta Morúa arrêté"}, {"city": "Sugny", "date": "28 déc.", "flags": ["be"], "flash": true, "lat": 49.82, "lead": false, "local": true, "lon": 4.9, "pq": "Vresse-sur-Semois", "region": "Europe", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/rejet-du-projet-de-prison-a-vresse-sur-semois-le-bourgmestre-annonce-aller-en-appel-FVQ7A36745E77EI5VXZGK2EMKE/", "summary": "La Wallonie a refusé le permis, invoquant la mobilité et l'état des voiries. Pour le bourgmestre Arnaud Allard, le projet n'est pas enterré et plus de 300 emplois sont en jeu.", "theme": "Politique", "title": "Prison de Vresse-sur-Semois : la commune ira en appel du refus"}, {"city": "Washington", "date": "28 déc.", "flags": ["us", "cu"], "flash": false, "lat": 38.9, "lead": false, "local": false, "lon": -77.04, "pq": "Hakeem Jeffries", "region": "Amériques", "source": "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/amp/", "summary": "Hakeem Jeffries annonce pour la semaine prochaine une résolution à la Chambre, où son parti reprend la majorité. Les sénateurs démocrates préparent leur propre texte.", "theme": "Politique", "title": "Cuba : les démocrates veulent bloquer de nouvelles frappes", "photo": "7f39fab30a34", "photo_by": "Office of Representative Hakeem Jeffries · Public domain", "photo_url": "https://commons.wikimedia.org/wiki/File:Rep-Hakeem-Jeffries-Official-Portrait_(cropped).jpg"}, {"city": "Mouscron", "date": "28 déc.", "flags": ["be"], "flash": false, "lat": 50.745, "lead": false, "local": true, "lon": 3.21, "pq": "Mouscron Grand-Place", "region": "Europe", "source": "https://www.lavenir.net/regions/wallonie-picarde/mouscron/2026/12/28/mouscron-une-camionnette-sest-encastree-dans-la-facade-du-nano-ce-lundi-soir-photos-X7HISSWUQBGIDJ7LRQQRHDROWU/", "summary": "Le véhicule est monté sur le trottoir lundi soir, rue de Courtrai, avant de s'encastrer dans l'établissement. Le conducteur a été interpellé et la police cherche des témoins.", "theme": "Société", "title": "Mouscron : une camionnette finit dans la vitrine du Nano"}, {"city": "Elzendamme", "date": "28 déc.", "flags": ["be"], "flash": false, "lat": 50.93, "lead": false, "local": true, "lon": 2.71, "pq": "Pollinkhove", "region": "Europe", "source": "https://focus-wtv.be/nieuws/n8-afgesloten-na-dodelijk-ongeval-in-elzendamme", "summary": "Le conducteur de la voiture, probablement français, est décédé lundi soir sur la N8 à Elzendamme, entre Ypres et Furnes.", "theme": "Société", "title": "Flandre occidentale : un mort dans une collision avec un camion", "photo": "b1a105a47494", "photo_by": "User:LimoWreck · CC BY-SA 3.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Elzendamme_-_Stenen_Brug_2.jpg"}, {"city": "Gusau", "date": "27 déc.", "flags": ["ng"], "flash": false, "lat": 12.17, "lead": false, "local": false, "lon": 6.66, "pq": "Kashim Shettima", "region": "Afrique", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/des-bandits-ont-tue-21-personnes-dans-le-nord-ouest-du-nigeria-O4TBLL3KRFBEJDKQU7ZYET3GRU/", "summary": "Des hommes armés ont attaqué dimanche Tungar Sakke, dans le nord-ouest, selon des rescapés. Le vice-président tenait un meeting dans la région le lendemain.", "theme": "Conflits", "title": "Nigeria : 21 morts dans l'attaque d'un village", "photo": "d6e9798ab8f8", "photo_by": "Opeyemi Adelani · CC BY-SA 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Kashim_Shettima_office_portrait.jpg"}, {"city": "Taipei", "date": "28 déc.", "flags": ["tw", "us", "cn"], "flash": false, "lat": 25.04, "lead": false, "local": false, "lon": 121.51, "pq": "Taipei skyline", "region": "Asie", "source": "https://www.cp24.com/news/world/2026/12/28/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/", "summary": "Selon Axios, il aurait jugé une attaque chinoise « inévitable » devant des élus républicains. Taipei dénonce de « fausses déclarations ».", "theme": "Politique", "title": "Taïwan rejette des propos prêtés à Trump sur une invasion"}, {"city": "Paris", "date": "28 déc.", "flags": ["us", "fr"], "flash": false, "lat": 48.87, "lead": false, "local": false, "lon": 2.34, "pq": "Palais Brongniart", "region": "Europe", "source": "https://www.boursorama.com/bourse/actualites/les-bourses-mondiales-sous-pression-le-dollar-en-hausse-apres-la-frappe-americaine-contre-cuba-09b6788e72940d7e47ae296868fcddac", "summary": "Le S&P 500 perd 0,16 % et le Nasdaq 0,38 % à la clôture, après les frappes sur Cuba. Le CAC 40 avait gagné 0,23 %, à 8 401 points.", "theme": "Économie", "title": "Bourses : Wall Street recule, Paris reste en hausse", "photo": "bed532eb6125", "photo_by": "Arthur Weidmann · CC BY-SA 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Palais_Brongniart_Facade.jpg"}, {"city": "Uccle", "date": "29 déc.", "flags": ["be"], "flash": false, "lat": 50.8, "lead": false, "local": true, "lon": 4.36, "pq": "High Fens Belgium winter", "region": "Europe", "source": "https://www.meteo.be/fr/meteo/previsions/meteo-pour-les-prochains-jours", "summary": "L'IRM prévoit de 4 à 11 °C, avec de faibles pluies possibles l'après-midi. De la neige ou de la neige fondante est attendue jeudi en Ardenne.", "theme": "Météo", "title": "Belgique : soleil le matin, nuages ensuite ce mardi"}, {"city": "Bruxelles", "date": "28 déc.", "flags": ["be", "cu", "us"], "flash": false, "lat": 50.84, "lead": false, "local": true, "lon": 4.37, "pq": "Embassy of the United States, Brussels", "region": "Europe", "source": "https://www.rtbf.be/article/attaque-contre-cuba-plusieurs-centaines-de-personnes-rassemblees-devant-l-ambassade-americaine-a-bruxelles-11835486", "summary": "Plusieurs centaines de personnes ont dénoncé lundi soir les frappes sur La Havane. Ecolo demande la convocation de l'ambassadeur Bill White.", "theme": "Politique", "title": "Cuba : rassemblement devant l'ambassade américaine à Bruxelles"}, {"city": "Riyad", "date": "28 déc.", "flags": ["sa"], "flash": false, "lat": 24.71, "lead": false, "local": false, "lon": 46.68, "pq": "Lorenzo Musetti", "region": "Moyen-Orient", "source": "https://tennismajors.com/atp/zverev-loses-to-djokovic-again-the-serbian-beats-the-world-no-1-and-meets-musetti-in-the-six-kings-slam-final-868563.html", "summary": "Au Six Kings Slam, Musetti a écarté Alcaraz 6-4, 7-5 et Djokovic a battu le numéro 1 mondial Zverev 6-3, 6-4.", "theme": "People", "title": "Tennis : finale Djokovic-Musetti mercredi à Riyad", "photo": "d17396209c83", "photo_by": "si.robi · CC BY-SA 2.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Musetti_MCM23_(11)_(52883593753).jpg"}, {"city": "Trenton", "date": "28 déc.", "flags": ["us"], "flash": false, "lat": 40.22, "lead": false, "local": false, "lon": -74.76, "pq": "Jersey Shore storm", "region": "Amériques", "source": "https://gothamist.com/news/nj-rivers-flooding-tens-of-thousands-without-power-in-monday-noreaster", "summary": "Des rafales ont atteint 120 km/h près d'Atlantic City et la rivière Passaic est en forte crue. L'état d'urgence devait être levé lundi à 19 h, heure locale.", "theme": "Météo", "title": "Tempête : près de 49 000 clients sans courant dans le New Jersey", "photo": "f15679bca785", "photo_by": "MODIS Land Rapid Response Team, NASA GSFC · Public domain", "photo_url": "https://commons.wikimedia.org/wiki/File:Powerful_Storm_Batters_the_United_States_(MODIS_2024-01-11).jpg"}, {"city": "La Havane", "date": "28 déc.", "flags": ["eu", "cu"], "flash": false, "lat": 22.99, "lead": false, "local": false, "lon": -82.41, "pq": "José Martí International Airport", "region": "Amériques", "source": "https://www.rtbf.be/article/le-survol-de-cuba-interdit-aux-compagnies-aeriennes-americaines-et-europeennes-11835334", "summary": "L'agence européenne de sécurité aérienne évoque un risque élevé à toutes les altitudes. Sa consigne vaut à ce stade jusqu'au 4 janvier.", "theme": "Conflits", "title": "L'Europe interdit à ses compagnies de survoler Cuba"}, {"city": "Téhéran", "date": "28 déc.", "flags": ["ir", "us"], "flash": false, "lat": 35.69, "lead": false, "local": false, "lon": 51.39, "pq": "Esmaeil Baqaei", "region": "Moyen-Orient", "source": "https://www.malaymail.com/news/world/2026/12/28/iran-confirms-receiving-us-message-seeking-direct-talks/248777", "summary": "Selon la presse américaine, la lettre est signée par J.D. Vance et Scott Bessent. Téhéran dénonce sa fuite comme une « guerre psychologique ».", "theme": "Politique", "title": "L'Iran confirme un message américain pour des négociations directes"}, {"city": "Bruxelles", "date": "28 déc.", "flags": ["be"], "flash": false, "lat": 50.85, "lead": false, "local": true, "lon": 4.35, "pq": "Brussels police", "region": "Europe", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/les-deux-policiers-bruxellois-interpelles-samedi-places-en-detention-preventive-FOFWKDUEX5H3ZGJWVTNZPHX6XI/", "summary": "Ils sont inculpés pour des faits commis dans l'exercice de leurs fonctions, selon le parquet de Bruxelles, qui n'en dit pas plus.", "theme": "Société", "title": "Bruxelles : deux policiers placés en détention préventive"}, {"city": "La Havane", "date": "28 déc.", "flags": ["cu", "us"], "flash": true, "lat": 23.13, "lead": true, "local": false, "lon": -82.38, "pq": "Miguel Díaz-Canel", "region": "Amériques", "source": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/", "summary": "Après la frappe sur La Havane, qui a fait un blessé selon Cuba, le ministre Bruno Rodriguez ordonne aux diplomates américains de partir. Les vols de retour de migrants sont suspendus.", "theme": "Politique", "title": "Cuba rompt ses relations diplomatiques avec Washington", "photo": "d23b1d622ef4", "photo_by": "El divo de placetas · CC BY-SA 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg"}, {"city": "La Havane", "date": "28 déc.", "flags": ["us", "cu"], "flash": true, "lat": 23.13, "lead": false, "local": false, "lon": -82.38, "pq": "Port of Havana", "region": "Amériques", "source": "https://www.lessentiel.lu/fr/story/les-usa-attaquent-cuba-trump-pret-a-negocier-avec-cuba-pendant-une-courte-periode-103692550", "summary": "Il se dit prêt à négocier « pendant une courte période », mais promet une attaque dévastatrice en cas de riposte. Des avions militaires américains restent en vol près de l'île.", "theme": "Conflits", "title": "Cuba : Trump menace d'« aller jusqu'au bout »", "photo": "5098e286f310", "photo_by": "U.S. Government, NASA - Upload User:Shaka · Public domain", "photo_url": "https://commons.wikimedia.org/wiki/File:La_Habana_Nasa.jpg"}, {"city": "Bruxelles", "date": "28 déc.", "flags": ["be"], "flash": true, "lat": 50.85, "lead": false, "local": true, "lon": 4.35, "pq": "Trottinette électrique", "region": "Europe", "source": "https://bx1.be/categories/mobilite/les-trottinettes-partagees-disparaissent-des-rues-de-bruxelles/", "summary": "Bolt et Dott doivent retirer leurs engins, interdits notamment en raison des accidents. Les vélos partagés restent autorisés sous un régime transitoire jusqu'en mai 2028.", "theme": "Société", "title": "Bruxelles : fin des trottinettes partagées au 1er janvier"}, {"city": "Pyhäjärvi", "date": "28 déc.", "flags": ["fi", "ru"], "flash": true, "lat": 63.68, "lead": false, "local": false, "lon": 25.98, "pq": "Alexander Stubb", "region": "Europe", "source": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625", "summary": "Il a appelé le président Alexander Stubb pour évoquer une « défaillance technique » du missile abattu le 23 décembre. Helsinki poursuit son enquête et exige des explications complètes.", "theme": "Conflits", "title": "Missile en Finlande : Poutine invoque une panne", "photo": "e87e45df2c2f", "photo_by": "The White House · Public domain", "photo_url": "https://commons.wikimedia.org/wiki/File:Finnish_President_Alexander_Stubb_arrives_to_the_South_Portico_of_the_White_House_for_a_meeting_with_President_Donald_Trump_(54732037329)_(cropped_2).jpg"}, {"city": "Bruxelles", "date": "28 déc.", "flags": ["be"], "flash": false, "lat": 50.85, "lead": false, "local": true, "lon": 4.35, "pq": "", "region": "Europe", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/28/une-femme-soupconnee-davoir-soutire-pres-de-250000-euros-a-une-nonagenaire-a-bruxelles-JS5FVBJCNBGPROHJCKJY4WPV6I/", "summary": "Une femme qui l'aidait au quotidien est soupçonnée d'avoir abusé de sa vulnérabilité. Elle conteste et a été libérée sous conditions ; 114 414 euros ont été récupérés.", "theme": "Société", "title": "Bruxelles : une nonagénaire délestée de près de 250 000 euros"}, {"city": "Bauzemont", "date": "28 déc.", "flags": ["fr"], "flash": false, "lat": 48.66, "lead": false, "local": false, "lon": 6.53, "pq": "Canal de la Marne au Rhin", "region": "Europe", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/le-corps-retrouve-est-a-99-celui-de-joy-valentin-la-these-de-laccident-privilegiee-3YUIRXDY5ZEPBBZLNFPWV3UTAA/", "summary": "Il a été découvert dans le canal à Bauzemont. Le parquet privilégie l'accident ; une autopsie est prévue mardi matin.", "theme": "Société", "title": "Lorraine : un corps, très probablement celui de Joy, retrouvé", "photo": "3546016eabc4", "photo_by": "Tristan Schmurr · CC BY 2.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Canal_de_la_Marne_au_Rhin_TS.jpg"}, {"city": "Haren", "date": "28 déc.", "flags": ["be"], "flash": false, "lat": 50.89, "lead": false, "local": true, "lon": 4.42, "pq": "Haren prison Brussels", "region": "Europe", "source": "https://bx1.be/categories/news/greve-dans-les-prisons-les-syndicats-penitentiaires-mobilisent-environ-80-du-personnel-lundi-et-mardi/", "summary": "Le personnel débraye lundi et mardi, de 6 h à 22 h, contre la surpopulation et le manque d'effectifs. Une trentaine d'agents ont été réquisitionnés lundi.", "theme": "Société", "title": "Prisons : la grève suivie à 80 %, selon les syndicats"}, {"city": "Petrapole", "date": "28 déc.", "flags": ["bd", "in"], "flash": true, "lat": 23.04, "lead": false, "local": false, "lon": 88.88, "pq": "Sheikh Hasina", "region": "Asie", "source": "https://www.timeslive.co.za/news/world/2026-12-28-hasina-barred-from-entering-bangladesh-seven-killed-in-clashes/", "summary": "L'ex-Première ministre n'a pas pu rentrer d'Inde par le poste de Benapole. Les affrontements, notamment dans son fief de Gopalganj, ont fait aussi plus de 60 blessés.", "theme": "Politique", "title": "Bangladesh : Hasina refoulée, sept morts dans des heurts", "photo": "17da950965e7", "photo_by": "Press Information Department · Public domain", "photo_url": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_(PID-0011626)_(cropped).jpg"}, {"city": "Détroit d'Ormuz", "date": "28 déc.", "flags": ["ir"], "flash": false, "lat": 26.57, "lead": false, "local": false, "lon": 56.25, "pq": "Strait of Hormuz", "region": "Moyen-Orient", "source": "https://www.newarab.com/news/blast-beirut-factory-triggers-concerns-tankers-hit-hormuz", "summary": "Téhéran affirme qu'ils empruntaient des routes « non autorisées » dans le détroit. L'information n'est pas confirmée de source indépendante.", "theme": "Conflits", "title": "Ormuz : des pétroliers touchés par des mines, selon l'Iran", "photo": "f42ba16615dd", "photo_by": "MODIS Land Rapid Response Team, NASA GSFC · Public domain", "photo_url": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg"}, {"city": "Molenbeek-Saint-Jean", "date": "28 déc.", "flags": ["be"], "flash": false, "lat": 50.857, "lead": false, "local": true, "lon": 4.32, "pq": "", "region": "Europe", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/une-importante-quantite-de-feux-dartifice-saisie-par-la-police-bruxelloise-7OP4ZYYC35DLJO2LO2LBBV6Q4M/", "summary": "La police a trouvé 4 kg de matière explosive, 140 chandelles romaines et des pétards lors d'une perquisition le 23 décembre. Le vendeur présumé faisait sa publicité sur Telegram.", "theme": "Société", "title": "Molenbeek : un stock de feux d'artifice saisi"}, {"city": "Ohaukwu", "date": "28 déc.", "flags": ["ng"], "flash": false, "lat": 6.52, "lead": false, "local": false, "lon": 8, "pq": "Ebonyi State", "region": "Afrique", "source": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12", "summary": "La foule s'était rassemblée pour accueillir un notable dans l'État d'Ebonyi. C'est le troisième drame de ce type dans le pays pendant la période de Noël.", "theme": "Société", "title": "Nigeria : 12 morts dans une nouvelle bousculade"}, {"city": "", "date": "28 déc.", "flags": ["be"], "flash": false, "lead": false, "local": true, "pq": "Forem", "region": "Europe", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/reforme-du-chomage-le-nombre-de-chomeurs-complets-indemnises-a-diminue-de-pres-de-40-en-un-an-UKD3XMGPBBEJFMQJNOEN2YQYZE/", "summary": "Ils étaient 184 298 en novembre, selon l'Onem. La baisse atteint 43,9 % en Wallonie et 51,5 % à Bruxelles, notamment à cause de la réforme du chômage.", "theme": "Économie", "title": "Belgique : 38 % de chômeurs indemnisés en moins en un an"}, {"city": "Leverkusen", "date": "28 déc.", "flags": ["de"], "flash": true, "lat": 51.05, "lead": false, "local": false, "lon": 7.03, "pq": "Leverkusen", "region": "Europe", "source": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-hauseinsturz-in-leverkusen-zwei-leichen-aus-trummern-geborgen--mehrere-menschen-noch-vermisst-16455517.html", "summary": "Plusieurs personnes sont toujours recherchées sous les décombres. La cause de l'explosion reste inconnue ; les pompiers jugent le gaz très improbable, car l'immeuble n'y était pas raccordé.", "theme": "Société", "title": "Leverkusen : deux corps retirés de l'immeuble effondré", "photo": "a51cce0bc507", "photo_by": "R.R.Hirsch LEV · CC BY-SA 3.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Levbreidenbachstrasse2.JPG"}, {"city": "Kiev", "date": "28 déc.", "flags": ["ua", "ru"], "flash": false, "lat": 50.45, "lead": false, "local": false, "lon": 30.52, "pq": "Kyiv skyline", "region": "Ukraine–Russie", "source": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/", "summary": "Le renseignement militaire ukrainien évoque environ 70 missiles, visant surtout l'énergie, l'eau et les transports. La trêve du Nouvel An doit débuter mercredi soir.", "theme": "Conflits", "title": "Kiev s'attend à une nouvelle attaque massive avant la trêve"}, {"city": "", "date": "28 déc.", "flags": ["be"], "flash": false, "lead": false, "local": true, "pq": "Crop sprayer", "region": "Europe", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/la-flandre-etend-les-zones-sans-pesticides-de-dix-metres-autour-des-lieux-sensibles-IG5TDYMWPNBKBIRRI7ELOUUXPA/", "summary": "Une bande de dix mètres s'ajoute autour des écoles, crèches, hôpitaux et maisons de repos. Trois pesticides seront aussi interdits à partir de 2028 pour protéger l'eau potable.", "theme": "Climat", "title": "La Flandre élargit les zones sans pesticides", "photo": "2a9f43a8d9b0", "photo_by": "Chafer Machinery · CC BY 2.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Folded_spray_boom.jpg"}, {"city": "Bruxelles", "date": "28 déc.", "flags": ["be", "cu", "us"], "flash": false, "lat": 50.85, "lead": false, "local": true, "lon": 4.35, "pq": "Maxime Prévot", "region": "Europe", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/attaque-contre-cuba-la-belgique-appelle-a-la-retenue-et-au-dialogue-GIMTWJ6N2JDYXMI2ZXW2MIQRHE/", "summary": "Maxime Prévot appelle Washington et La Havane au dialogue. Les Belges présents à Cuba sont invités à la plus grande vigilance.", "theme": "Politique", "title": "Cuba : la Belgique juge les frappes contraires au droit"}, {"city": "Anvers", "date": "28 déc.", "flags": ["be"], "flash": false, "lat": 51.23, "lead": false, "local": true, "lon": 4.44, "pq": "NMBS SNCB train Antwerp", "region": "Europe", "source": "https://www.dhnet.be/actu/belgique/2026/12/28/anvers-un-travailleur-de-la-sncb-grievement-blesse-apres-avoir-ete-heurte-par-un-train-LDMADD3XOJGQ7HVJEQBVQPKSOM/", "summary": "Il a été grièvement blessé dans la nuit de dimanche à lundi, au faisceau d'Anvers-Schijnpoort. Une enquête doit établir les circonstances.", "theme": "Société", "title": "Anvers : un agent de la SNCB heurté par un train"}, {"city": "Herstal", "date": "28 déc.", "flags": ["be"], "flash": false, "lat": 50.66, "lead": false, "local": true, "lon": 5.63, "pq": "Herstal", "region": "Europe", "source": "https://www.dhnet.be/regions/liege/2026/12/28/incendie-a-herstal-lhomme-decede-vivait-a-letage-le-feu-a-pris-dans-la-cuisine-de-son-appartement-LRMKI4TYRRHTHBETL2MTWKWORQ/", "summary": "Le feu a pris dans la cuisine d'un appartement situé au-dessus des bureaux de Mecaspring. La victime, un ouvrier de l'entreprise, a été retrouvée dans son lit.", "theme": "Société", "title": "Herstal : l'incendie mortel serait accidentel", "photo": "5dddce556660", "photo_by": "VilleHerstal · CC BY-SA 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Vue_Herstal.jpg"}, {"city": "", "date": "28 déc.", "flags": ["be"], "flash": false, "lead": false, "local": true, "pq": "Belgian federal police", "region": "Europe", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/syndicats-policiers-et-ministre-se-reunissent-mercredi-sur-les-armes-a-billes-au-poivre-EMH5TCJD5VGUTFIIWPYCA2BHYA/", "summary": "Deux syndicats, qui ont déposé un préavis de grève, contestent l'arrivée soudaine de cette arme. Le test pourrait commencer à la Saint-Sylvestre.", "theme": "Société", "title": "Police : réunion mercredi sur les armes à billes au poivre", "photo": "e54ce0f0d889", "photo_by": "Pascal Demeuldre · Public domain", "photo_url": "https://commons.wikimedia.org/wiki/File:Belgian_Police,_US_Military_Police_calibrate_speedometers_on_Chi%C3%A8vres_Air_Base%27s_airfield_150518-A-RX599-023.jpg"}, {"city": "", "date": "27 déc.", "flags": ["be"], "flash": true, "lead": false, "local": true, "pq": "Élisabeth Degryse", "region": "Europe", "source": "https://www.rtbf.be/article/la-federation-wallonie-bruxelles-touchee-par-un-incident-majeur-de-cybersecurite-11835172", "summary": "Des services sont indisponibles ou difficiles d'accès depuis dimanche. Le paiement des enseignants et des fonctionnaires n'est pas menacé, selon le cabinet Degryse.", "theme": "Tech", "title": "La Fédération Wallonie-Bruxelles touchée par un incident informatique majeur"}, {"city": "Charleroi", "date": "28 déc.", "flags": ["be"], "flash": false, "lat": 50.47, "lead": false, "local": true, "lon": 4.46, "pq": "Brussels South Charleroi Airport", "region": "Europe", "source": "https://www.rtbf.be/article/s-il-y-en-a-un-je-lui-roule-dessus-un-conducteur-force-le-barrage-filtrant-l-acces-a-l-aeroport-de-charleroi-deux-blesses-legers-11835298", "summary": "Il a été privé de liberté peu après les faits, survenus vers 7 h 15. Un syndicaliste policier et une passagère sont légèrement blessés.", "theme": "Société", "title": "Aéroport de Charleroi : le conducteur qui a forcé le barrage est arrêté", "photo": "70da8bf5ff8d", "photo_by": "Hotolmo22 · CC0", "photo_url": "https://commons.wikimedia.org/wiki/File:Boeing_737-8AS_(EI-GSI)_of_Raynair_at_Charleroi-Brussels_South_Airport,_2025.jpg"}, {"city": "Zaporijjia", "date": "28 déc.", "flags": ["ua", "ru"], "flash": true, "lat": 47.84, "lead": false, "local": false, "lon": 35.14, "pq": "Zaporizhzhia", "region": "Ukraine–Russie", "source": "https://kyivindependent.com/russian-attacks-kill-at-least-10-injure-66-across-ukraine-over-past-day-power-outages-in-7-oblasts/", "summary": "La Russie a lancé 197 drones dans la nuit, dont 165 neutralisés selon Kiev. L'électricité est perturbée dans sept régions et Kherson est privée de courant.", "theme": "Conflits", "title": "Ukraine : au moins 10 morts et 66 blessés en une journée", "photo": "f314c769d99d", "photo_by": "Alexey Tolmachov · CC BY-SA 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg"}, {"city": "Moscou", "date": "28 déc.", "flags": ["ru", "ua"], "flash": false, "lat": 55.75, "lead": false, "local": false, "lon": 37.62, "pq": "Sergey Lavrov", "region": "Ukraine–Russie", "source": "https://anewz.tv/world/world-news/28567/russia-says-no-to-permanent-ceasefire-with-ukraine-tass/news", "summary": "Le chef de la diplomatie russe estime que Kiev en profiterait pour renforcer ses troupes. Moscou n'accepte que de courtes trêves pour les fêtes.", "theme": "Politique", "title": "Lavrov rejette un cessez-le-feu permanent en Ukraine", "photo": "435c88df896d", "photo_by": "Пресс-служба МИД РФ / Interkomitet.ru · CC BY 3.0", "photo_url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9B%D0%B0%D0%B2%D1%80%D0%BE%D0%B2_(21-01-2022)_(cropped)_(2).jpg"}, {"city": "Anvers", "date": "28 déc.", "flags": ["be"], "flash": false, "lat": 51.2, "lead": false, "local": true, "lon": 4.41, "pq": "Antwerp police", "region": "Europe", "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/un-mineur-interpelle-apres-avoir-depose-un-engin-explosif-devant-une-habitation-a-anvers-KYMGH53JT5CFVN6IUK5OM4OJPM/", "summary": "Les caméras l'ont repéré vers 3 h 30 devant une habitation, où il pointait aussi une arme vers la porte. L'engin a été désamorcé.", "theme": "Société", "title": "Anvers : un mineur arrêté après avoir posé un engin explosif"}, {"city": "La Calamine", "date": "28 déc.", "flags": ["be"], "flash": false, "lat": 50.72, "lead": false, "local": true, "lon": 6.01, "pq": "Kelmis", "region": "Europe", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/28/un-homme-a-ete-grievement-blesse-au-couteau-le-25-decembre-a-la-calamine-L7TQLWUIFJGCPE24BWCZSGGF3U/", "summary": "La victime, 46 ans, a été touchée au ventre le 25 décembre, peu avant minuit. Un suspect a été entendu puis relâché ; le parquet d'Eupen enquête.", "theme": "Société", "title": "La Calamine : un homme grièvement blessé au couteau"}, {"city": "", "date": "28 déc.", "flags": ["be"], "flash": false, "lead": false, "local": true, "pq": "TotalEnergies", "region": "Europe", "source": "https://www.lavenir.net/actu/conso/2026/12/28/lespace-client-et-lapplication-de-totalenergies-de-nouveau-accessibles-apres-un-incident-des-donnees-volees-ZWPVQ3GMAVDPHAFLXD23JF67WY/", "summary": "Les clients belges doivent créer un nouveau mot de passe. Noms, adresses e-mail et références client ont peut-être été volés.", "theme": "Tech", "title": "TotalEnergies rouvre son espace client après une intrusion"}, {"city": "Louvain", "date": "28 déc.", "flags": ["be"], "flash": false, "lat": 50.88, "lead": false, "local": true, "lon": 4.7, "pq": "KU Leuven University Library", "region": "Europe", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/28/la-plateforme-dapprentissage-numerique-toledo-de-la-ku-leuven-de-nouveau-accessible-FBELF7UM7JAMHNK2JCROYTYJFI/", "summary": "L'éditeur Blackboard l'avait mise hors ligne après un incident de sécurité. Selon l'Association KU Leuven, les données des utilisateurs n'ont pas été touchées.", "theme": "Tech", "title": "KU Leuven : la plateforme Toledo est de nouveau accessible"}, {"city": "", "date": "28 déc.", "flags": ["be"], "flash": false, "lead": false, "local": true, "pq": "Thibaut Courtois", "region": "Europe", "source": "https://www.dhnet.be/actu/monde/2026/12/28/thibaut-courtois-investit-dans-une-chaine-de-fast-food-belge-7EXR3RJ4MZGHRHRTSNDQOQ4VFY/", "summary": "Le gardien du Real Madrid en devient aussi le visage. L'enseigne belge compte une cinquantaine de restaurants et vise l'Espagne et l'Amérique du Sud.", "theme": "Économie", "title": "Thibaut Courtois investit dans la chaîne Belchicken", "photo": "9b8738606239", "photo_by": "Bryan Berlin · CC BY-SA 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Thibaut_Courtois_Belgium_v_USA_6_July_2026-076_(cropped).jpg"}, {"city": "", "date": "28 déc.", "flags": ["be"], "flash": false, "lead": false, "local": true, "pq": "Theodora singer", "region": "Europe", "source": "https://www.lavenir.net/actu/belgique/2026/12/28/ultratop-belgique-2026-le-phenomene-teddy-bear-et-la-surprise-michael-jackson-Z3E5G33FYFHJJG7AIES2ARAP24/", "summary": "Le duo de Disiz et Theodora domine les singles, BTS les albums avec « Arirang ». Teddybear signe un doublé belge dans les deux classements.", "theme": "Culture", "title": "Ultratop 2026 : « Melodrama » et BTS en tête en Belgique", "photo": "0e5713ba0a05", "photo_by": "Maelrubn · CC BY 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Theodora_Yardland_2025_@maelrubn.jpg"}, {"city": "Kasos", "date": "28 déc.", "flags": ["gr"], "flash": false, "lat": 35.6, "lead": false, "local": false, "lon": 26.6, "pq": "Kasos", "region": "Europe", "source": "https://greekreporter.com/2026/12/28/greece-crete-karpathos-earthquake/", "summary": "La secousse s'est produite en mer peu après minuit, à 10 km de profondeur selon l'USGS.", "theme": "Climat", "title": "Grèce : séisme de magnitude 5,3 entre la Crète et Karpathos", "photo": "12bd734dd688", "photo_by": "C messier · CC BY-SA 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:%CE%91%CE%BD%CE%B5%CE%BC%CF%8C%CE%BC%CF%85%CE%BB%CE%BF%CF%82_%22%CF%84%CE%BF%CF%85_%CE%BC%CE%B9%CE%BA%CF%81%CE%BF%CF%8D%22,_%CE%A6%CF%81%CF%85_20260919_7025.jpg"}, {"city": "Tokyo", "date": "28 déc.", "flags": ["jp"], "flash": false, "lat": 35.68, "lead": false, "local": false, "lon": 139.77, "pq": "Tokyo Detention House", "region": "Asie", "source": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report", "summary": "Satoshi Uematsu, 36 ans, avait tué 19 personnes en 2016 dans un foyer pour personnes handicapées. C'est la deuxième série d'exécutions sous Sanae Takaichi.", "theme": "Société", "title": "Japon : deux condamnés à mort exécutés, dont le tueur de Sagamihara", "photo": "bf87e78ff5f4", "photo_by": "Kakidai · CC BY-SA 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:2018_Tokyo_Detention_House.jpg"}, {"city": "Belgrade", "date": "28 déc.", "flags": ["rs"], "flash": false, "lat": 44.81, "lead": false, "local": false, "lon": 20.46, "pq": "Belgrade", "region": "Europe", "source": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al", "summary": "Le professeur de chimie obtient 84,75 % des voix, selon les résultats préliminaires portant sur 98,5 % des bureaux de vote.", "theme": "Politique", "title": "Serbie : Radomir Saicic, soutenu par les étudiants, élu président", "photo": "779d19f68649", "photo_by": "ZlatanJovanovic · CC BY 3.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Panorama_Belgrad.jpg"}, {"city": "Washington", "date": "28 déc.", "flags": ["us", "cn"], "flash": false, "lat": 38.9, "lead": false, "local": false, "lon": -77.04, "pq": "United States Capitol", "region": "Amériques", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/28/donald-trump-juge-la-loi-de-restriction-des-exportations-de-puces-extremement-dangereuse-BCSIWU3P4ZGGZAJXTLDKF7NE2E/", "summary": "Il juge le texte « dangereux », mais celui-ci doit entrer en vigueur le 2 janvier. Pékin promet une riposte.", "theme": "Tech", "title": "Puces : Trump laisse passer sans la signer la loi visant la Chine", "photo": "8cc0b985b6d1", "photo_by": "Noclip · Public domain", "photo_url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg"}, {"city": "French Camp", "date": "27 déc.", "flags": ["us"], "flash": false, "lat": 37.88, "lead": false, "local": false, "lon": -121.27, "pq": "French Camp California", "region": "Amériques", "source": "https://www.lavenir.net/actu/monde/2026/12/28/fusillade-dans-un-temple-sikh-en-californie-6-personnes-hospitalisees-un-suspect-arrete-UB6ZQX2X7BD25METNMEUMVNACA/", "summary": "Les tirs ont eu lieu dimanche vers 17 h, heure locale, à French Camp. Un suspect a été arrêté.", "theme": "Société", "title": "Californie : fusillade dans un temple sikh, six personnes hospitalisées"}, {"city": "Liège", "date": "28 déc.", "flags": ["be"], "flash": false, "lat": 50.64, "lead": false, "local": true, "lon": 5.57, "pq": "Opéra Royal de Wallonie", "region": "Europe", "source": "https://www.dhnet.be/regions/liege/2026/12/28/pietonnier-place-xavier-neujean-a-liege-faute-de-budget-ce-ne-sera-pas-sous-cette-legislature-W7O32WEOOZD6XNQ4I2K74TCYGA/", "summary": "Faute de budget, le projet promis autour de l'Opéra ne se fera pas sous cette législature. Il est estimé à 4 millions d'euros.", "theme": "Politique", "title": "Liège : le piétonnier de la place Xavier Neujean est reporté"}, {"city": "Beyrouth", "date": "28 déc.", "flags": ["lb"], "flash": false, "lat": 33.85, "lead": false, "local": false, "lon": 35.51, "pq": "Beirut skyline", "region": "Moyen-Orient", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/28/liban-trois-explosions-ebranlent-la-banlieue-sud-de-beyrouth-un-immeuble-en-flammes-D5RVR5Q3QZG53MMIFGVF5K5A4U/", "summary": "Elles ont secoué le quartier Madi vers 1 h 20. Le Hezbollah évoque un incendie dans une usine de chaussures ; l'armée israélienne dément toute frappe, mais la cause reste débattue.", "theme": "Conflits", "title": "Beyrouth : trois explosions dans la banlieue sud", "photo": "814d0ea088ff", "photo_by": "Vyacheslav Argenberg · CC BY 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Beirut_skyline,_Beirut,_Lebanon.jpg"}, {"city": "Sotchi", "date": "28 déc.", "flags": ["ua", "ru"], "flash": false, "lat": 43.6, "lead": false, "local": false, "lon": 39.73, "pq": "Sochi Russia", "region": "Ukraine–Russie", "source": "https://kyivindependent.com/ukrainian-forces-strike-russian-military-post-in-sochi-reports-say/", "summary": "Selon des canaux de surveillance, un poste militaire de Sotchi et l'usine de Smolensk, qui produit des missiles, ont été touchés. Ces informations restent à vérifier.", "theme": "Conflits", "title": "Nuit de drones : Sotchi et une usine d'avions de Smolensk visées"}, {"city": "Nevinnomyssk", "date": "28 déc.", "flags": ["ru", "ua"], "flash": false, "lat": 44.63, "lead": false, "local": false, "lon": 41.94, "pq": "Nevinnomyssk", "region": "Ukraine–Russie", "source": "https://open.kg/en/news/in-the-world/150672-sobytija-v-ukraine-i-mire-glavnoe-k-utru-28-dekabrja.html", "summary": "Des drones ont visé dans la nuit cette ville du sud qui abrite une grande usine chimique. Les aéroports de Sotchi, Kalouga, Saratov ou Samara ont suspendu leurs vols.", "theme": "Conflits", "title": "Russie : Nevinnomyssk attaquée, sept aéroports fermés", "photo": "1ffcd36eb8a9", "photo_by": "Zeydulaaaa · CC BY-SA 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80_%D0%9C%D0%B8%D1%80%D0%B0,_%D0%9D%D0%B5%D0%B2%D0%B8%D0%BD%D0%BD%D0%BE%D0%BC%D1%8B%D1%81%D1%81%D0%BA.jpg"}, {"city": "Singapour", "date": "28 déc.", "flags": ["sg", "cn", "us"], "flash": false, "lat": 1.29, "lead": false, "local": false, "lon": 103.85, "pq": "Singapore skyline", "region": "Asie", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/28/nvidia-lentreprise-megaspeed-inculpee-dinfractions-financieres-a-singapour-PDCBABLFDVHYDE2EDN43BSZCS4/", "summary": "La société est accusée d'infractions financières liées au transfert de serveurs. Elle est soupçonnée d'avoir aidé des firmes chinoises à contourner les restrictions américaines.", "theme": "Tech", "title": "Singapour inculpe Megaspeed, gros acheteur de puces Nvidia", "photo": "8836a86ca5fc", "photo_by": "DvTor8303 · CC0", "photo_url": "https://commons.wikimedia.org/wiki/File:Skyline_of_Singapore_Central_Business_District_20250903.jpg"}, {"city": "Téhéran", "date": "28 déc.", "flags": ["ir"], "flash": false, "lat": 35.69, "lead": false, "local": false, "lon": 51.39, "pq": "Azadi Tower Tehran", "region": "Moyen-Orient", "source": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone", "summary": "Téhéran présente un budget équivalant à environ 38 milliards de dollars, dont une part accrue doit financer ses capacités militaires.", "theme": "Politique", "title": "Iran : 13 % du budget pour renforcer la défense", "photo": "a3c2f40251c8", "photo_by": "Laurens R. Krol · CC BY 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:2018-09-26_Iran,_Tehran,_Azadi_Tower_(2).jpg"}, {"city": "Jérusalem", "date": "28 déc.", "flags": ["il"], "flash": false, "lat": 31.78, "lead": false, "local": false, "lon": 35.22, "pq": "Gadi Eisenkot", "region": "Moyen-Orient", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/28/emeutes-a-tel-aviv-eisenkot-ordonne-la-creation-dun-groupe-de-travail-interministeriel-SQHA6CTTSBHOJO544UPP6EIBPI/", "summary": "Après les émeutes de Tel-Aviv, le Premier ministre charge une équipe interministérielle de lutter contre la violence et l'incitation à la haine.", "theme": "Politique", "title": "Israël : Eisenkot crée une cellule contre les violences", "photo": "a62488b9f50a", "photo_by": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) · CC BY-SA 3.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg"}, {"city": "Séoul", "date": "28 déc.", "flags": ["kr"], "flash": false, "lat": 37.57, "lead": false, "local": false, "lon": 126.98, "pq": "Seoul snow Gyeongbokgung", "region": "Asie", "source": "https://news.sbs.co.kr/english/article.do?news_id=N1008912467", "summary": "Des routes verglacées ont perturbé le trajet du matin. Pluie ou neige sont attendues jusqu'à l'après-midi dans l'intérieur du pays.", "theme": "Météo", "title": "Séoul sous sa première alerte neige de l'hiver", "photo": "4b8e55b21994", "photo_by": "Korea.net / Korean Culture and Information Service (Jeon Han · CC BY-SA 2.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Korea_Seoul_Snow_09.jpg"}, {"city": "Kuala Lumpur", "date": "27 déc.", "flags": ["my"], "flash": false, "lat": 3.14, "lead": false, "local": false, "lon": 101.69, "pq": "Anwar Ibrahim", "region": "Asie", "source": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government", "summary": "Ses ministres obéissent à un ordre du roi, moins d'une semaine après avoir annoncé leur départ. Le Premier ministre Anwar Ibrahim évite ainsi la crise.", "theme": "Politique", "title": "Malaisie : la coalition du Barisan reste au gouvernement", "photo": "69e23ed19552", "photo_by": "Cabinet Public Relations Office of the Cabinet Secretariat · CC BY 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim_in_June_2026.jpg"}, {"city": "Bunia", "date": "27 déc.", "flags": ["cd"], "flash": true, "lat": 1.56, "lead": false, "local": false, "lon": 30.25, "pq": "Bunia Ituri", "region": "Afrique", "source": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo", "summary": "Le pays compte 7 066 morts depuis mai et l'Ituri reste la province la plus touchée. Il n'existe ni vaccin ni traitement homologué contre cette souche Bundibugyo.", "theme": "Santé", "title": "Ebola : plus de 14 000 cas en RD Congo"}, {"city": "Yaoundé", "date": "27 déc.", "flags": ["cm"], "flash": false, "lat": 3.87, "lead": false, "local": false, "lon": 11.52, "pq": "Yaoundé", "region": "Afrique", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/27/cameroun-21-morts-et-31-blesses-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-AFGIQQDV25D4DMM7OF467CXEIE/", "summary": "On compte aussi 31 blessés après le drame survenu avant le concert de Tiakola. Le rappeur annule le reste de sa tournée et les organisateurs ont été appréhendés.", "theme": "Société", "title": "Cameroun : le bilan de la bousculade de Yaoundé monte à 21 morts", "photo": "64da2a5ef55e", "photo_by": "Frederic PAPY · CC BY-SA 4.0", "photo_url": "https://commons.wikimedia.org/wiki/File:Centre_ville_Yaound%C3%A9_Cameroun.jpg"}, {"city": "Esmeraldas", "date": "27 déc.", "flags": ["ec"], "flash": false, "lat": 0.97, "lead": false, "local": false, "lon": -79.65, "pq": "Esmeraldas Ecuador", "region": "Amériques", "source": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms", "summary": "L'embarcation a chaviré au large d'Esmeraldas et trois personnes sont portées disparues. Les intempéries liées à El Niño ont fait 108 morts dans le pays depuis fin août.", "theme": "Climat", "title": "Équateur : six morts dans le naufrage d'un bateau", "photo": "3a66edd2b1bb", "photo_by": "Diego Tirira · CC BY-SA 2.0", "photo_url": "https://commons.wikimedia.org/wiki/File:EsmeraldasStreetScene.jpg"}, {"city": "Gedaref", "date": "27 déc.", "flags": ["sd", "et"], "flash": false, "lat": 14.04, "lead": false, "local": false, "lon": 35.39, "pq": "Gedaref Sudan", "region": "Afrique", "source": "https://www.dhnet.be/dernieres-depeches/2026/12/27/soudan-des-milliers-de-personnes-fuient-les-combats-addis-abeba-a-nouveau-accuse-dingerence-FC7GXDT7KBETNINPUYNSWH47VE/", "summary": "Khartoum affirme avoir des preuves que les paramilitaires attaquent depuis le territoire éthiopien, dans la région de Gedaref. Addis-Abeba dément.", "theme": "Conflits", "title": "Le Soudan qualifie l'Éthiopie d'« État agresseur »"}, {"city": "", "date": "27 déc.", "flags": ["us", "ca"], "flash": false, "lead": false, "local": false, "pq": "International Space Station", "region": "Monde", "source": "https://www.rtbf.be/article/iss-une-troisieme-sortie-spatiale-necessaire-pour-achever-les-reparations-11835167", "summary": "Les astronautes ont dégagé la pompe de refroidissement en panne en un peu plus de six heures. Il reste à finir d'installer la nouvelle.", "theme": "Tech", "title": "ISS : une troisième sortie nécessaire, au plus tôt mardi", "photo": "eac87b0a9783", "photo_by": "NASA · Public domain", "photo_url": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg"}, {"city": "Bruxelles", "date": "27 déc.", "flags": ["be"], "flash": false, "lat": 50.85, "lead": false, "local": true, "lon": 4.35, "pq": "Brussels Parliament building", "region": "Europe", "source": "https://www.rtbf.be/article/des-le-1er-janvier-les-additionnels-a-l-impot-des-personnes-physiques-seront-reduits-d-un-pour-cent-a-bruxelles-11834998", "summary": "Les additionnels passent de 32,591 % à 31,258 %. Un isolé gagnant 2 700 euros nets économiserait 147 euros par an, à partir de l'exercice 2028.", "theme": "Économie", "title": "Bruxelles : l'impôt régional baisse au 1er janvier"}, {"city": "Bruxelles", "date": "27 déc.", "flags": ["be"], "flash": false, "lat": 50.84, "lead": false, "local": true, "lon": 4.34, "pq": "Brussels taxi", "region": "Europe", "source": "https://www.rtbf.be/article/les-nouveaux-taxis-bruxellois-devront-etre-zero-emission-des-le-1er-janvier-11835024", "summary": "La règle s'applique dès le 1er janvier aux véhicules nouvellement immatriculés. Les taxis thermiques disparaîtront au plus tard fin 2035.", "theme": "Climat", "title": "Bruxelles : les nouveaux taxis devront être zéro émission"}, {"city": "", "date": "27 déc.", "flags": ["be"], "flash": false, "lead": false, "local": true, "pq": "Polysomnography", "region": "Europe", "source": "https://www.rtbf.be/article/remboursements-hopitaux-test-du-sommeil-tabac-tout-ce-qui-change-pour-votre-sante-en-2027-11835060", "summary": "Dès le 1er janvier, il sera gratuit sur prescription pour les patients de 16 ans et plus sans autre facteur de risque.", "theme": "Santé", "title": "Apnée du sommeil : le test pourra se faire à domicile"}], "markets": [{"label": "Brent (28 déc., clôture)", "note": "En baisse de 0,7 %, malgré la frappe américaine sur Cuba.", "value": "90,15 $"}, {"label": "Bitcoin (28 déc., soir)", "note": "En baisse d'environ 3,4 % sur la journée.", "value": "≈ 48 450 $"}, {"label": "EUR/USD (28 déc., 17 h 54)", "note": "L'euro recule d'environ 0,6 % face au dollar.", "value": "≈ 1,067"}, {"label": "BEL 20 (28 déc., clôture)", "note": "En hausse de 0,10 %, septième progression consécutive.", "value": "6 242,03 pts"}, {"label": "Fed (27 janv. 2027)", "note": "Prochaine décision ; compte rendu de décembre attendu mercredi.", "value": "4,00–4,25 %"}], "updated": "2026-12-29T00:13:05+01:00"}
+{
+ "updated": "2026-12-29T07:00:12+01:00",
+ "items": [
+  {
+   "region": "Ukraine–Russie",
+   "theme": "Conflits",
+   "date": "29 déc.",
+   "title": "Kiev et Moscou s'accordent sur un échange de prisonniers",
+   "summary": "Les deux camps ont validé les listes ; un député russe parle de 700 prisonniers de chaque côté. Kiev annonce l'échange pour mercredi, Moscou pour mercredi ou jeudi.",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/29/kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-EL63F7N4CZEN7JDRTG7E4FTFW4/",
+   "lat": 50.45,
+   "lon": 30.52,
+   "city": "Kiev",
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "lead": true,
+   "flash": true,
+   "local": false,
+   "pq": "Kyiv Maidan Nezalezhnosti",
+   "photo": "627223d7c4cd",
+   "photo_by": "Suicasmo · CC BY-SA 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_20190505-3.jpg"
+  },
+  {
+   "region": "Amériques",
+   "theme": "Politique",
+   "date": "29 déc.",
+   "title": "Trump reçoit ses alliés latino-américains à Mar-a-Lago",
+   "summary": "Les dirigeants du « Bouclier des Amériques » sont attendus mardi soir, au lendemain des frappes sur Cuba. Des avions militaires américains survolaient encore la zone dans la nuit.",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/29/cuba-sous-la-menace-de-nouvelles-frappes-americaines-LTQZD4WXOVGZ5GT3FD5XXHUREU/",
+   "lat": 26.68,
+   "lon": -80.04,
+   "city": "Palm Beach",
+   "flags": [
+    "us",
+    "cu"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false,
+   "pq": "White House",
+   "photo": "362deb91fce0",
+   "photo_by": "(top)Cezary p(bottom)MattWade · CC BY-SA 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg"
+  },
+  {
+   "region": "Monde",
+   "theme": "Climat",
+   "date": "29 déc.",
+   "title": "2026 parmi les années les plus chaudes jamais mesurées",
+   "summary": "Le réseau World Weather Attribution a recensé 142 phénomènes extrêmes. L'effet du changement climatique est net dans 19 des 24 cas étudiés en détail.",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/29/climat-lannee-2026-a-ete-marquee-par-une-chaleur-extreme-NYHMZUDSCZC37PQT3R5YLWJABM/",
+   "flags": [
+    "un"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false,
+   "pq": "Forest fire",
+   "photo": "e0371aa0d55c",
+   "photo_by": "Matthew.kowal · CC BY-SA 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Guard_rail_damage_along_Forest_263_Rd_as_a_result_of_the_from_the_Calf_Canyon_Hermits_Peak_Fire,_12_September_2022.jpg"
+  },
+  {
+   "region": "Asie",
+   "theme": "Climat",
+   "date": "29 déc.",
+   "title": "Australie : risque d'incendie « catastrophique » dans le sud",
+   "summary": "Les feux sont interdits dans des parties du Victoria et d'Australie-Méridionale. Le festival Beyond the Valley annule ses deux premiers jours.",
+   "source": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk",
+   "lat": -37.81,
+   "lon": 144.96,
+   "city": "Melbourne",
+   "flags": [
+    "au"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false,
+   "pq": "Country Fire Authority truck Victoria Australia",
+   "photo": "b92b91723765",
+   "photo_by": "Bidgee · CC BY-SA 3.0 au",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:CFA_Lara_Tanker_1_Iveco_Eurocargo_on_display_at_the_2025_Australian_International_Airshow.jpg"
+  },
+  {
+   "region": "Asie",
+   "theme": "Politique",
+   "date": "29 déc.",
+   "title": "Corée du Sud : première audience pour le président de la Cour suprême",
+   "summary": "La Cour constitutionnelle a ouvert la phase préparatoire du procès en destitution de Cho Hee-dae. Des manifestants réclamaient son départ devant le bâtiment.",
+   "source": "https://news.sbs.co.kr/english/article.do?news_id=N1008914600",
+   "lat": 37.577,
+   "lon": 126.985,
+   "city": "Séoul",
+   "flags": [
+    "kr"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Constitutional Court of Korea Seoul",
+   "photo": "ec2f777b551f",
+   "photo_by": "User:Gs30ng · CC BY-SA 3.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Lacebark_pine_-_Jaedong,_Seoul,_South_Korea.jpg"
+  },
+  {
+   "region": "Europe",
+   "theme": "Tech",
+   "date": "29 déc.",
+   "title": "Royaume-Uni : ne confiez pas vos codes bancaires à une IA",
+   "summary": "Le gendarme financier met en garde contre le partage d'identifiants avec des agents d'IA. Un adulte sondé sur huit laisserait un tel agent investir 100 livres sans tout valider.",
+   "source": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+   "lat": 51.51,
+   "lon": -0.12,
+   "city": "Londres",
+   "flags": [
+    "gb"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Canary Wharf London",
+   "photo": "8900a0db28b9",
+   "photo_by": "King of Hearts · CC BY-SA 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Canary_Wharf_from_Limehouse_London_June_2016_HDR.jpg"
+  },
+  {
+   "region": "Europe",
+   "theme": "Météo",
+   "date": "29 déc.",
+   "title": "Belgique : la pluie arrive mercredi",
+   "summary": "Elle gagnera le pays par le nord-ouest et n'atteindra l'est que l'après-midi, avec 5 à 10 °C et des rafales de 55 km/h. Averses et grésil sont possibles jeudi.",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/29/meteo-quelques-eclaircies-sous-des-temperatures-froides-BEEL24WFJFBPHA37X2MEHQYCYM/",
+   "lat": 50.8,
+   "lon": 4.36,
+   "city": "Uccle",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": true,
+   "pq": "Uccle Brussels Observatory",
+   "photo": "b49ade43fa40",
+   "photo_by": "David Edgar · CC BY-SA 3.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:3557uccleTownHall.jpg"
+  },
+  {
+   "region": "Asie",
+   "theme": "Économie",
+   "date": "29 déc.",
+   "title": "Les Bourses asiatiques montent malgré Cuba",
+   "summary": "Tokyo gagnait environ 0,8 % et Séoul 1,1 % mardi en séance. Le pétrole remonte après les attaques de navires près d'Ormuz.",
+   "source": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
+   "lat": 35.68,
+   "lon": 139.78,
+   "city": "Tokyo",
+   "flags": [
+    "jp",
+    "kr"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Tokyo Stock Exchange",
+   "photo": "14cc2b71f648",
+   "photo_by": "Kakidai · CC BY-SA 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange_Main_Building_(1988).jpg"
+  },
+  {
+   "region": "Amériques",
+   "theme": "Politique",
+   "date": "28 déc.",
+   "title": "La Colombie soutient « fermement » les frappes sur Cuba",
+   "summary": "Le président Abelardo de la Espriella demande aussi d'enquêter sur une possible origine cubaine des drones utilisés par des groupes armés dans son pays.",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/29/attaque-contre-cuba-la-colombie-soutient-fermement-lattaque-des-etats-unis-contre-cuba-JIGFGCFOYVFYTFJDKU3WULRPB4/",
+   "lat": 4.71,
+   "lon": -74.07,
+   "city": "Bogota",
+   "flags": [
+    "co",
+    "cu"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Casa de Nariño Bogotá",
+   "photo": "b553cc6a9851",
+   "photo_by": "EEIM · CC BY-SA 3.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Casa_de_Nari%C3%B1o_Bogot%C3%A1_abril_2017.jpg"
+  },
+  {
+   "region": "Amériques",
+   "theme": "Politique",
+   "date": "28 déc.",
+   "title": "Machado approuve l'opération américaine à La Havane",
+   "summary": "La cheffe de l'opposition vénézuélienne, prix Nobel de la paix, voit en Cuba l'une des plus grandes menaces pour la démocratie dans la région.",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/29/attaque-contre-cuba-cuba-la-cheffe-de-lopposition-venezuelienne-approuve-loperation-americaine-3QZLKHFGTZG7VBQI7LJ65IBZNE/",
+   "lat": 10.49,
+   "lon": -66.88,
+   "city": "Caracas",
+   "flags": [
+    "ve",
+    "cu"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "María Corina Machado"
+  },
+  {
+   "region": "Amériques",
+   "theme": "Politique",
+   "date": "28 déc.",
+   "title": "Cuba : Canada, Brésil et Mexique demandent l'arrêt des frappes",
+   "summary": "Dans un texte commun, leurs ministres des Affaires étrangères appellent à respecter la souveraineté cubaine et promettent une aide humanitaire urgente.",
+   "source": "https://www.canada.ca/en/global-affairs/news/2026/12/joint-statement-by-the-foreign-ministers-of-canada-brazil-and-mexico-on-the-situation-in-cuba.html",
+   "lat": 45.42,
+   "lon": -75.7,
+   "city": "Ottawa",
+   "flags": [
+    "ca",
+    "br",
+    "mx"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Parliament Hill Ottawa"
+  },
+  {
+   "region": "Europe",
+   "theme": "Politique",
+   "date": "28 déc.",
+   "title": "Trump renvoie Macron à ses problèmes français",
+   "summary": "Le président français jugeait les frappes sur Cuba contraires au droit international. Donald Trump lui répond qu'il n'a « absolument rien à voir » avec ce dossier.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/attaque-contre-cuba-trump-appelle-macron-a-se-concentrer-sur-la-france-plutot-que-sur-cuba-KEXGMJFDOZG23DF5SEJJURL6AE/",
+   "lat": 48.87,
+   "lon": 2.32,
+   "city": "Paris",
+   "flags": [
+    "fr",
+    "us"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Emmanuel Macron",
+   "photo": "f06283a036a0",
+   "photo_by": "Nebojša Tejić · Public domain",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg"
+  },
+  {
+   "region": "Europe",
+   "theme": "Société",
+   "date": "28 déc.",
+   "title": "Cuba : des milliers de manifestants en Europe",
+   "summary": "Plus d'un millier de personnes se sont rassemblées à Rome, environ 1 500 à Athènes et autant à Thessalonique. Paris, Berlin et Londres ont aussi vu des rassemblements.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/cuba-des-milliers-de-manifestants-dans-les-capitales-europeennes-contre-lagression-yankee-QAPAATCQHZCXPDFG75WKMUZO5U/",
+   "lat": 41.9,
+   "lon": 12.49,
+   "city": "Rome",
+   "flags": [
+    "it",
+    "gr",
+    "fr"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Via Veneto Rome"
+  },
+  {
+   "region": "Ukraine–Russie",
+   "theme": "Conflits",
+   "date": "28 déc.",
+   "title": "Chostka : trois morts à l'entrée d'un abri",
+   "summary": "Des drones russes ont frappé cette ville de la région de Soumy. Les secouristes accusent la Russie d'avoir tiré à nouveau pendant leur intervention.",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/29/invasion-de-lukraine-ukraine-trois-morts-dans-des-frappes-russes-dans-le-nord-est-VVNQYXVQQ5F5XFPOVWWNYW5U7M/",
+   "lat": 51.86,
+   "lon": 33.47,
+   "city": "Chostka",
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false,
+   "pq": "Shostka Ukraine"
+  },
+  {
+   "region": "Ukraine–Russie",
+   "theme": "Conflits",
+   "date": "28 déc.",
+   "title": "Région de Kharkiv : quatre civils tués par des drones",
+   "summary": "Deux voitures ont pris feu sur une route à Barvinkové. Trois hommes et une femme sont morts, selon le parquet régional.",
+   "source": "https://kyivindependent.com/russian-drone-attack-kills-4-civilians-in-kharkiv-oblast/",
+   "lat": 48.91,
+   "lon": 37.02,
+   "city": "Barvinkové",
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Barvinkove Ukraine"
+  },
+  {
+   "region": "Ukraine–Russie",
+   "theme": "Conflits",
+   "date": "28 déc.",
+   "title": "Flèche de Kinbourn : 33 civils déplacés de force, selon Kiev",
+   "summary": "L'armée ukrainienne accuse les Russes de les avoir emmenés pendant la trêve de Noël, après un largage d'aide par drones destiné à 85 habitants.",
+   "source": "https://kyivindependent.com/russia-forcibly-relocates-over-30-civilians-from-kinburn-spit-after-ukrainian-humanitarian-mission-delivers-aid-ukrainian-military-says/",
+   "lat": 46.55,
+   "lon": 31.55,
+   "city": "Kinbourn",
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Kinburn Spit"
+  },
+  {
+   "region": "Ukraine–Russie",
+   "theme": "Tech",
+   "date": "28 déc.",
+   "title": "Front de Zaporijjia : les liaisons Starshield perturbées",
+   "summary": "Un corps ukrainien signale deux coupures en deux jours et soupçonne un brouillage russe. Des pilotes perdent le contact avec leur drone près de la cible.",
+   "source": "https://kyivindependent.com/ukraine-reports-starshield-disruptions-on-zaporizhzhia-front-russian-electronic-warfare-suspected/",
+   "lat": 47.66,
+   "lon": 36.26,
+   "city": "Houliaïpole",
+   "flags": [
+    "ua",
+    "ru"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Zaporizhzhia",
+   "photo": "f314c769d99d",
+   "photo_by": "Alexey Tolmachov · CC BY-SA 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg"
+  },
+  {
+   "region": "Ukraine–Russie",
+   "theme": "Politique",
+   "date": "28 déc.",
+   "title": "Le Slovaque Robert Fico reçu par Poutine à Moscou",
+   "summary": "C'est sa quatrième visite depuis l'invasion de 2022. Il s'oppose au plan européen de sortie du gaz russe en 2027.",
+   "source": "https://kyivindependent.com/slovak-pm-fico-meets-putin-in-moscow-criticizes-eu-plans-to-ban-russian-gas/",
+   "lat": 55.75,
+   "lon": 37.62,
+   "city": "Moscou",
+   "flags": [
+    "sk",
+    "ru"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false,
+   "pq": "Moscow Kremlin",
+   "photo": "d39fde59288b",
+   "photo_by": "Diego Delso · CC BY-SA 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg"
+  },
+  {
+   "region": "Ukraine–Russie",
+   "theme": "Société",
+   "date": "28 déc.",
+   "title": "Kiev : mort d'un piéton battu par un automobiliste",
+   "summary": "L'homme de 44 ans avait été frappé le 24 décembre après une dispute au passage pour piétons. Le suspect, directeur d'une école privée, est en détention.",
+   "source": "https://kyivindependent.com/man-beaten-by-suv-driver-while-crossing-street-in-kyiv-dies-in-hospital-sparking-public-outcry/",
+   "lat": 50.44,
+   "lon": 30.55,
+   "city": "Kiev",
+   "flags": [
+    "ua"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Khreshchatyk Kyiv"
+  },
+  {
+   "region": "Ukraine–Russie",
+   "theme": "Économie",
+   "date": "28 déc.",
+   "title": "À Moscou, un Nouvel An plus modeste",
+   "summary": "L'inflation atteint 7,82 % sur un an et le caviar rouge se vend environ 263 euros le kilo. Des habitants racontent réduire leurs achats de fête.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/a-moscou-la-table-du-nouvel-an-plus-modeste-quavant-la-guerre-665HO5Z6QVHPHICJYZJ3XFLZIU/",
+   "lat": 55.76,
+   "lon": 37.6,
+   "city": "Moscou",
+   "flags": [
+    "ru"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "GUM Moscow New Year"
+  },
+  {
+   "region": "Moyen-Orient",
+   "theme": "Conflits",
+   "date": "28 déc.",
+   "title": "Ormuz : deux pétroliers touchés par des projectiles",
+   "summary": "Selon l'agence maritime britannique UKMTO, ils ont été atteints lundi près d'Oman. Un marin est blessé ; l'origine des tirs n'est pas établie.",
+   "source": "https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/",
+   "lat": 26.25,
+   "lon": 56.3,
+   "city": "Khasab",
+   "flags": [
+    "om",
+    "ir"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false,
+   "pq": "Strait of Hormuz",
+   "photo": "f42ba16615dd",
+   "photo_by": "MODIS Land Rapid Response Team, NASA GSFC · Public domain",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg"
+  },
+  {
+   "region": "Moyen-Orient",
+   "theme": "Conflits",
+   "date": "28 déc.",
+   "title": "Yémen : un haut commandant gouvernemental tué à Taëz",
+   "summary": "Le général Hamdi Shukri menait l'offensive pour briser le siège de la ville. Les Houthis revendiquent une opération « précise ».",
+   "source": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
+   "lat": 13.58,
+   "lon": 44.02,
+   "city": "Taëz",
+   "flags": [
+    "ye"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false,
+   "pq": "Taiz",
+   "photo": "e7edd7ba20c6",
+   "photo_by": "المصور أنس الحاج · CC BY-SA 2.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Taiz_(15182373707)_(retouched).jpg"
+  },
+  {
+   "region": "Moyen-Orient",
+   "theme": "Politique",
+   "date": "28 déc.",
+   "title": "Iran : un couple britannique lance un appel depuis sa prison",
+   "summary": "Craig et Lindsay Foreman, détenus depuis janvier 2025, demandent l'aide des gouvernements européens avec deux autres prisonniers. Ils ont repris une grève de la faim.",
+   "source": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help",
+   "lat": 35.8,
+   "lon": 51.38,
+   "city": "Téhéran",
+   "flags": [
+    "ir",
+    "gb"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Tehran Milad Tower",
+   "photo": "6ea13183cafb",
+   "photo_by": "Diego Delso · CC BY-SA 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Vista_de_Teher%C3%A1n_desde_la_Torre_Milad,_Ir%C3%A1n,_2016-09-17,_DD_74.jpg"
+  },
+  {
+   "region": "Moyen-Orient",
+   "theme": "Conflits",
+   "date": "28 déc.",
+   "title": "Beyrouth : l'armée attribue les explosions à un incendie",
+   "summary": "Le feu s'est déclaré dans un immeuble du quartier Madi. Une enquête doit en établir la cause ; l'armée ne confirme pas l'accident industriel évoqué par le Hezbollah.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/liban-trois-explosions-ebranlent-la-banlieue-sud-de-beyrouth-un-immeuble-en-flammes-D5RVR5Q3QZG53MMIFGVF5K5A4U/",
+   "lat": 33.85,
+   "lon": 35.5,
+   "city": "Beyrouth",
+   "flags": [
+    "lb"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Beirut skyline",
+   "photo": "814d0ea088ff",
+   "photo_by": "Vyacheslav Argenberg · CC BY 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Beirut_skyline,_Beirut,_Lebanon.jpg"
+  },
+  {
+   "region": "Afrique",
+   "theme": "Conflits",
+   "date": "28 déc.",
+   "title": "Soudan : 3 550 déplacés en deux jours près de l'Éthiopie",
+   "summary": "L'Organisation internationale pour les migrations décrit des fuites autour de Basunda et Doka. L'ONU demande l'arrêt immédiat des attaques transfrontalières.",
+   "source": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+   "lat": 13.52,
+   "lon": 35.76,
+   "city": "Doka",
+   "flags": [
+    "sd",
+    "et"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false,
+   "pq": "Gedaref Sudan"
+  },
+  {
+   "region": "Afrique",
+   "theme": "Société",
+   "date": "28 déc.",
+   "title": "Afrique du Sud : 46 morts lors des rites d'initiation",
+   "summary": "Le ministre chargé des Affaires traditionnelles veut mettre sur liste noire les écoles en cause. Trente-sept décès ont eu lieu dans des établissements légaux.",
+   "source": "https://thenational.co.za/news/2026-12-29-summer-initiation-toll-hits-46-as-hlabisa-calls-for-blacklisting-of-deadly-schools/",
+   "lat": -31.59,
+   "lon": 28.78,
+   "city": "Mthatha",
+   "flags": [
+    "za"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Mthatha Eastern Cape"
+  },
+  {
+   "region": "Afrique",
+   "theme": "Climat",
+   "date": "28 déc.",
+   "title": "Gambie : le sel ruine les rizières",
+   "summary": "La montée de la mer fait remonter l'eau salée jusqu'à 200 km dans les terres. La surface rizicole a chuté de 42 % entre 2009 et 2023.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/en-gambie-la-salinisation-des-terres-ravage-les-recoltes-JLHPVSLJTBGJZG3TBNS2YOBYNI/",
+   "lat": 13.55,
+   "lon": -15.9,
+   "city": "Jataba",
+   "flags": [
+    "gm"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Rice field Gambia"
+  },
+  {
+   "region": "Afrique",
+   "theme": "Société",
+   "date": "28 déc.",
+   "title": "Une Cubaine trans expulsée des États-Unis vers la Centrafrique",
+   "summary": "Daniela Fuentes dit avoir dû interrompre sa transition, faute d'hormones et par sécurité. Plus de 200 personnes ont été envoyées à Bangui depuis fin juin.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/expulsee-des-etats-unis-en-centrafrique-une-femme-trans-cubaine-contrainte-de-detransitionner-OGGJIQEBDZDU7I6J52UWFMAEYQ/",
+   "lat": 4.39,
+   "lon": 18.56,
+   "city": "Bangui",
+   "flags": [
+    "cf",
+    "us",
+    "cu"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Bangui Central African Republic"
+  },
+  {
+   "region": "Amériques",
+   "theme": "Société",
+   "date": "28 déc.",
+   "title": "Californie : un blessé du temple sikh est décédé",
+   "summary": "Cinq autres hommes sont blessés. La personne arrêtée a été relâchée et rien n'indique à ce stade un motif antireligieux, selon le shérif.",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/29/un-mort-et-cinq-blesses-lors-de-tirs-dans-un-temple-sikh-en-californie-GND4FRQBERFUVEXWKI3KYXPRK4/",
+   "lat": 37.89,
+   "lon": -121.27,
+   "city": "French Camp",
+   "flags": [
+    "us"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "San Joaquin County Courthouse Stockton"
+  },
+  {
+   "region": "Amériques",
+   "theme": "Climat",
+   "date": "28 déc.",
+   "title": "Chili : des milliers de manifestants contre Anglo American",
+   "summary": "Ils accusent le groupe minier d'avoir pollué la rivière Mapocho, à Santiago. La mine de cuivre de Los Bronces est à l'arrêt au moins jusqu'au 15 janvier.",
+   "source": "https://www.dhnet.be/dernieres-depeches/2026/12/29/chili-des-milliers-de-personnes-manifestent-contre-anglo-american-KJ6P3PZBBBHX7FKZHRJMPHYMEA/",
+   "lat": -33.45,
+   "lon": -70.67,
+   "city": "Santiago",
+   "flags": [
+    "cl",
+    "gb"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false,
+   "pq": "Mapocho River Santiago"
+  },
+  {
+   "region": "Amériques",
+   "theme": "Politique",
+   "date": "28 déc.",
+   "title": "New York : un an de Zohran Mamdani à la mairie",
+   "summary": "Il a obtenu le gel des loyers pour environ un million de logements et ouvert 2 000 places d'accueil gratuit pour les petits. La hausse d'impôt sur les hauts revenus dépend de l'État.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/a-new-york-mamdani-a-tenu-ses-premieres-promesses-apres-un-an-a-la-mairie-VWKS3KPGYREJXGE2KW4KLCDUCU/",
+   "lat": 40.713,
+   "lon": -74.006,
+   "city": "New York",
+   "flags": [
+    "us"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Zohran Mamdani"
+  },
+  {
+   "region": "Monde",
+   "theme": "Politique",
+   "date": "28 déc.",
+   "title": "ONU : Guterres quitte son poste jeudi, après dix ans",
+   "summary": "Des observateurs jugent son bilan mitigé, dans une organisation à court d'argent. Catherine Pollard assurera l'intérim jusqu'au 28 février.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/antonio-guterres-quitte-des-nations-unies-profondement-fragilisees-WUXPJKOE3JEYPAC5VOYB2VULDI/",
+   "lat": 40.749,
+   "lon": -73.968,
+   "city": "New York",
+   "flags": [
+    "un"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": false,
+   "pq": "António Guterres",
+   "photo": "1da24fe9a095",
+   "photo_by": "U.S. Department of State from United States · Public domain",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_Guterres_United_Nations_Secretary-General_in_2024_(cropped).jpg"
+  },
+  {
+   "region": "Monde",
+   "theme": "Tech",
+   "date": "28 déc.",
+   "title": "Des centres de données flottants alimentés par la mer",
+   "summary": "La société californienne Aikido veut en installer un au large de la Norvège début 2027, avec sa propre éolienne. L'effet sur le milieu marin reste peu étudié.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/des-centres-de-donnees-flottants-qui-generent-leur-propre-electricite-la-tech-se-tourne-vers-la-mer-S6BJIQBCWZB7VCKKWITMAFTDFI/",
+   "flags": [
+    "no",
+    "us"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Floating wind turbine Norway"
+  },
+  {
+   "region": "Monde",
+   "theme": "Culture",
+   "date": "28 déc.",
+   "title": "Hollywood s'ouvre peu à peu à l'IA",
+   "summary": "Un film fait apparaître Val Kilmer, mort en 2025, avec l'accord de ses proches. Les Oscars exigent toujours des scénarios et des interprétations humains.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/apres-le-rejet-primaire-hollywood-souvre-peu-a-peu-a-lia-A6HVMWBKMNDE7O6UVH74O7E7TE/",
+   "lat": 34.1,
+   "lon": -118.33,
+   "city": "Los Angeles",
+   "flags": [
+    "us"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Hollywood Sign"
+  },
+  {
+   "region": "Asie",
+   "theme": "Économie",
+   "date": "28 déc.",
+   "title": "La Chine baisse ses droits de douane sur 936 produits",
+   "summary": "Les taux provisoires s'appliqueront dès le 1er janvier, notamment à des composants de piles à combustible et à des lentilles intraoculaires.",
+   "source": "https://www.malaymail.com/news/money/2026/12/29/china-rings-in-2027-with-lower-import-tariffs-on-hundreds-of-goods/248805",
+   "lat": 39.9,
+   "lon": 116.4,
+   "city": "Pékin",
+   "flags": [
+    "cn"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Yangshan Port Shanghai"
+  },
+  {
+   "region": "Amériques",
+   "theme": "Économie",
+   "date": "28 déc.",
+   "title": "Le déficit commercial américain se creuse",
+   "summary": "Le déficit des biens atteint 162,7 milliards de dollars en novembre, contre 149,7 milliards en octobre.",
+   "source": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026",
+   "lat": 38.9,
+   "lon": -77.04,
+   "city": "Washington",
+   "flags": [
+    "us"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Herbert C. Hoover Building Washington",
+   "photo": "3a438856f2a9",
+   "photo_by": "Gunnar Klack · CC BY-SA 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:2014-04-06-Herbert-C-Hoover-Building.jpg"
+  },
+  {
+   "region": "Europe",
+   "theme": "Décès",
+   "date": "28 déc.",
+   "title": "Madeleine Dellamonica, doyenne des Français, est morte à 114 ans",
+   "summary": "Passionnée d'égyptologie, elle vivait au Vésinet, près de Paris. Marie-Louise Herbulot, 113 ans, lui succéderait comme doyenne connue.",
+   "source": "https://www.rtbf.be/article/madeleine-dellamonica-la-doyenne-connue-des-francais-est-morte-a-114-ans-11835501",
+   "lat": 48.89,
+   "lon": 2.13,
+   "city": "Le Vésinet",
+   "flags": [
+    "fr"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Le Vésinet France"
+  },
+  {
+   "region": "Europe",
+   "theme": "Santé",
+   "date": "28 déc.",
+   "title": "Du paracétamol « made in France » dès juillet 2027",
+   "summary": "Le prix ne changera pas pour le patient, mais les fabricants recevront 6 centimes de plus. L'objectif est de couvrir 80 % des ventes françaises d'ici 2028.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/paracetamol-le-made-in-france-en-pharmacie-des-juillet-sans-hausse-pour-le-patient-63FCOG3ML5HYVLZWO6LMWELFHE/",
+   "flags": [
+    "fr"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Pharmacy Belgium",
+   "photo": "19c6cecdfafd",
+   "photo_by": "Bdx · CC0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Multipharma_pharmacy,_Vilvoorde,_2026.jpg"
+  },
+  {
+   "region": "Europe",
+   "theme": "People",
+   "date": "28 déc.",
+   "title": "Le pape Léon XIV adopte un chiot",
+   "summary": "Max, un chow-chow blanc reçu en cadeau, vit au palais apostolique. Paul VI y avait interdit les animaux de compagnie.",
+   "source": "https://www.rtbf.be/article/vatican-le-pape-leon-xiv-bouscule-la-tradition-en-adoptant-un-chien-11835455",
+   "lat": 41.903,
+   "lon": 12.454,
+   "city": "Vatican",
+   "flags": [
+    "va"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Pope Leo XIV",
+   "photo": "7bd6e26b329d",
+   "photo_by": "Sergio López Prieto · CC BY-SA 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_blessing_the_crowd_at_Montserrat,_10_June_2026.jpg"
+  },
+  {
+   "region": "Europe",
+   "theme": "Culture",
+   "date": "28 déc.",
+   "title": "Saut à ski : Kvandal gagne la première manche féminine des Quatre Tremplins",
+   "summary": "La Norvégienne devance la Slovène Nika Prevc et la Japonaise Nozomi Maruyama à Oberstdorf. La compétition était réservée aux hommes depuis 1953.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/tournee-des-quatre-tremplins-la-norvegienne-eirin-maria-kvandal-remporte-la-premiere-manche-feminine-de-lhistoire-Z5CWBI3KRVFN7HKTIR3KVMR4NY/",
+   "lat": 47.41,
+   "lon": 10.28,
+   "city": "Oberstdorf",
+   "flags": [
+    "no",
+    "de"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": false,
+   "pq": "Eirin Maria Kvandal"
+  },
+  {
+   "region": "Europe",
+   "theme": "Société",
+   "date": "28 déc.",
+   "title": "Neupré : la femme disparue depuis dimanche retrouvée sans vie",
+   "summary": "Un avis de recherche avait été diffusé pour cette habitante de 41 ans. Les premiers éléments écartent l'intervention d'un tiers, selon la bourgmestre.",
+   "source": "https://www.dhnet.be/regions/liege/2026/12/28/neupre-laetitia-paglialonga-portee-disparue-depuis-dimanche-a-ete-retrouvee-sans-vie-4FNRUET6YZEBHMCHKNNQJMB5KU/",
+   "lat": 50.54,
+   "lon": 5.48,
+   "city": "Neupré",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": true,
+   "pq": "Neupré Belgium"
+  },
+  {
+   "region": "Europe",
+   "theme": "Société",
+   "date": "28 déc.",
+   "title": "Liège : 10 000 piétons par jour place du Marché",
+   "summary": "Ils étaient 6 000 avant les aménagements liés au tram, selon l'échevin Roland Léonard. D'autres travaux sont prévus en mai 2027 rue Sainte-Catherine et rue du Stalon.",
+   "source": "https://www.dhnet.be/regions/liege/2026/12/28/tram-de-6000-a-10000-pietons-place-du-marche-a-liege-OFNSYXAS4RCAXMPF57CJV7ZUVI/",
+   "lat": 50.6455,
+   "lon": 5.5755,
+   "city": "Liège",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": true,
+   "pq": "Liège Hôtel de Ville",
+   "photo": "51b3e0048db7",
+   "photo_by": "Promeneuse7 · CC BY-SA 3.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:LIEGE_H%C3%B4tel_de_Ville_(place_du_March%C3%A9_2_(2_-_2012).JPG"
+  },
+  {
+   "region": "Europe",
+   "theme": "People",
+   "date": "28 déc.",
+   "title": "Standard : Adnane Abid prolonge jusqu'en 2030",
+   "summary": "L'ailier de 23 ans ajoute un an à son contrat, avec une hausse de salaire. Il compte 8 buts et 13 passes décisives en 53 matchs.",
+   "source": "https://www.dhnet.be/sports/football/division-1a/standard/2026/12/28/standard-adnane-abid-prolonge-son-contrat-jusquen-2030-6SY5UIYZFZHRFCEJLPBZQZKSE4/",
+   "lat": 50.61,
+   "lon": 5.543,
+   "city": "Liège",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": true,
+   "pq": "Stade Maurice Dufrasne",
+   "photo": "cd6dac1cf3d3",
+   "photo_by": "Stratoswift · CC BY-SA 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Construction_du_tramway_de_Li%C3%A8ge_devant_le_stade_Maurice_Dufrasne_28_d%C3%A9cembre_2023.jpg"
+  },
+  {
+   "region": "Europe",
+   "theme": "Tech",
+   "date": "28 déc.",
+   "title": "ULiège : la plateforme eCampus fonctionne à nouveau",
+   "summary": "Elle avait été coupée après l'incident de sécurité chez l'éditeur Blackboard. L'université parle d'un retour à la normale.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/incident-chez-blackboard-lms-tout-est-rentre-dans-lordre-a-luliege-LJWKKPUKLZBE7EFJ2HRJ6CFQOU/",
+   "lat": 50.585,
+   "lon": 5.56,
+   "city": "Liège",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": true,
+   "pq": "University of Liège Sart Tilman"
+  },
+  {
+   "region": "Europe",
+   "theme": "Société",
+   "date": "28 déc.",
+   "title": "Verviers : un réveillon solidaire pour plus de 300 personnes",
+   "summary": "Les Chaînes de services et d'amitié organisent ce repas chaque 28 décembre depuis 40 ans. Une trentaine de bénévoles y participent.",
+   "source": "https://www.lavenir.net/regions/verviers/verviers/2026/12/28/a-verviers-pour-plus-de-300-personnes-le-repas-du-reveillon-de-noel-tombe-toujours-le-28-decembre-on-peut-etre-fiers-de-ceci-E7XM3L5MUBC43GMQCG7JKRJZEI/",
+   "lat": 50.59,
+   "lon": 5.865,
+   "city": "Verviers",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": true,
+   "pq": "Verviers Belgium"
+  },
+  {
+   "region": "Europe",
+   "theme": "Économie",
+   "date": "28 déc.",
+   "title": "Salaires, énergie, timbres : ce qui change au 1er janvier",
+   "summary": "Plus de 500 000 employés verront leur salaire indexé de 4,35 %, avec un plafond. En Wallonie, la distribution d'électricité d'Ores augmente d'environ 8 %.",
+   "source": "https://www.rtbf.be/article/abonnements-salaires-primes-impots-tarifs-tout-ce-qui-change-au-1er-janvier-pour-votre-portefeuille-en-2027-11835127",
+   "lat": 50.467,
+   "lon": 4.867,
+   "city": "Namur",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": true,
+   "local": true,
+   "pq": "National Bank of Belgium Brussels",
+   "photo": "6f6ae7eea8b6",
+   "photo_by": "VitVit · CC BY-SA 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Brusel_Belgick%C3%A1_n%C3%A1rodn%C3%AD_banka_1.jpg"
+  },
+  {
+   "region": "Europe",
+   "theme": "Société",
+   "date": "28 déc.",
+   "title": "Bruxelles : les feux d'artifice interdits au Nouvel An",
+   "summary": "Vente, transport et usage sont proscrits toute l'année. L'amende va de 200 à 20 000 euros.",
+   "source": "https://www.rtbf.be/article/saint-sylvestre-a-bruxelles-pourquoi-les-feux-d-artifice-sont-strictement-interdits-11835482",
+   "lat": 50.847,
+   "lon": 4.352,
+   "city": "Bruxelles",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": true,
+   "pq": "Brussels Grand Place night"
+  },
+  {
+   "region": "Europe",
+   "theme": "Société",
+   "date": "28 déc.",
+   "title": "Dour : des tirs contre la façade d'un immeuble",
+   "summary": "Les faits se sont produits lundi après-midi dans le centre. Il n'y a pas de blessé à première vue et la police cherche les auteurs.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/des-coups-de-feu-ont-ete-tires-lundi-vers-un-immeuble-a-dour-Y7KPWFUID5ETPALGHU4CUT5TAI/",
+   "lat": 50.398,
+   "lon": 3.778,
+   "city": "Dour",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": true,
+   "pq": "Police Belgium",
+   "photo": "6d62356948e1",
+   "photo_by": "Kevin.B · CC BY-SA 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Politie-Police,_Federal_%26_local_of_Belgium.jpg"
+  },
+  {
+   "region": "Europe",
+   "theme": "Société",
+   "date": "28 déc.",
+   "title": "Bruxelles : le cinéma Palace évacué pour une fausse alerte",
+   "summary": "Une fuite de gaz était redoutée lundi soir, peu après 20 h, boulevard Anspach. Les pompiers n'en ont pas trouvé.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/le-cinema-palace-a-bruxelles-evacue-apres-une-fausse-alerte-TXKLENHXONDTDMXXVCK46O7CPA/",
+   "lat": 50.8485,
+   "lon": 4.3495,
+   "city": "Bruxelles",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": true,
+   "pq": "Cinéma Palace Brussels"
+  },
+  {
+   "region": "Europe",
+   "theme": "Économie",
+   "date": "28 déc.",
+   "title": "Bruxelles rouvre toutes ses primes aux entreprises",
+   "summary": "Six aides suspendues en août pour raisons budgétaires reviennent le 1er janvier, dont celles pour la formation et le recrutement.",
+   "source": "https://bx1.be/categories/news/toutes-les-primes-aux-entreprises-bruxelloises-a-nouveau-disponibles-des-le-1er-janvier/",
+   "lat": 50.86,
+   "lon": 4.357,
+   "city": "Bruxelles",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": true,
+   "pq": "Brussels Northern Quarter"
+  },
+  {
+   "region": "Europe",
+   "theme": "Politique",
+   "date": "28 déc.",
+   "title": "Noha Devillers réélu à la tête des jeunes Engagés",
+   "summary": "Originaire de Mettet, il préside Génération Engagée depuis mars 2025. Son équipe reste en place au moins jusqu'aux élections de 2029.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/noha-devillers-reelu-a-la-tete-de-generation-engagee-DHCKC6O2CFGIDHKFFBQWJ3NREM/",
+   "lat": 50.32,
+   "lon": 4.66,
+   "city": "Mettet",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": true,
+   "pq": "Mettet Belgium"
+  },
+  {
+   "region": "Europe",
+   "theme": "Météo",
+   "date": "28 déc.",
+   "title": "Jusqu'à 100 étoiles filantes par heure le 4 janvier",
+   "summary": "Les Quadrantides seront à observer entre 4 h et 7 h du matin, si les nuages le permettent.",
+   "source": "https://www.lalibre.be/dernieres-depeches/2026/12/28/jusqua-100-etoiles-filantes-par-heure-attendues-le-4-janvier-PA4AMMAGX5FFFHGJ7GG7VBCVL4/",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": true,
+   "pq": "Quadrantids meteor"
+  },
+  {
+   "region": "Europe",
+   "theme": "Climat",
+   "date": "28 déc.",
+   "title": "Météo belge 2026 : une année d'extrêmes",
+   "summary": "Des incendies ont brûlé près de 3 000 hectares dans les Fagnes cet été. Novembre a été le plus froid depuis 28 ans.",
+   "source": "https://www.rtbf.be/article/2026-une-annee-meteo-sous-le-signe-des-extremes-de-la-neige-en-hiver-aux-incendies-dans-les-fagnes-en-ete-11835350",
+   "lat": 50.51,
+   "lon": 6.08,
+   "city": "Hautes Fagnes",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": true,
+   "pq": "High Fens",
+   "photo": "e75ac4dbb973",
+   "photo_by": "Szilas · CC BY 4.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:2025-05-09_High_Fens_31.jpg"
+  },
+  {
+   "region": "Europe",
+   "theme": "Économie",
+   "date": "30 nov.",
+   "title": "RESA : la distribution coûtera plus cher dès le 1er janvier",
+   "summary": "Pour un ménage type, le régulateur wallon annonce 15 % de plus en électricité (51 euros par an) et 9 % en chauffage au gaz (49 euros).",
+   "source": "https://www.cwape.be/documents-recents/tarifs-de-distribution-de-resa-une-evolution-la-hausse",
+   "lat": 50.64,
+   "lon": 5.59,
+   "city": "Liège",
+   "flags": [
+    "be"
+   ],
+   "lead": false,
+   "flash": false,
+   "local": true,
+   "pq": "Electricity meter",
+   "photo": "4d4799878c0c",
+   "photo_by": "Greg Goebel from Loveland CO, USA · CC BY-SA 2.0",
+   "photo_url": "https://commons.wikimedia.org/wiki/File:Yipwm_1b_(7691592010).jpg"
+  }
+ ],
+ "markets": [
+  {
+   "label": "Brent (29 déc., matin)",
+   "value": "≈ 91,1 $",
+   "note": "En hausse d'environ 1 %, après les attaques de pétroliers près d'Ormuz."
+  },
+  {
+   "label": "Bitcoin (29 déc., matin)",
+   "value": "≈ 49 100 $",
+   "note": "Il remonte légèrement après la baisse de lundi."
+  },
+  {
+   "label": "EUR/USD (28 déc., soir)",
+   "value": "≈ 1,066",
+   "note": "Proche de son plus bas de l'année."
+  },
+  {
+   "label": "Stoxx 600 (28 déc., clôture)",
+   "value": "661,52 pts",
+   "note": "En hausse de 0,4 %."
+  },
+  {
+   "label": "Fed (27 janv. 2027)",
+   "value": "4,00–4,25 %",
+   "note": "Prochaine décision ; Goldman Sachs s'attend à une hausse."
+  }
+ ]
+}
