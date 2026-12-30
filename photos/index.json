@@ -347,7 +347,8 @@
 },
 "5529fb196934": {
 "q": "Kim Jong Un",
-"none": true
+"by": "Владимир Смирнов / ТАСС · CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg"
 },
 "ecd49f3153b2": {
 "q": "Folarin Balogun",
@@ -1687,5 +1688,15 @@
 "q": "Liège-Guillemins station",
 "by": "Bert Kaufmann from Roermond, Netherlands · CC BY 2.0",
 "url": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_Luik_L%C3%BCttich_(4411635751).jpg"
+},
+"ec365a1a59fa": {
+"q": "Kryvyi Rih Ukraine",
+"by": "Tiia Monto · CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Kryvyi_Rih_view.jpg"
+},
+"a5c5a4c754a7": {
+"q": "Miami skyline",
+"by": "Joe deSousa · CC0",
+"url": "https://commons.wikimedia.org/wiki/File:Miami_Sunset_(45863661094).jpg"
 }
 }
