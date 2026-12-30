@@ -1001,7 +1001,8 @@
 },
 "cc906eb644af": {
 "q": "New York Stock Exchange building",
-"none": true
+"by": "TomasEE · CC BY 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_-_panoramio_(2).jpg"
 },
 "c58d31c77a8f": {
 "q": "Argenta bank Antwerp",
@@ -1634,5 +1635,20 @@
 "q": "Electric scooters Brussels",
 "by": "Anas1712 · CC BY 3.0",
 "url": "https://commons.wikimedia.org/wiki/File:Evere_20230407_3.jpg"
+},
+"b1061624df1d": {
+"q": "Leuven Central Prison",
+"by": "Sally V · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Leuven_centrale_gevangenis_02.jpg"
+},
+"fd373e44d6ba": {
+"q": "Cannes Croisette",
+"by": "Txllxt TxllxT · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Cannes_-_Boulevard_de_la_Croisette_-_View_NNE_%26_Up.jpg"
+},
+"d72940f280f2": {
+"q": "United Nations Security Council",
+"by": "Jdforrester · CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_angled_view.jpg"
 }
 }
