@@ -296,7 +296,8 @@
 },
 "4ea6d853d3c2": {
 "q": "Brussels Airport",
-"none": true
+"by": "Abxbay · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Brussels_airport_from_air.jpg"
 },
 "553d410fc034": {
 "q": "Arlon Belgium",
@@ -1860,5 +1861,30 @@
 "q": "Prison de Lantin",
 "by": "Sandythoelen · CC BY-SA 4.0",
 "url": "https://commons.wikimedia.org/wiki/File:Lantin_gevangenis.jpg"
+},
+"84f940a13a4e": {
+"q": "Crypto.com Arena",
+"by": "Troutfarm27 · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_exterior_2023.jpg"
+},
+"35c563457f84": {
+"q": "Kharkiv Freedom Square",
+"by": "Kharkivian · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Statue_of_Lenin_in_Kharkiv_(Freedom_Square)_after_destruction2_29.09.2014.jpg"
+},
+"1b2541a8f24c": {
+"q": "Liège",
+"by": "A.Savin · CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Liege_View_03.jpg"
+},
+"0d6fac3d4db2": {
+"q": "Cité Modèle Laeken",
+"by": "Edison McCullen · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Cit%C3%A9_Mod%C3%A8le_-_Laeken.jpg"
+},
+"8078cf9942f8": {
+"q": "Friedrich Merz",
+"by": "Steffen Prößdorf · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_(3x4_cropped).jpg"
 }
 }
