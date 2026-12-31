@@ -421,7 +421,8 @@
 },
 "53a55fd3e4ce": {
 "q": "New York Stock Exchange",
-"none": true
+"by": "Jeffrey Zeldman from Manhattan, USA · CC BY 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Facade_2015.jpg"
 },
 "37e53ef9497c": {
 "q": "US Capitol",
@@ -1734,5 +1735,25 @@
 "q": "Berchem-Sainte-Agathe",
 "by": "Bernard Lee · CC0",
 "url": "https://commons.wikimedia.org/wiki/File:Berchem-Sainte-Agathe_Town_Hall_(1).jpg"
+},
+"75a9531fec7c": {
+"q": "Mar-a-Lago",
+"by": "Jud McCranie · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg"
+},
+"717f2e864dba": {
+"q": "Federal Reserve Eccles Building",
+"by": "G. Edward Johnson · CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:2025_construction_Eccles_Federal_Reserve_Building_Washington_DC_2025-12-17_13-25-19.jpg"
+},
+"5dcef953b193": {
+"q": "Verviers",
+"by": "Jean-Pol GRANDMONT · CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Verviers_JPG02.jpg"
+},
+"7ea0fdd7c866": {
+"q": "Theo Francken",
+"by": "Wikadvisor21 · CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Theo_Francken_N-VA_(cropped).jpg"
 }
 }
