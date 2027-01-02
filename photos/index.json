@@ -336,7 +336,8 @@
 },
 "eac557a1a7f3": {
 "q": "Donald Trump",
-"none": true
+"by": "Daniel Torok · Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
 },
 "e7a41ac9a6d1": {
 "q": "\"New York\" ",
@@ -2026,5 +2027,15 @@
 "q": "Brussels fire brigade truck",
 "none": true,
 "t": 1798864562
+},
+"29e6d3f8047d": {
+"q": "Mojtaba Khamenei",
+"by": "This is a file from the Ali Khamenei website, which states i · CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mojtaba_Khamenei.jpg"
+},
+"bef29b9afb14": {
+"q": "Oil tanker Persian Gulf",
+"by": "U.S. Navy photo by Photographer's Mate 1st Class David C. Ll · Public domain",
+"url": "https://commons.wikimedia.org/wiki/File:US_Navy_041028-N-1348L-128_The_guided_missile_cruiser_USS_Mobile_Bay_(CG_53)_patrols_the_waters_surrounding_the_Al_Basrah_Oil_Terminal_(ABOT),_as_two_Iraqi_tug_boats_guide_a_super_oil_tanker_into_place.jpg"
 }
 }
